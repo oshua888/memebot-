@@ -3231,3 +3231,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-11-28 15:00,2026-11-28 20:49,actuelle,MoonBoy,tendance,trailing-stop,5.82,43.19,60,80063,8.09,18.4,0.983,0.592,2.17,3.34,43.87,0
 2026-11-28 11:35,2026-11-28 20:49,hasard,MoonBoy,tendance,trailing-stop,9.23,24.39,73,89741,9.1,14.9,1.743,0.546,-4.36,28.84,46.38,0
 2026-11-28 19:53,2026-11-28 20:52,actuelle,nelson,profil,trailing-stop,0.99,82.65,62,38337,7.12,2.7,8.408,0.566,-8.96,58.74,775,0
+2026-11-28 20:40,2026-11-28 20:54,hasard,nelson,profil,stop-loss (-32%),0.23,-34.04,49,62862,10.99,3.5,8.033,0.566,17.09,103,2114,0
