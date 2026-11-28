@@ -7157,3 +7157,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-28 20:31:37,actuelle,VENTE,nelson,0.0006396,435.73,palier +100% PnL +236.81$ coût 2.5%
 2026-11-28 20:31:37,agressive,VENTE,nelson,0.0006396,187.13,palier +100% PnL +103.90$ coût 1.6%
 2026-11-28 20:32:37,actuelle,ACHAT,Artcoin,0.0002833681932,603.36,score 61 coût 3.9%
+2026-11-28 20:40:29,hasard,VENTE,Artcoin,0.0002166,338.71,stop-loss (-32%) PnL -177.00$ coût 2.9%
+2026-11-28 20:40:29,hasard,ACHAT,nelson,0.0007100154339,508.62,score 49 coût 2.6%
