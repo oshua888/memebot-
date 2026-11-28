@@ -7173,3 +7173,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-28 21:13:23,actuelle,VENTE,nelson,0.000287,347.82,stop-loss (-40%) PnL -249.19$ coût 2.8%
 2026-11-28 21:17:36,hasard,VENTE,DEXDATA,0.0002249,342.67,stop-loss (-32%) PnL -173.25$ coût 2.9%
 2026-11-28 21:19:26,prudente,ACHAT,Artcoin,0.0002726950251,7.45,score 72 coût 1.0%
+2026-11-28 21:30:35,prudente,VENTE,Artcoin,0.0002128,5.75,stop-loss (-22%) PnL -1.70$ coût 1.0%
+2026-11-28 21:30:35,agressive,VENTE,nelson,0.0002264,147.94,stop-loss (-40%) PnL -104.08$ coût 1.8%
+2026-11-28 21:30:35,agressive,ACHAT,Artcoin,0.0002178131022,249.60,score 58 coût 2.4%
