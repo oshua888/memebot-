@@ -7166,3 +7166,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-28 20:54:31,hasard,VENTE,nelson,0.0004794,335.49,stop-loss (-32%) PnL -173.13$ coût 2.3%
 2026-11-28 20:56:31,actuelle,ACHAT,nelson,0.0004789090496,597.01,score 64 coût 3.3%
 2026-11-28 20:56:31,hasard,ACHAT,MoonBoy,0.0009609350116,504.68,score 59 coût 2.0%
+2026-11-28 20:58:34,actuelle,ACHAT,MoonBoy,0.0009446988856,596.89,score 60 coût 2.2%
+2026-11-28 21:02:17,agressive,VENTE,nelson,0.0003708,219.51,trailing-stop PnL +50.52$ coût 2.0%
+2026-11-28 21:02:17,agressive,ACHAT,nelson,0.0003785696288,252.01,score 64 coût 2.1%
