@@ -7159,3 +7159,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-28 20:32:37,actuelle,ACHAT,Artcoin,0.0002833681932,603.36,score 61 coût 3.9%
 2026-11-28 20:40:29,hasard,VENTE,Artcoin,0.0002166,338.71,stop-loss (-32%) PnL -177.00$ coût 2.9%
 2026-11-28 20:40:29,hasard,ACHAT,nelson,0.0007100154339,508.62,score 49 coût 2.6%
+2026-11-28 20:49:56,actuelle,VENTE,MoonBoy,0.0009465,562.22,trailing-stop PnL +158.72$ coût 2.2%
+2026-11-28 20:49:56,hasard,VENTE,MoonBoy,0.0009465,391.67,trailing-stop PnL +39.47$ coût 1.8%
+2026-11-28 20:49:56,hasard,ACHAT,Split,9.768925454e-05,505.53,score 26 coût 4.8%
+2026-11-28 20:52:52,actuelle,VENTE,nelson,0.0005038,343.87,trailing-stop PnL +144.95$ coût 2.3%
