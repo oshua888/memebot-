@@ -7227,3 +7227,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-29 13:22:56,prudente,VENTE,MoonDoge,0.0004376,4.80,palier +30% PnL +1.11$ coût 1.0%
 2026-11-29 13:34:36,prudente,VENTE,MoonDoge,0.0003568,3.91,trailing-stop PnL +0.23$ coût 1.0%
 2026-11-29 13:58:24,actuelle,VENTE,MemeGuys,0.0005797,403.64,stop-loss (-30%) PnL -190.93$ coût 2.5%
+2026-11-29 14:19:30,agressive,VENTE,STEADY,0.0003844,272.25,trailing-stop PnL +105.68$ coût 1.6%
+2026-11-29 14:19:30,agressive,ACHAT,Fortnite2,0.0003097997681,259.58,score 62 coût 2.2%
