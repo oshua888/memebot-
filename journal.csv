@@ -7197,3 +7197,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-29 02:49:10,actuelle,VENTE,KarenBench,0.002612,294.70,palier +50% PnL +99.95$ coût 1.5%
 2026-11-29 02:49:10,hasard,VENTE,KarenBench,0.002612,250.31,palier +50% PnL +85.33$ coût 1.4%
 2026-11-29 03:01:09,hasard,VENTE,PumpMas,0.0002414,481.41,durée max 12h PnL -35.46$ coût 3.8%
+2026-11-29 03:52:10,agressive,VENTE,KarenBench,0.003391,159.40,palier +100% PnL +79.06$ coût 1.2%
+2026-11-29 03:53:10,actuelle,VENTE,KarenBench,0.003593,411.13,palier +100% PnL +213.44$ coût 1.6%
+2026-11-29 03:53:10,hasard,VENTE,KarenBench,0.003593,349.26,palier +100% PnL +181.78$ coût 1.5%
