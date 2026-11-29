@@ -7226,3 +7226,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-29 13:10:20,agressive,VENTE,KarenBench,0.005202,248.10,palier +200% PnL +166.53$ coût 1.3%
 2026-11-29 13:22:56,prudente,VENTE,MoonDoge,0.0004376,4.80,palier +30% PnL +1.11$ coût 1.0%
 2026-11-29 13:34:36,prudente,VENTE,MoonDoge,0.0003568,3.91,trailing-stop PnL +0.23$ coût 1.0%
+2026-11-29 13:58:24,actuelle,VENTE,MemeGuys,0.0005797,403.64,stop-loss (-30%) PnL -190.93$ coût 2.5%
