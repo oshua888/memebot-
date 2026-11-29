@@ -7214,3 +7214,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-29 11:43:04,hasard,VENTE,ROCKET,0.0007332,621.17,durée max 12h PnL +120.12$ coût 2.6%
 2026-11-29 11:43:04,hasard,ACHAT,Fortnite2,0.0002905683825,511.41,score 58 coût 3.4%
 2026-11-29 12:09:59,agressive,VENTE,STEADY,0.000487,170.36,palier +100% PnL +88.32$ coût 1.4%
+2026-11-29 12:13:35,prudente,VENTE,KarenBench,0.003476,5.85,stop-loss (-20%) PnL -1.56$ coût 1.0%
+2026-11-29 12:13:35,actuelle,VENTE,KarenBench,0.003476,397.81,trailing-stop PnL +200.11$ coût 1.6%
+2026-11-29 12:13:36,hasard,VENTE,KarenBench,0.003476,337.93,trailing-stop PnL +170.45$ coût 1.5%
