@@ -7274,3 +7274,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 04:30:03,hasard,ACHAT,JIMMY,0.0005349532687,491.07,score 22 coût 2.4%
 2026-11-30 04:45:02,actuelle,ACHAT,PNC,0.000145320159,571.19,score 61 coût 5.2%
 2026-11-30 04:47:02,actuelle,VENTE,PNC,0.0001017,382.17,stop-loss (-30%) PnL -189.02$ coût 4.4%
+2026-11-30 05:21:02,agressive,VENTE,Fortnite2,0.0009758,269.39,palier +200% PnL +182.43$ coût 1.6%
+2026-11-30 05:25:02,prudente,ACHAT,Fortnite2,0.000935225047,7.42,score 70 coût 1.0%
