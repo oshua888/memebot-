@@ -7313,3 +7313,25 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 14:52:41,actuelle,ACHAT,FIONA,0.0004894541569,556.07,score 62 coût 2.4%
 2026-11-30 14:52:41,hasard,VENTE,SOLBRO,8.29e-05,303.13,stop-loss (-34%) PnL -174.05$ coût 3.8%
 2026-11-30 14:52:41,hasard,ACHAT,GROKTIMUS,0.0002186612443,474.19,score 43 coût 3.2%
+2026-11-30 23:16:49,prudente,VENTE,STEADY,0.0003725,4.03,stop-loss (-45%) PnL -3.37$ coût 1.0%
+2026-11-30 23:16:49,prudente,ACHAT,INFINITE,0.0004802701011,7.34,score 73 coût 1.0%
+2026-11-30 23:16:49,actuelle,VENTE,STEADY,0.0003725,308.99,stop-loss (-44%) PnL -256.04$ coût 1.7%
+2026-11-30 23:16:49,actuelle,VENTE,Bully,1.458e-05,21.73,stop-loss (-96%) PnL -542.73$ coût 1.5%
+2026-11-30 23:16:49,actuelle,VENTE,CEO,0.0002452,349.45,stop-loss (-37%) PnL -213.63$ coût 1.8%
+2026-11-30 23:16:49,actuelle,VENTE,GROKTIMUS,0.001612,652.50,durée max 12h PnL +89.95$ coût 2.4%
+2026-11-30 23:16:49,actuelle,ACHAT,INFINITE,0.0004886521324,537.20,score 73 coût 2.8%
+2026-11-30 23:16:49,actuelle,ACHAT,GROKTIMUS,0.001645962117,536.62,score 66 coût 2.1%
+2026-11-30 23:16:49,agressive,VENTE,STEADY,0.0003725,146.93,stop-loss (-41%) PnL -106.38$ coût 1.3%
+2026-11-30 23:16:49,agressive,VENTE,JIMMY,0.0004934,206.16,durée max 24h PnL -43.95$ coût 1.6%
+2026-11-30 23:16:49,agressive,VENTE,XRP1000,0.0001533,191.14,durée max 24h PnL -59.65$ coût 2.4%
+2026-11-30 23:16:49,agressive,VENTE,Bully,1.458e-05,10.07,stop-loss (-96%) PnL -247.35$ coût 1.2%
+2026-11-30 23:16:49,agressive,ACHAT,INFINITE,0.0004839817429,241.96,score 73 coût 1.8%
+2026-11-30 23:16:49,agressive,ACHAT,WINSTON,0.0002697493096,241.71,score 53 coût 2.1%
+2026-11-30 23:16:49,hasard,VENTE,JIMMY,0.0004934,442.33,durée max 12h PnL -48.74$ coût 2.3%
+2026-11-30 23:16:49,hasard,VENTE,Bully,1.458e-05,18.78,stop-loss (-96%) PnL -467.04$ coût 1.5%
+2026-11-30 23:16:49,hasard,VENTE,STEADY,0.0003725,280.14,stop-loss (-41%) PnL -205.74$ coût 1.6%
+2026-11-30 23:16:49,hasard,VENTE,GROKTIMUS,4.423e-05,93.99,stop-loss (-80%) PnL -380.20$ coût 2.0%
+2026-11-30 23:16:49,hasard,ACHAT,Fortnite2,0.0001243119171,453.75,score 34 coût 4.0%
+2026-11-30 23:16:49,hasard,ACHAT,MoonBoy,0.0006689345064,453.06,score 24 coût 2.0%
+2026-11-30 23:17:49,hasard,ACHAT,INFINITE,0.0004956382956,452.57,score 65 coût 2.5%
+2026-11-30 23:17:49,hasard,ACHAT,XRP1000,0.0001604546602,452.13,score 37 coût 4.2%
