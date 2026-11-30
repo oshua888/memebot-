@@ -7292,3 +7292,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 10:12:41,actuelle,ACHAT,GROKTIMUS,0.001356714544,562.55,score 62 coût 2.3%
 2026-11-30 10:31:41,hasard,VENTE,STEADY,0.0006239,500.65,durée max 12h PnL +5.92$ coût 1.9%
 2026-11-30 10:31:41,hasard,ACHAT,STEADY,0.0006355023076,485.88,score 47 coût 1.9%
+2026-11-30 11:15:41,agressive,VENTE,Fortnite2,0.0006302,174.20,trailing-stop PnL +87.25$ coût 1.5%
+2026-11-30 11:15:41,agressive,ACHAT,GROKTIMUS,0.001752312036,257.08,score 58 coût 1.5%
+2026-11-30 11:15:41,hasard,VENTE,GROKTIMUS,0.001726,240.96,palier +50% PnL +80.83$ coût 1.5%
