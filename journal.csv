@@ -7298,3 +7298,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 11:48:41,prudente,ACHAT,STEADY,0.0006772899406,7.41,score 70 coût 1.0%
 2026-11-30 12:57:42,prudente,ACHAT,CS16,0.0001633022709,7.42,score 79 coût 1.1%
 2026-11-30 12:57:42,hasard,ACHAT,CS16,0.0001688987787,489.06,score 79 coût 4.5%
+2026-11-30 12:58:42,hasard,VENTE,GROKTIMUS,0.001333,376.33,trailing-stop PnL +51.22$ coût 1.9%
+2026-11-30 12:58:42,hasard,ACHAT,GROKTIMUS,0.001361437104,488.51,score 44 coût 2.1%
