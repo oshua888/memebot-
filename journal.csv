@@ -7267,3 +7267,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 00:41:02,hasard,VENTE,JIMMY,0.0005585,363.18,trailing-stop PnL +25.26$ coût 2.0%
 2026-11-30 00:54:03,actuelle,VENTE,KarenBench,0.004716,625.46,durée max 12h PnL +40.70$ coût 1.8%
 2026-11-30 01:12:03,prudente,VENTE,Fortnite2,0.0006327,2.95,trailing-stop PnL +1.11$ coût 1.0%
+2026-11-30 04:07:04,actuelle,ACHAT,KarenBench,0.005914719707,572.66,score 86 coût 1.6%
+2026-11-30 04:07:04,actuelle,ACHAT,Fortnite2,0.0007309460526,572.30,score 68 coût 2.6%
+2026-11-30 04:07:04,hasard,ACHAT,fuck,0.0001216490777,493.83,score 40 coût 4.8%
