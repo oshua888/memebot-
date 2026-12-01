@@ -7354,3 +7354,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 02:58:49,actuelle,ACHAT,FI,0.0008153256513,533.02,score 61 coût 2.6%
 2026-12-01 02:58:49,agressive,ACHAT,FI,0.0008080595227,236.98,score 61 coût 1.7%
 2026-12-01 03:07:49,prudente,ACHAT,FI,0.0007928265612,7.34,score 76 coût 1.0%
+2026-12-01 03:38:49,prudente,VENTE,FI,0.0005975,5.47,stop-loss (-25%) PnL -1.86$ coût 1.0%
+2026-12-01 03:40:49,actuelle,ACHAT,ELBOCA,0.0001449258014,527.61,score 63 coût 5.1%
