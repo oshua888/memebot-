@@ -7396,3 +7396,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 13:33:46,actuelle,ACHAT,INFINITE,0.0006222324545,505.66,score 60 coût 2.4%
 2026-12-01 14:02:04,actuelle,VENTE,PEGE,0.001019,251.41,palier +50% PnL +81.40$ coût 1.7%
 2026-12-01 14:02:46,prudente,ACHAT,PEGE,0.001054634846,7.32,score 74 coût 1.0%
+2026-12-01 14:12:46,prudente,VENTE,PEGE,0.0008194,5.63,stop-loss (-22%) PnL -1.69$ coût 1.0%
+2026-12-01 14:12:46,actuelle,VENTE,FI,0.001231,261.21,palier +50% PnL +85.32$ coût 1.6%
