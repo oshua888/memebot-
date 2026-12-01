@@ -7387,3 +7387,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 12:44:46,hasard,VENTE,PUMPCHAN,0.003261,296.49,stop-loss (-33%) PnL -152.63$ coût 1.4%
 2026-12-01 12:44:46,hasard,ACHAT,INFINITE,0.0004983803508,445.01,score 35 coût 2.4%
 2026-12-01 12:51:46,prudente,ACHAT,SICLA,0.001178880277,7.32,score 70 coût 1.0%
+2026-12-01 12:59:46,actuelle,VENTE,CS,3.514e-06,2.80,stop-loss (-99%) PnL -514.85$ coût 1.1%
+2026-12-01 12:59:46,hasard,VENTE,CS,3.514e-06,1.52,stop-loss (-99%) PnL -150.95$ coût 1.1%
+2026-12-01 12:59:46,hasard,ACHAT,FI,0.0009159786459,438.66,score 71 coût 2.2%
