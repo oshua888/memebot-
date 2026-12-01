@@ -7424,3 +7424,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 16:08:46,hasard,VENTE,SLOP,0.000321,293.96,palier +100% PnL +147.36$ coût 2.2%
 2026-12-01 16:17:46,actuelle,VENTE,SLOP,0.0002356,244.76,trailing-stop PnL +77.90$ coût 2.2%
 2026-12-01 16:17:46,hasard,VENTE,SLOP,0.0002356,216.12,trailing-stop PnL +69.52$ coût 2.1%
+2026-12-01 16:46:46,actuelle,VENTE,INFINITE,0.0003631,288.94,stop-loss (-42%) PnL -216.72$ coût 2.1%

@@ -3345,3 +3345,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-01 15:08,2026-12-01 15:51,prudente,SICLA,boost,trailing-stop,0.72,39.01,71,84280,14.88,11.4,1.014,0.754,-5.77,4.09,11.09,1
 2026-12-01 15:48,2026-12-01 16:17,actuelle,SLOP,nouveau,trailing-stop,0.48,68.42,61,32986,4.58,24.8,6.234,0.58,-4.96,1676,1135,0
 2026-12-01 15:48,2026-12-01 16:17,hasard,SLOP,nouveau,trailing-stop,0.48,69.28,61,32986,4.58,24.8,6.234,0.58,-4.96,1676,1135,0
+2026-12-01 13:33,2026-12-01 16:46,actuelle,INFINITE,nouveau+tendance,stop-loss (-42%),3.22,-42.86,60,70135,8.66,23.5,0.946,0.529,-7.26,17.79,1.42,0
