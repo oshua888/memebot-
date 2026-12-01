@@ -7410,3 +7410,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 15:08:46,hasard,ACHAT,PEGE,0.0009201553656,444.34,score 59 coût 2.2%
 2026-12-01 15:19:46,hasard,VENTE,PEGE,0.00061,288.72,stop-loss (-34%) PnL -155.62$ coût 2.0%
 2026-12-01 15:22:46,actuelle,VENTE,PEGE,0.0005393,312.09,stop-loss (-37%) PnL -193.35$ coût 2.1%
+2026-12-01 15:28:46,actuelle,VENTE,FI,0.0008463,362.99,trailing-stop PnL +5.87$ coût 2.1%
