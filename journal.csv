@@ -7340,3 +7340,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-11-30 23:56:49,prudente,VENTE,INFINITE,0.0006401,4.84,palier +30% PnL +1.17$ coût 1.0%
 2026-12-01 00:04:49,agressive,VENTE,WINSTON,0.0001577,138.79,stop-loss (-42%) PnL -102.92$ coût 1.8%
 2026-12-01 00:25:48,hasard,VENTE,GROKTIMUS,0.002052,239.47,palier +50% PnL +78.26$ coût 1.4%
+2026-12-01 00:26:48,prudente,VENTE,INFINITE,0.0005423,4.10,trailing-stop PnL +0.43$ coût 1.0%
+2026-12-01 00:27:48,prudente,ACHAT,INFINITE,0.0005725945624,7.36,score 77 coût 1.0%
+2026-12-01 00:29:48,actuelle,VENTE,FIONA,0.000339,376.91,stop-loss (-31%) PnL -179.17$ coût 2.1%
