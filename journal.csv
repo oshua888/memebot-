@@ -7429,3 +7429,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 16:58:46,agressive,VENTE,SICLA,0.001243,176.59,trailing-stop PnL +97.60$ coût 1.4%
 2026-12-01 16:58:46,agressive,ACHAT,SICLA,0.001262665601,245.50,score 57 coût 1.6%
 2026-12-01 17:11:45,hasard,VENTE,INFINITE,0.0003117,272.48,stop-loss (-37%) PnL -172.53$ coût 2.1%
+2026-12-01 17:21:46,hasard,ACHAT,geeg,0.0001205116017,438.72,score 39 coût 4.3%
