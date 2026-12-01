@@ -7416,3 +7416,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 15:47:48,agressive,VENTE,SICLA,0.001953,277.15,palier +200% PnL +198.16$ coût 1.5%
 2026-12-01 15:48:47,actuelle,ACHAT,SLOP,0.0001570700749,498.08,score 61 coût 4.0%
 2026-12-01 15:48:47,hasard,ACHAT,SLOP,0.0001565164733,437.61,score 61 coût 3.7%
+2026-12-01 15:51:46,prudente,VENTE,SICLA,0.001602,4.58,trailing-stop PnL +0.92$ coût 1.0%
+2026-12-01 15:51:46,prudente,ACHAT,SICLA,0.001618265766,7.34,score 83 coût 1.0%
