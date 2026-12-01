@@ -7400,3 +7400,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 14:12:46,actuelle,VENTE,FI,0.001231,261.21,palier +50% PnL +85.32$ coût 1.6%
 2026-12-01 14:17:47,actuelle,VENTE,PEGE,0.000751,374.30,trailing-stop PnL +29.14$ coût 2.2%
 2026-12-01 14:19:48,prudente,VENTE,SICLA,0.001546,4.75,palier +30% PnL +1.09$ coût 1.0%
+2026-12-01 14:33:47,actuelle,ACHAT,DELIA,0.0001470305932,506.35,score 60 coût 4.6%
