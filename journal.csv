@@ -7345,3 +7345,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 00:29:48,actuelle,VENTE,FIONA,0.000339,376.91,stop-loss (-31%) PnL -179.17$ coût 2.1%
 2026-12-01 01:04:49,actuelle,ACHAT,WINSTON,0.0001903331596,537.73,score 61 coût 3.9%
 2026-12-01 01:46:47,prudente,VENTE,INFINITE,0.0004329,5.50,stop-loss (-24%) PnL -1.85$ coût 1.0%
+2026-12-01 01:54:48,agressive,ACHAT,MoonBoy,0.0007596474474,238.84,score 52 coût 1.5%
+2026-12-01 01:55:48,hasard,VENTE,GROKTIMUS,0.00166,391.86,trailing-stop PnL +64.56$ coût 1.8%
