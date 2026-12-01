@@ -7394,3 +7394,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 13:10:52,hasard,VENTE,WINSTON,0.0001283,268.75,stop-loss (-39%) PnL -183.57$ coût 2.7%
 2026-12-01 13:10:52,hasard,ACHAT,PEGE,0.000762488676,437.91,score 65 coût 2.3%
 2026-12-01 13:33:46,actuelle,ACHAT,INFINITE,0.0006222324545,505.66,score 60 coût 2.4%
+2026-12-01 14:02:04,actuelle,VENTE,PEGE,0.001019,251.41,palier +50% PnL +81.40$ coût 1.7%
+2026-12-01 14:02:46,prudente,ACHAT,PEGE,0.001054634846,7.32,score 74 coût 1.0%
