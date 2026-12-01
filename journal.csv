@@ -7408,3 +7408,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 15:08:46,prudente,ACHAT,SICLA,0.001265747391,7.31,score 71 coût 1.0%
 2026-12-01 15:08:46,hasard,VENTE,PEGE,0.0009002,339.64,trailing-stop PnL +46.24$ coût 1.9%
 2026-12-01 15:08:46,hasard,ACHAT,PEGE,0.0009201553656,444.34,score 59 coût 2.2%
+2026-12-01 15:19:46,hasard,VENTE,PEGE,0.00061,288.72,stop-loss (-34%) PnL -155.62$ coût 2.0%
