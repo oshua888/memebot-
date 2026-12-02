@@ -7461,3 +7461,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-02 12:30:04,hasard,ACHAT,DELIA,0.0001742552451,428.65,score 41 coût 3.7%
 2026-12-02 12:43:04,agressive,VENTE,BIBBLOOP,8.497e-05,132.89,stop-loss (-40%) PnL -93.80$ coût 2.3%
 2026-12-02 12:43:04,agressive,ACHAT,CatBoy,0.002181235545,221.53,score 51 coût 1.4%
+2026-12-02 13:10:04,actuelle,VENTE,Jellykit,0.001126,414.26,trailing-stop PnL +81.19$ coût 2.0%
+2026-12-02 13:10:04,hasard,VENTE,Jellykit,0.001126,345.85,trailing-stop PnL +58.22$ coût 1.8%
