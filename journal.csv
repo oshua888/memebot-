@@ -7457,3 +7457,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-02 11:48:05,prudente,VENTE,BIBBLOOP,0.0001078,5.60,stop-loss (-23%) PnL -1.72$ coût 1.0%
 2026-12-02 11:51:05,actuelle,VENTE,BIBBLOOP,9.765e-05,323.46,stop-loss (-32%) PnL -174.53$ coût 3.9%
 2026-12-02 12:09:04,hasard,VENTE,Jellykit,0.001396,212.00,palier +50% PnL +70.33$ coût 1.5%
+2026-12-02 12:30:04,hasard,VENTE,Warren,0.02611,289.20,stop-loss (-32%) PnL -140.65$ coût 1.7%
+2026-12-02 12:30:04,hasard,ACHAT,DELIA,0.0001742552451,428.65,score 41 coût 3.7%
