@@ -7430,3 +7430,26 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-01 16:58:46,agressive,ACHAT,SICLA,0.001262665601,245.50,score 57 coût 1.6%
 2026-12-01 17:11:45,hasard,VENTE,INFINITE,0.0003117,272.48,stop-loss (-37%) PnL -172.53$ coût 2.1%
 2026-12-01 17:21:46,hasard,ACHAT,geeg,0.0001205116017,438.72,score 39 coût 4.3%
+2026-12-02 11:14:06,prudente,ACHAT,BIBBLOOP,0.0001394540918,7.32,score 72 coût 1.1%
+2026-12-02 11:14:06,actuelle,VENTE,FI,0.0007302,373.34,durée max 12h PnL -124.74$ coût 2.1%
+2026-12-02 11:14:06,actuelle,ACHAT,BIBBLOOP,0.0001444191533,497.99,score 72 coût 4.7%
+2026-12-02 11:14:06,actuelle,ACHAT,Jellykit,0.0008872330822,497.12,score 63 coût 2.4%
+2026-12-02 11:14:06,agressive,VENTE,INFINITE,0.0001514,74.61,stop-loss (-69%) PnL -167.35$ coût 1.4%
+2026-12-02 11:14:06,agressive,VENTE,MoonBoy,0.0004726,146.50,durée max 24h PnL -92.34$ coût 1.4%
+2026-12-02 11:14:06,agressive,VENTE,EMMA,4.478e-05,119.93,stop-loss (-49%) PnL -119.31$ coût 2.3%
+2026-12-02 11:14:06,agressive,VENTE,FI,0.0007302,210.64,durée max 24h PnL -26.34$ coût 1.6%
+2026-12-02 11:14:06,agressive,VENTE,SICLA,1.866e-06,0.36,stop-loss (-100%) PnL -245.14$ coût 1.0%
+2026-12-02 11:14:06,agressive,ACHAT,BIBBLOOP,0.0001416738787,226.69,score 72 coût 2.7%
+2026-12-02 11:14:06,agressive,ACHAT,Jellykit,0.0008807696742,226.34,score 63 coût 1.6%
+2026-12-02 11:14:06,agressive,ACHAT,Warren,0.03798056161,226.13,score 56 coût 1.5%
+2026-12-02 11:14:06,agressive,ACHAT,DELIA,0.0001945105708,225.93,score 52 coût 2.3%
+2026-12-02 11:14:06,hasard,VENTE,XMAS,0.0006447,549.73,durée max 12h PnL +96.98$ coût 2.6%
+2026-12-02 11:14:06,hasard,VENTE,FIONA,0.0002884,323.42,durée max 12h PnL -125.43$ coût 2.0%
+2026-12-02 11:14:06,hasard,VENTE,FI,0.0007302,342.55,durée max 12h PnL -96.12$ coût 2.0%
+2026-12-02 11:14:06,hasard,VENTE,geeg,8.216e-06,29.32,stop-loss (-93%) PnL -409.40$ coût 2.0%
+2026-12-02 11:14:06,hasard,ACHAT,Warren,0.03813936265,429.85,score 56 coût 1.9%
+2026-12-02 11:14:06,hasard,ACHAT,NAUGHTY,0.000223523742,429.53,score 19 coût 3.7%
+2026-12-02 11:15:06,hasard,ACHAT,Jellykit,0.0009193091948,429.30,score 48 coût 2.2%
+2026-12-02 11:16:06,hasard,ACHAT,XMAS,0.0006685154415,429.52,score 32 coût 2.2%
+2026-12-02 11:17:06,hasard,ACHAT,CatBoy,0.001989728178,429.70,score 39 coût 1.8%
+2026-12-02 11:18:06,agressive,ACHAT,PUMPCHAN,0.0006837356805,227.27,score 53 coût 1.7%
