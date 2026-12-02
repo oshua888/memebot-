@@ -7476,3 +7476,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-02 15:14:05,hasard,VENTE,DELIA,0.0001197,285.09,stop-loss (-31%) PnL -143.57$ coût 3.2%
 2026-12-02 15:16:05,agressive,VENTE,DELIA,0.0001156,131.57,stop-loss (-41%) PnL -94.36$ coût 2.0%
 2026-12-02 15:23:04,hasard,ACHAT,Jellykit,0.000797834371,423.93,score 60 coût 2.2%
+2026-12-02 15:49:04,prudente,VENTE,Jellykit,0.0005976,5.71,stop-loss (-21%) PnL -1.59$ coût 1.0%
+2026-12-02 15:49:04,actuelle,VENTE,Jellykit,0.0005976,318.15,stop-loss (-35%) PnL -178.44$ coût 2.0%
+2026-12-02 15:53:04,hasard,VENTE,Jellykit,0.0005423,282.50,stop-loss (-32%) PnL -141.43$ coût 2.0%
