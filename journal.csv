@@ -7538,3 +7538,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 16:57:35,agressive,VENTE,TERMINUS,0.0001021,114.08,stop-loss (-40%) PnL -80.27$ coût 1.9%
 2026-12-03 17:02:35,hasard,VENTE,MARS,0.0008057,274.92,stop-loss (-30%) PnL -126.67$ coût 1.8%
 2026-12-03 17:02:35,hasard,ACHAT,LMEOW,0.0001497877263,398.20,score 50 coût 3.3%
+2026-12-03 17:10:35,prudente,ACHAT,LMEOW,0.0002079540112,7.27,score 75 coût 1.0%
+2026-12-03 17:10:35,actuelle,ACHAT,LMEOW,0.0002140895303,472.09,score 75 coût 4.0%
+2026-12-03 17:10:35,agressive,ACHAT,LMEOW,0.0002103978776,192.42,score 75 coût 2.2%
