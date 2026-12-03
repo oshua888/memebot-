@@ -7502,3 +7502,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 13:55:34,hasard,VENTE,QI,0.0002013,260.52,stop-loss (-33%) PnL -141.52$ coût 2.7%
 2026-12-03 13:57:34,actuelle,ACHAT,QI,0.000287368432,479.70,score 60 coût 3.6%
 2026-12-03 13:57:34,hasard,ACHAT,Warren,0.01405404146,396.93,score 40 coût 2.2%
+2026-12-03 14:11:34,hasard,VENTE,Warren,0.02118,194.47,palier +50% PnL +63.48$ coût 1.5%
+2026-12-03 14:15:34,actuelle,ACHAT,MARS,0.001237656504,483.51,score 60 coût 2.2%
