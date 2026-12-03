@@ -7557,3 +7557,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 18:07:35,actuelle,ACHAT,QMEOW,0.0001472725501,467.44,score 60 coût 4.7%
 2026-12-03 18:07:35,agressive,ACHAT,QMEOW,0.0001441520553,185.06,score 60 coût 2.5%
 2026-12-03 18:07:35,hasard,ACHAT,QMEOW,0.0001463359787,382.69,score 60 coût 4.0%
+2026-12-03 18:16:34,actuelle,VENTE,QMEOW,9.745e-05,297.09,stop-loss (-34%) PnL -170.35$ coût 3.9%
+2026-12-03 18:16:34,hasard,VENTE,QMEOW,9.745e-05,246.10,stop-loss (-33%) PnL -136.58$ coût 3.4%
+2026-12-03 18:18:37,agressive,VENTE,QMEOW,8.434e-05,105.99,stop-loss (-41%) PnL -79.07$ coût 2.1%
