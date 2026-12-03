@@ -3675,3 +3675,72 @@ agressive     6539.86$  +554.0%  +5669.55$17481191.57$  190/509     5
 hasard       19880.16$ +1888.0% +19048.11$12425210.68$  420/740     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 51 — 2026-12-03 14:36:28 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  10 retenus / 79 ; rejets : liquidité faible ×51, volume faible ×35, trop récent ×33, trop ancien ×16, FDV/liquidité trop élevé ×2
+  [hasard] VENTE q/acc @ 0.0001323$ — 250.90$ stop-loss (-36%) PnL -151.24$ coût 3.0%
+  [hasard] ACHAT S-CLAUDIA @ 0.00058419721$ — 397.20$ score 56 coût 2.4%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.90$   -27.1%   -271.10$   87.84$  440/342     0
+actuelle     24118.68$ +2311.9% +23048.66$12590084.04$  371/643     4
+agressive     6510.05$  +551.0%  +5669.55$17481191.57$  190/509     5
+hasard       19841.19$ +1884.1% +18896.88$12425227.81$  420/741     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 52 — 2026-12-03 14:37:28 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  9 retenus / 71 ; rejets : liquidité faible ×44, volume faible ×27, trop récent ×25, trop ancien ×16, FDV/liquidité trop élevé ×2
+  [agressive] VENTE q/acc @ 0.0001144$ — 112.26$ stop-loss (-43%) PnL -90.20$ coût 1.9%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.90$   -27.1%   -271.10$   87.84$  440/342     0
+actuelle     24101.60$ +2310.2% +23048.66$12590084.04$  371/643     4
+agressive     6497.46$  +549.7%  +5579.35$17481193.79$  190/510     4
+hasard       19854.75$ +1885.5% +18896.88$12425227.81$  420/741     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 53 — 2026-12-03 14:38:28 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  10 retenus / 79 ; rejets : liquidité faible ×52, volume faible ×35, trop récent ×32, trop ancien ×16, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.90$   -27.1%   -271.10$   87.84$  440/342     0
+actuelle     24095.73$ +2309.6% +23048.66$12590084.04$  371/643     4
+agressive     6507.36$  +550.7%  +5579.35$17481193.79$  190/510     4
+hasard       19856.34$ +1885.6% +18896.88$12425227.81$  420/741     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 54 — 2026-12-03 14:39:28 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  10 retenus / 76 ; rejets : liquidité faible ×48, volume faible ×31, trop récent ×30, trop ancien ×16, FDV/liquidité trop élevé ×2
+  [prudente] ACHAT S-CLAUDIA @ 0.00064868013$ — 7.29$ score 70 coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.75$   -27.1%   -271.10$   87.92$  440/342     1
+actuelle     24115.92$ +2311.6% +23048.66$12590084.04$  371/643     4
+agressive     6507.97$  +550.8%  +5579.35$17481193.79$  190/510     4
+hasard       19848.75$ +1884.9% +18896.88$12425227.81$  420/741     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 55 — 2026-12-03 14:40:28 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  10 retenus / 79 ; rejets : liquidité faible ×51, volume faible ×33, trop récent ×33, trop ancien ×16, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.83$   -27.1%   -271.10$   87.92$  440/342     1
+actuelle     24134.18$ +2313.4% +23048.66$12590084.04$  371/643     4
+agressive     6512.05$  +551.2%  +5579.35$17481193.79$  190/510     4
+hasard       19835.26$ +1883.5% +18896.88$12425227.81$  420/741     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)

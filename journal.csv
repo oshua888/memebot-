@@ -7507,3 +7507,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 14:23:34,agressive,ACHAT,SLOP,0.000209135946,199.35,score 54 coût 2.3%
 2026-12-03 14:31:34,agressive,ACHAT,S-CLAUDIA,0.000672840901,198.45,score 55 coût 1.7%
 2026-12-03 14:35:35,actuelle,ACHAT,S-CLAUDIA,0.000649121971,483.78,score 62 coût 2.7%
+2026-12-03 14:36:35,hasard,VENTE,q/acc,0.0001323,250.90,stop-loss (-36%) PnL -151.24$ coût 3.0%
+2026-12-03 14:36:35,hasard,ACHAT,S-CLAUDIA,0.0005841972118,397.20,score 56 coût 2.4%
+2026-12-03 14:37:35,agressive,VENTE,q/acc,0.0001144,112.26,stop-loss (-43%) PnL -90.20$ coût 1.9%
+2026-12-03 14:39:35,prudente,ACHAT,S-CLAUDIA,0.0006486801299,7.29,score 70 coût 1.0%
