@@ -7513,3 +7513,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 14:39:35,prudente,ACHAT,S-CLAUDIA,0.0006486801299,7.29,score 70 coût 1.0%
 2026-12-03 14:43:34,hasard,VENTE,Warren,0.01577,292.90,trailing-stop PnL +26.96$ coût 1.8%
 2026-12-03 14:43:34,hasard,ACHAT,Warren,0.01610475769,395.74,score 45 coût 2.1%
+2026-12-03 14:50:34,actuelle,VENTE,PQC,0.0002014,296.95,stop-loss (-37%) PnL -184.03$ coût 2.7%
+2026-12-03 14:50:34,hasard,VENTE,PQC,0.0002014,250.10,stop-loss (-36%) PnL -152.42$ coût 2.4%
+2026-12-03 14:50:34,hasard,ACHAT,TERMINUS,0.0001258144151,394.42,score 31 coût 3.8%
