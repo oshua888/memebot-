@@ -7547,3 +7547,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-03 17:29:35,actuelle,VENTE,LMEOW,0.0001414,301.11,stop-loss (-34%) PnL -170.98$ coût 3.4%
 2026-12-03 17:29:35,hasard,VENTE,SLOP,0.0003591,235.24,trailing-stop PnL +101.36$ coût 2.2%
 2026-12-03 17:29:35,hasard,ACHAT,Jellykit,0.0002121896154,395.47,score 49 coût 3.0%
+2026-12-03 17:37:35,agressive,ACHAT,Jellykit,0.0002407916657,186.36,score 51 coût 1.9%
+2026-12-03 17:40:35,hasard,VENTE,TERMINUS,8.735e-05,264.82,stop-loss (-31%) PnL -129.59$ coût 3.3%
+2026-12-03 17:40:35,hasard,ACHAT,LMEOW,0.0001428347714,392.19,score 60 coût 4.1%
