@@ -7578,3 +7578,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 09:41:25,prudente,ACHAT,SQI,0.0001800713199,7.26,score 70 coût 1.1%
 2026-12-04 09:52:25,hasard,VENTE,Jesus,0.0003618,315.34,trailing-stop PnL +60.12$ coût 2.5%
 2026-12-04 09:52:25,hasard,ACHAT,FUNNY,0.0002296570942,384.23,score 26 coût 3.4%
+2026-12-04 09:56:25,prudente,VENTE,QEPE,0.003838,4.70,palier +30% PnL +1.07$ coût 1.0%
+2026-12-04 09:56:25,actuelle,VENTE,QEPE,0.003838,230.24,palier +50% PnL +77.11$ coût 1.3%
