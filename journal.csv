@@ -7586,3 +7586,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 10:06:25,hasard,VENTE,FIONA,0.0004912,327.76,trailing-stop PnL +64.91$ coût 1.8%
 2026-12-04 10:06:25,hasard,ACHAT,Jesus,0.0006228593555,382.91,score 49 coût 2.3%
 2026-12-04 10:11:25,actuelle,VENTE,Jesus,0.0006609,307.05,palier +100% PnL +151.16$ coût 2.1%
+2026-12-04 10:22:24,actuelle,VENTE,QEPE,0.003204,389.15,trailing-stop PnL +78.25$ coût 1.6%
+2026-12-04 10:22:24,actuelle,ACHAT,QEPE,0.003259015623,473.46,score 93 coût 1.7%
+2026-12-04 10:24:25,prudente,VENTE,QEPE,0.002798,5.22,stop-loss (-28%) PnL -2.05$ coût 1.0%
