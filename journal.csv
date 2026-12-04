@@ -7672,3 +7672,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 21:05:37,hasard,VENTE,OPCAT,0.0004982,256.23,palier +100% PnL +129.56$ coût 1.9%
 2026-12-04 21:16:37,prudente,VENTE,OPCAT,0.0006031,5.48,palier +30% PnL +1.83$ coût 1.0%
 2026-12-04 21:33:38,prudente,VENTE,OPCAT,0.0005352,4.86,trailing-stop PnL +1.21$ coût 1.0%
+2026-12-04 21:40:38,actuelle,VENTE,MEMEHUB,8.256e-05,259.35,stop-loss (-42%) PnL -208.59$ coût 3.7%
+2026-12-04 21:40:38,hasard,VENTE,MEMEHUB,8.256e-05,211.20,stop-loss (-42%) PnL -165.91$ coût 3.2%
