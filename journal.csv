@@ -7677,3 +7677,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 21:52:36,hasard,VENTE,FUNNY,0.0002108,340.67,durée max 12h PnL -43.56$ coût 3.4%
 2026-12-04 22:01:36,agressive,VENTE,OPCAT,0.0007381,188.85,palier +200% PnL +128.09$ coût 1.5%
 2026-12-04 22:05:36,prudente,VENTE,QI,0.004195,4.71,palier +30% PnL +1.08$ coût 1.0%
+2026-12-04 22:08:38,hasard,ACHAT,TFEX,0.0001529305482,383.13,score 50 coût 3.3%
+2026-12-04 22:10:40,hasard,ACHAT,Suzy,0.0002458716717,382.07,score 45 coût 3.2%
