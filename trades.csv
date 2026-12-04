@@ -3458,3 +3458,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-04 19:34,2026-12-04 22:18,hasard,OPCAT,profil,trailing-stop,2.73,99.69,58,40888,5.75,21.8,1.717,0.58,24.77,-8.3,375,0
 2026-12-04 22:31,2026-12-04 22:32,hasard,CHAD,profil,stop-loss (-99%),0.02,-99.3,53,29073,6.71,2.0,6.959,0.63,15.21,98.26,674,0
 2026-12-04 19:36,2026-12-04 22:37,agressive,OPCAT,profil,trailing-stop,3.02,145.26,58,40416,5.68,21.8,1.691,0.587,11.78,-15.46,361,0
+2026-12-04 19:48,2026-12-04 22:42,prudente,QI,tendance,trailing-stop,2.9,19.99,70,124515,25.41,17.3,0.725,0.614,6.96,17.21,63.95,0
