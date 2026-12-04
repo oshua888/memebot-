@@ -7638,3 +7638,12 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 19:15:36,hasard,VENTE,POINTLESS,0.0003747,184.64,palier +50% PnL +60.66$ coût 1.9%
 2026-12-04 19:17:37,actuelle,ACHAT,OPCAT,0.0002312290704,471.67,score 60 coût 3.4%
 2026-12-04 19:19:38,prudente,VENTE,POINTLESS,0.0003157,4.81,trailing-stop PnL +1.18$ coût 1.0%
+2026-12-04 19:32:37,actuelle,ACHAT,MEMEHUB,0.0001433890276,467.93,score 61 coût 4.1%
+2026-12-04 19:34:37,actuelle,VENTE,POINTLESS,0.0002809,345.77,trailing-stop PnL +33.42$ coût 3.0%
+2026-12-04 19:34:37,hasard,VENTE,POINTLESS,0.0002809,279.00,trailing-stop PnL +27.27$ coût 2.6%
+2026-12-04 19:34:37,hasard,ACHAT,OPCAT,0.0002416964191,378.12,score 58 coût 2.8%
+2026-12-04 19:35:38,prudente,VENTE,Seg,0.0002474,5.62,stop-loss (-22%) PnL -1.62$ coût 1.0%
+2026-12-04 19:35:38,actuelle,VENTE,Seg,0.0002474,202.06,trailing-stop PnL +46.60$ coût 2.2%
+2026-12-04 19:35:38,agressive,VENTE,Seg,0.0002474,158.61,trailing-stop PnL +39.29$ coût 2.0%
+2026-12-04 19:35:38,hasard,VENTE,Seg,0.0002474,163.96,trailing-stop PnL +38.90$ coût 2.0%
+2026-12-04 19:35:38,hasard,ACHAT,MEMEHUB,0.0001426700287,377.11,score 43 coût 3.5%

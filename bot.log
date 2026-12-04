@@ -4331,3 +4331,77 @@ agressive     6056.33$  +505.6%  +4849.78$17481269.03$  193/522     5
 hasard       18929.18$ +1792.9% +17938.30$12425577.44$  434/753     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 101 — 2026-12-04 19:31:33 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 88 ; rejets : liquidité faible ×64, volume faible ×45, trop récent ×35, trop ancien ×22, FDV/liquidité trop élevé ×4
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       725.87$   -27.4%   -273.70$   89.09$  446/347     1
+actuelle     23347.30$ +2234.7% +22365.64$12590462.30$  382/654     4
+agressive     6043.25$  +504.3%  +4849.78$17481269.03$  193/522     5
+hasard       18909.36$ +1790.9% +17938.30$12425577.44$  434/753     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 102 — 2026-12-04 19:32:33 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 88 ; rejets : liquidité faible ×64, volume faible ×43, trop récent ×36, trop ancien ×21, FDV/liquidité trop élevé ×4
+  [actuelle] ACHAT MEMEHUB @ 0.00014338903$ — 467.93$ score 61 coût 4.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       726.01$   -27.4%   -273.70$   89.09$  446/347     1
+actuelle     23360.74$ +2236.1% +22365.64$12590480.54$  382/654     5
+agressive     6043.34$  +504.3%  +4849.78$17481269.03$  193/522     5
+hasard       18915.85$ +1791.6% +17938.30$12425577.44$  434/753     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 103 — 2026-12-04 19:33:33 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 88 ; rejets : liquidité faible ×64, volume faible ×43, trop récent ×37, trop ancien ×21, FDV/liquidité trop élevé ×4
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       726.01$   -27.4%   -273.70$   89.09$  446/347     1
+actuelle     23369.62$ +2237.0% +22365.64$12590480.54$  382/654     5
+agressive     6044.12$  +504.4%  +4849.78$17481269.03$  193/522     5
+hasard       18909.17$ +1790.9% +17938.30$12425577.44$  434/753     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 104 — 2026-12-04 19:34:33 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  90 tokens trouvés, analyse en cours…
+  7 retenus / 89 ; rejets : liquidité faible ×65, volume faible ×46, trop récent ×38, trop ancien ×21, FDV/liquidité trop élevé ×4
+  [actuelle] VENTE POINTLESS @ 0.0002809$ — 345.77$ trailing-stop PnL +33.42$ coût 3.0%
+  [hasard] VENTE POINTLESS @ 0.0002809$ — 279.00$ trailing-stop PnL +27.27$ coût 2.6%
+  [hasard] ACHAT OPCAT @ 0.00024169642$ — 378.12$ score 58 coût 2.8%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       725.77$   -27.4%   -273.70$   89.09$  446/347     1
+actuelle     23407.98$ +2240.8% +22399.06$12590491.36$  383/654     4
+agressive     6043.60$  +504.4%  +4849.78$17481269.03$  193/522     5
+hasard       18885.23$ +1788.5% +17965.57$12425595.47$  435/753     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 105 — 2026-12-04 19:35:33 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  90 tokens trouvés, analyse en cours…
+  7 retenus / 81 ; rejets : liquidité faible ×57, volume faible ×38, trop récent ×30, trop ancien ×21, FDV/liquidité trop élevé ×4
+  [prudente] VENTE Seg @ 0.0002474$ — 5.62$ stop-loss (-22%) PnL -1.62$ coût 1.0%
+  [actuelle] VENTE Seg @ 0.0002474$ — 202.06$ trailing-stop PnL +46.60$ coût 2.2%
+  [agressive] VENTE Seg @ 0.0002474$ — 158.61$ trailing-stop PnL +39.29$ coût 2.0%
+  [hasard] VENTE Seg @ 0.0002474$ — 163.96$ trailing-stop PnL +38.90$ coût 2.0%
+  [hasard] ACHAT MEMEHUB @ 0.00014267003$ — 377.11$ score 43 coût 3.5%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       724.68$   -27.5%   -275.32$   89.14$  446/348     0
+actuelle     23365.18$ +2236.5% +22445.66$12590496.00$  384/654     3
+agressive     6039.50$  +503.9%  +4889.07$17481272.22$  194/522     4
+hasard       18830.63$ +1783.1% +18004.47$12425611.43$  436/753     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
