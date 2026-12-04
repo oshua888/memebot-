@@ -7652,3 +7652,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 20:16:37,prudente,ACHAT,OPCAT,0.0002487478159,7.25,score 70 coût 1.0%
 2026-12-04 20:23:38,prudente,VENTE,OPCAT,0.0003283,4.74,palier +30% PnL +1.11$ coût 1.0%
 2026-12-04 20:29:37,actuelle,ACHAT,BTC,0.0001661854203,470.35,score 60 coût 4.7%
+2026-12-04 20:33:38,prudente,VENTE,OPCAT,0.0002705,3.90,trailing-stop PnL +0.28$ coût 1.0%
+2026-12-04 20:33:38,prudente,ACHAT,OPCAT,0.0002732952391,7.26,score 75 coût 1.0%
+2026-12-04 20:34:37,actuelle,VENTE,BTC,0.0002537,231.10,palier +50% PnL +75.88$ coût 2.5%
+2026-12-04 20:34:37,hasard,VENTE,Warren,0.01326,286.89,durée max 12h PnL -91.52$ coût 1.9%
+2026-12-04 20:34:37,hasard,ACHAT,BTC,0.0002621858157,377.68,score 45 coût 3.3%
+2026-12-04 20:35:38,actuelle,VENTE,OPCAT,0.0003526,232.73,palier +50% PnL +77.08$ coût 1.9%
