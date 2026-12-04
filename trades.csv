@@ -3426,3 +3426,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-04 11:40,2026-12-04 11:43,prudente,Jesus,tendance,stop-loss (-21%),0.05,-22.07,70,65041,11.9,6.1,2.005,0.497,24.8,56.99,4948,0
 2026-12-04 11:40,2026-12-04 11:45,actuelle,Jesus,tendance,stop-loss (-30%),0.08,-31.73,70,65041,11.9,6.1,2.005,0.497,24.8,56.99,4948,0
 2026-12-04 08:48,2026-12-04 12:12,actuelle,SQI,tendance,stop-loss (-30%),3.4,-32.62,61,29232,6.22,15.2,0.578,0.734,2.82,0.49,6.13,0
+2026-12-04 08:33,2026-12-04 12:33,hasard,OPCAT,profil+tendance,trailing-stop,4.0,31.8,50,31593,3.99,11.2,0.883,0.566,-0.81,33.54,-32.67,0
