@@ -7596,3 +7596,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 11:09:24,hasard,VENTE,OPCAT,0.0001971,187.17,palier +50% PnL +60.97$ coût 1.9%
 2026-12-04 11:14:25,prudente,VENTE,SQI,0.0002429,4.85,palier +30% PnL +1.22$ coût 1.0%
 2026-12-04 11:15:24,prudente,VENTE,SQI,0.00019,3.79,trailing-stop PnL +0.16$ coût 1.0%
+2026-12-04 11:40:25,prudente,ACHAT,Jesus,0.0007823171738,7.27,score 70 coût 1.0%
+2026-12-04 11:40:25,actuelle,ACHAT,Jesus,0.0007933014515,468.55,score 70 coût 2.4%
