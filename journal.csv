@@ -7624,3 +7624,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 18:03:38,hasard,VENTE,Seg,0.0003141,204.82,palier +50% PnL +81.63$ coût 2.1%
 2026-12-04 18:05:38,prudente,ACHAT,Seg,0.0003153419966,7.24,score 73 coût 1.0%
 2026-12-04 18:05:38,agressive,VENTE,OPCAT,0.0001101,107.18,stop-loss (-40%) PnL -75.92$ coût 1.7%
+2026-12-04 18:16:37,hasard,VENTE,QEPE,0.00121,238.89,stop-loss (-36%) PnL -140.85$ coût 1.6%
+2026-12-04 18:17:37,actuelle,VENTE,CHAIN,0.0001321,300.93,stop-loss (-34%) PnL -165.77$ coût 3.0%
