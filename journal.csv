@@ -7689,3 +7689,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 22:37:37,agressive,ACHAT,Seg,0.0002494576066,189.33,score 69 coût 2.2%
 2026-12-04 22:42:37,prudente,VENTE,QI,0.003553,3.99,trailing-stop PnL +0.36$ coût 1.0%
 2026-12-04 22:54:37,hasard,ACHAT,STC,0.001009873202,367.28,score 56 coût 2.1%
+2026-12-04 22:58:38,hasard,VENTE,Suzy,0.0001695,255.78,stop-loss (-31%) PnL -126.29$ coût 2.9%
