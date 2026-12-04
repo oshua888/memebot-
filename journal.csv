@@ -7604,3 +7604,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 12:33:25,hasard,VENTE,OPCAT,0.0001657,316.86,trailing-stop PnL +60.64$ coût 2.7%
 2026-12-04 12:33:25,hasard,ACHAT,OPCAT,0.0001707476995,381.87,score 41 coût 3.0%
 2026-12-04 12:34:25,prudente,ACHAT,SQI,0.0001771411242,7.26,score 73 coût 1.1%
+2026-12-04 12:38:25,hasard,VENTE,Jesus,0.0003922,236.20,stop-loss (-37%) PnL -146.71$ coût 2.0%
+2026-12-04 12:38:25,hasard,ACHAT,QEPE,0.001892640972,379.74,score 79 coût 1.8%
