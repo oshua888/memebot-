@@ -7679,3 +7679,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 22:05:36,prudente,VENTE,QI,0.004195,4.71,palier +30% PnL +1.08$ coût 1.0%
 2026-12-04 22:08:38,hasard,ACHAT,TFEX,0.0001529305482,383.13,score 50 coût 3.3%
 2026-12-04 22:10:40,hasard,ACHAT,Suzy,0.0002458716717,382.07,score 45 coût 3.2%
+2026-12-04 22:17:38,actuelle,ACHAT,Seg,0.0002642880613,477.19,score 83 coût 3.8%
+2026-12-04 22:17:38,hasard,ACHAT,Seg,0.0002628390871,381.73,score 83 coût 3.3%
+2026-12-04 22:18:38,actuelle,VENTE,OPCAT,0.0006028,402.73,trailing-stop PnL +244.72$ coût 2.2%
+2026-12-04 22:18:38,hasard,VENTE,OPCAT,0.0006028,309.78,trailing-stop PnL +183.11$ coût 1.9%
