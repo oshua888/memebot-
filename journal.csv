@@ -7630,3 +7630,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 18:26:38,actuelle,ACHAT,POINTLESS,0.0002460484699,466.19,score 60 coût 3.9%
 2026-12-04 18:26:38,agressive,ACHAT,POINTLESS,0.0002418581693,182.27,score 60 coût 2.1%
 2026-12-04 18:34:38,prudente,ACHAT,POINTLESS,0.0002355368405,7.25,score 75 coût 1.0%
+2026-12-04 18:36:38,actuelle,VENTE,Seg,0.0003799,309.38,palier +100% PnL +153.92$ coût 2.5%
+2026-12-04 18:36:38,agressive,VENTE,Seg,0.0003799,120.43,palier +100% PnL +61.66$ coût 1.6%
+2026-12-04 18:36:38,hasard,VENTE,Seg,0.0003799,251.17,palier +100% PnL +126.12$ coût 2.2%
