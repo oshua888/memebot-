@@ -7683,3 +7683,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-04 22:17:38,hasard,ACHAT,Seg,0.0002628390871,381.73,score 83 coût 3.3%
 2026-12-04 22:18:38,actuelle,VENTE,OPCAT,0.0006028,402.73,trailing-stop PnL +244.72$ coût 2.2%
 2026-12-04 22:18:38,hasard,VENTE,OPCAT,0.0006028,309.78,trailing-stop PnL +183.11$ coût 1.9%
+2026-12-04 22:31:38,hasard,ACHAT,CHAD,0.0002023498212,379.37,score 53 coût 3.6%
+2026-12-04 22:32:38,hasard,VENTE,CHAD,1.427e-06,2.64,stop-loss (-99%) PnL -376.73$ coût 1.3%
