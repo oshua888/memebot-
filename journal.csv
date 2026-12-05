@@ -7714,3 +7714,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 04:41:32,actuelle,ACHAT,QAURA,0.002922736108,454.07,score 70 coût 1.8%
 2026-12-05 04:41:32,agressive,ACHAT,QAURA,0.002908651976,176.33,score 70 coût 1.3%
 2026-12-05 04:41:32,hasard,ACHAT,QAURA,0.00291760449,352.87,score 70 coût 1.6%
+2026-12-05 04:59:32,actuelle,VENTE,P=NIS,0.000544,311.00,stop-loss (-30%) PnL -144.44$ coût 2.2%
+2026-12-05 05:00:32,prudente,VENTE,QAURA,0.002147,5.38,stop-loss (-26%) PnL -1.96$ coût 1.0%
