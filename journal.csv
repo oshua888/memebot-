@@ -7716,3 +7716,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 04:41:32,hasard,ACHAT,QAURA,0.00291760449,352.87,score 70 coût 1.6%
 2026-12-05 04:59:32,actuelle,VENTE,P=NIS,0.000544,311.00,stop-loss (-30%) PnL -144.44$ coût 2.2%
 2026-12-05 05:00:32,prudente,VENTE,QAURA,0.002147,5.38,stop-loss (-26%) PnL -1.96$ coût 1.0%
+2026-12-05 05:15:33,hasard,ACHAT,NONCE,0.0001468161708,353.38,score 37 coût 3.8%
+2026-12-05 05:17:32,hasard,VENTE,NONCE,8.849e-05,206.44,stop-loss (-40%) PnL -146.94$ coût 3.1%
+2026-12-05 05:17:32,hasard,ACHAT,safecoin,0.0001775204869,350.42,score 36 coût 3.6%
