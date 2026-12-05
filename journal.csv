@@ -7775,3 +7775,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 22:06:09,hasard,ACHAT,QXM,0.000191028274,325.11,score 74 coût 3.4%
 2026-12-05 22:29:10,prudente,VENTE,P=U55Y,0.0004945,4.83,palier +30% PnL +1.18$ coût 1.0%
 2026-12-05 22:43:10,hasard,VENTE,P=U55Y,0.0005107,161.58,palier +50% PnL +52.62$ coût 1.7%
+2026-12-05 22:45:12,actuelle,VENTE,P=U55Y,0.000518,215.38,palier +50% PnL +70.80$ coût 1.9%
+2026-12-05 22:46:09,prudente,VENTE,P=U55Y,0.0001391,1.36,stop-loss (-62%) PnL -2.29$ coût 1.0%
+2026-12-05 22:46:09,actuelle,VENTE,P=U55Y,0.0001391,117.34,stop-loss (-59%) PnL -176.21$ coût 2.0%
+2026-12-05 22:46:09,agressive,VENTE,P=U55Y,0.0001391,56.77,stop-loss (-67%) PnL -115.60$ coût 1.5%
+2026-12-05 22:46:09,agressive,ACHAT,MoonBoy,0.0004145988964,168.62,score 51 coût 1.4%
+2026-12-05 22:46:09,hasard,VENTE,P=U55Y,0.0001391,89.30,stop-loss (-59%) PnL -131.93$ coût 1.8%
