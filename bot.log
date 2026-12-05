@@ -6149,3 +6149,81 @@ agressive     5734.74$  +473.5%  +4585.17$17481322.10$  199/529     4
 hasard       16276.13$ +1527.6% +15305.80$12425978.35$  440/775     4
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 241 — 2026-12-05 21:54:01 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  6 retenus / 84 ; rejets : liquidité faible ×56, volume faible ×44, trop récent ×34, trop ancien ×20, FDV/liquidité trop élevé ×3, RugCheck: Creator history of rugged tokens ×1
+  [!] tokens : HTTP Error 429: Too Many Requests
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.47$   -27.2%   -271.64$   90.30$  455/351     1
+actuelle     21842.23$ +2084.2% +20809.61$12590809.39$  392/665     1
+agressive     5731.44$  +473.1%  +4585.17$17481322.10$  199/529     4
+hasard       16276.51$ +1527.7% +15305.80$12425978.35$  440/775     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 242 — 2026-12-05 21:55:01 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/latest/v1 : HTTP Error 429: Too Many Requests
+  [!] dexscreener /token-boosts/top/v1 : HTTP Error 429: Too Many Requests
+  [!] dexscreener /token-profiles/latest/v1 : HTTP Error 429: Too Many Requests
+  38 tokens trouvés, analyse en cours…
+  [!] tokens : HTTP Error 429: Too Many Requests
+  [!] tokens : HTTP Error 429: Too Many Requests
+  0 retenus / 0 ; rejets : 
+  [!] tokens : HTTP Error 429: Too Many Requests
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.47$   -27.2%   -271.64$   90.30$  455/351     1
+actuelle     21842.23$ +2084.2% +20809.61$12590809.39$  392/665     1
+agressive     5731.44$  +473.1%  +4585.17$17481322.10$  199/529     4
+hasard       16276.51$ +1527.7% +15305.80$12425978.35$  440/775     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 243 — 2026-12-05 21:56:01 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  6 retenus / 84 ; rejets : liquidité faible ×57, volume faible ×44, trop récent ×34, trop ancien ×20, FDV/liquidité trop élevé ×3, RugCheck: Creator history of rugged tokens ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.33$   -27.2%   -271.64$   90.30$  455/351     1
+actuelle     21833.04$ +2083.3% +20809.61$12590809.39$  392/665     1
+agressive     5736.70$  +473.7%  +4585.17$17481322.10$  199/529     4
+hasard       16271.02$ +1527.1% +15305.80$12425978.35$  440/775     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 244 — 2026-12-05 21:57:01 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  6 retenus / 84 ; rejets : liquidité faible ×56, volume faible ×44, trop récent ×34, trop ancien ×20, FDV/liquidité trop élevé ×3, RugCheck: Creator history of rugged tokens ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.23$   -27.2%   -271.64$   90.30$  455/351     1
+actuelle     21826.67$ +2082.7% +20809.61$12590809.39$  392/665     1
+agressive     5732.97$  +473.3%  +4585.17$17481322.10$  199/529     4
+hasard       16262.15$ +1526.2% +15305.80$12425978.35$  440/775     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 245 — 2026-12-05 21:58:01 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/latest/v1 : HTTP Error 429: Too Many Requests
+  [!] dexscreener /token-boosts/top/v1 : HTTP Error 429: Too Many Requests
+  [!] dexscreener /token-profiles/latest/v1 : HTTP Error 429: Too Many Requests
+  40 tokens trouvés, analyse en cours…
+  [!] tokens : HTTP Error 429: Too Many Requests
+  [!] tokens : HTTP Error 429: Too Many Requests
+  0 retenus / 0 ; rejets : 
+  [!] tokens : HTTP Error 429: Too Many Requests
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       728.23$   -27.2%   -271.64$   90.30$  455/351     1
+actuelle     21826.67$ +2082.7% +20809.61$12590809.39$  392/665     1
+agressive     5732.97$  +473.3%  +4585.17$17481322.10$  199/529     4
+hasard       16262.15$ +1526.2% +15305.80$12425978.35$  440/775     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
