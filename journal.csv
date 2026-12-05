@@ -7769,3 +7769,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 20:38:09,prudente,ACHAT,QI,0.002781897837,7.31,score 75 coût 1.0%
 2026-12-05 20:45:10,agressive,VENTE,P=NIS,0.0005193,104.59,stop-loss (-40%) PnL -72.95$ coût 1.4%
 2026-12-05 20:55:08,prudente,VENTE,QI,0.00214,5.57,stop-loss (-23%) PnL -1.74$ coût 1.0%
+2026-12-05 22:06:09,prudente,ACHAT,QXM,0.0001867461204,7.28,score 74 coût 1.1%
+2026-12-05 22:06:09,actuelle,ACHAT,QXM,0.0001925300886,436.57,score 74 coût 4.2%
+2026-12-05 22:06:09,agressive,ACHAT,QXM,0.000188962682,171.80,score 74 coût 2.3%
+2026-12-05 22:06:09,hasard,ACHAT,QXM,0.000191028274,325.11,score 74 coût 3.4%
