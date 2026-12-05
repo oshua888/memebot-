@@ -7744,3 +7744,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 13:36:54,hasard,ACHAT,SQI,0.0001983558353,335.49,score 28 coût 3.4%
 2026-12-05 13:43:53,hasard,VENTE,Jesus,0.000368,224.63,stop-loss (-33%) PnL -118.00$ coût 2.0%
 2026-12-05 14:02:53,hasard,VENTE,QBTC,0.0004534,231.92,stop-loss (-32%) PnL -116.81$ coût 2.1%
+2026-12-05 17:54:08,actuelle,VENTE,QAURA,0.002056,314.17,durée max 12h PnL -139.90$ coût 1.6%
+2026-12-05 17:54:08,actuelle,VENTE,QI,0.00224,279.57,stop-loss (-36%) PnL -163.97$ coût 1.6%
+2026-12-05 17:54:08,hasard,VENTE,QAURA,0.002056,244.94,durée max 12h PnL -107.94$ coût 1.5%
+2026-12-05 17:54:08,hasard,VENTE,QI,0.00224,223.36,stop-loss (-35%) PnL -124.04$ coût 1.4%
