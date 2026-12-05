@@ -7764,3 +7764,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 19:34:13,hasard,ACHAT,Trev,0.0001761860372,328.88,score 37 coût 3.5%
 2026-12-05 19:37:12,hasard,VENTE,Trev,0.000121,219.04,stop-loss (-31%) PnL -109.85$ coût 3.0%
 2026-12-05 20:25:09,actuelle,VENTE,QUANTONK,0.0005441,324.59,trailing-stop PnL +30.77$ coût 2.4%
+2026-12-05 20:35:09,agressive,VENTE,QAURA,0.001007,60.33,stop-loss (-65%) PnL -116.00$ coût 1.2%
+2026-12-05 20:35:09,agressive,ACHAT,P=U55Y,0.0004160498251,172.37,score 52 coût 1.8%
+2026-12-05 20:38:09,prudente,ACHAT,QI,0.002781897837,7.31,score 75 coût 1.0%
