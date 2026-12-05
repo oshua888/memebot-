@@ -7763,3 +7763,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-05 19:30:12,hasard,VENTE,Blep,0.0001482,186.49,stop-loss (-42%) PnL -143.54$ coût 2.5%
 2026-12-05 19:34:13,hasard,ACHAT,Trev,0.0001761860372,328.88,score 37 coût 3.5%
 2026-12-05 19:37:12,hasard,VENTE,Trev,0.000121,219.04,stop-loss (-31%) PnL -109.85$ coût 3.0%
+2026-12-05 20:25:09,actuelle,VENTE,QUANTONK,0.0005441,324.59,trailing-stop PnL +30.77$ coût 2.4%
