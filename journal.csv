@@ -7801,3 +7801,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 02:13:05,hasard,VENTE,QXM,0.0002871,158.15,palier +50% PnL +50.87$ coût 1.9%
 2026-12-06 02:19:05,prudente,VENTE,Blep,0.0002233,4.75,trailing-stop PnL +1.11$ coût 1.0%
 2026-12-06 02:19:05,prudente,ACHAT,Blep,0.0002256285552,7.29,score 78 coût 1.0%
+2026-12-06 02:47:06,actuelle,ACHAT,QUANTONK,0.0006002642048,438.43,score 69 coût 2.7%
+2026-12-06 02:48:06,prudente,ACHAT,QUANTONK,0.0006217264942,7.29,score 70 coût 1.0%
