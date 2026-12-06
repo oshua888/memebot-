@@ -7814,3 +7814,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 04:20:06,actuelle,VENTE,QXM,0.000291,212.92,palier +50% PnL +68.85$ coût 2.2%
 2026-12-06 04:25:06,actuelle,VENTE,QUANTONK,0.0004068,289.95,stop-loss (-32%) PnL -148.47$ coût 2.4%
 2026-12-06 04:40:06,agressive,VENTE,QUANTONK,0.0003547,94.70,stop-loss (-43%) PnL -72.75$ coût 1.5%
+2026-12-06 05:02:05,hasard,ACHAT,FEPE,0.000200623698,327.07,score 37 coût 3.3%
+2026-12-06 05:03:06,hasard,ACHAT,JIMMY,0.0001873147362,326.72,score 18 coût 2.7%
