@@ -7795,3 +7795,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 01:37:05,hasard,VENTE,SQI,0.0001898,310.79,durée max 12h PnL -24.70$ coût 3.2%
 2026-12-06 01:38:04,prudente,ACHAT,Blep,0.0001694605837,7.28,score 78 coût 1.0%
 2026-12-06 01:58:04,prudente,VENTE,Blep,0.0002206,4.69,palier +30% PnL +1.05$ coût 1.0%
+2026-12-06 02:02:04,prudente,VENTE,MEMESTONK,0.002242,5.67,stop-loss (-21%) PnL -1.59$ coût 1.0%
+2026-12-06 02:02:04,actuelle,VENTE,MEMESTONK,0.002242,330.49,trailing-stop PnL +40.28$ coût 1.7%
+2026-12-06 02:02:04,hasard,VENTE,MEMESTONK,0.002242,247.00,trailing-stop PnL +30.99$ coût 1.5%
