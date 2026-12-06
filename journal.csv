@@ -7843,3 +7843,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 10:05:45,hasard,ACHAT,MEMESTONK,0.003333661614,323.01,score 74 coût 1.5%
 2026-12-06 11:04:44,agressive,VENTE,QXM,0.0002985,178.23,trailing-stop PnL +63.13$ coût 2.0%
 2026-12-06 11:06:44,agressive,ACHAT,MEMESTONK,0.002978298208,160.89,score 60 coût 1.3%
+2026-12-06 12:00:44,agressive,VENTE,PMC,0.0004114,96.83,stop-loss (-40%) PnL -67.17$ coût 1.5%
