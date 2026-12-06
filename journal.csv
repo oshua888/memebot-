@@ -7861,3 +7861,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 17:02:37,prudente,VENTE,QROLL,0.000477,5.72,stop-loss (-20%) PnL -1.52$ coût 1.0%
 2026-12-06 17:03:37,hasard,VENTE,JIMMY,0.0001555,264.51,durée max 12h PnL -62.21$ coût 2.5%
 2026-12-06 17:03:37,hasard,ACHAT,Blip,0.0006082612559,312.54,score 71 coût 1.9%
+2026-12-06 17:07:38,prudente,ACHAT,TEST,0.0001648151168,7.22,score 77 coût 1.1%
+2026-12-06 17:07:38,actuelle,ACHAT,TEST,0.0001696355816,421.14,score 77 coût 4.0%
+2026-12-06 17:07:38,agressive,ACHAT,TEST,0.0001665377536,155.14,score 77 coût 2.1%
+2026-12-06 17:11:38,actuelle,VENTE,QROLL,0.0004124,280.76,stop-loss (-32%) PnL -142.53$ coût 2.3%
