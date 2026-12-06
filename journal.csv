@@ -7903,3 +7903,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 21:49:38,actuelle,ACHAT,qrBTC,0.001021811958,411.07,score 80 coût 2.2%
 2026-12-06 21:50:39,prudente,VENTE,qrBTC,0.0007805,4.96,stop-loss (-31%) PnL -2.25$ coût 1.0%
 2026-12-06 21:51:39,actuelle,VENTE,qrBTC,0.0006994,275.82,stop-loss (-32%) PnL -135.24$ coût 2.0%
+2026-12-06 23:11:16,prudente,ACHAT,QBTC,0.0001703785304,7.18,score 72 coût 1.1%
+2026-12-06 23:11:16,agressive,VENTE,MoonBoy,0.00039,156.36,durée max 24h PnL -12.26$ coût 1.4%
+2026-12-06 23:11:16,agressive,ACHAT,QBTC,0.0001722389254,151.61,score 72 coût 2.2%
+2026-12-06 23:11:16,hasard,VENTE,LAURA,7.584e-05,80.82,stop-loss (-73%) PnL -218.94$ coût 1.7%
+2026-12-06 23:11:16,hasard,ACHAT,OPCAT,0.0005033457005,295.29,score 46 coût 2.0%
