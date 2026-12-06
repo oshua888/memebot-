@@ -7882,3 +7882,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 19:45:38,actuelle,VENTE,PQC,0.0001042,229.17,stop-loss (-42%) PnL -181.70$ coût 3.2%
 2026-12-06 19:59:38,hasard,VENTE,MoonBoy,0.000394,263.18,durée max 12h PnL -61.48$ coût 1.7%
 2026-12-06 20:00:38,hasard,VENTE,qrBTC,0.000682,297.81,durée max 12h PnL -26.51$ coût 2.1%
+2026-12-06 20:17:39,prudente,ACHAT,NYSE,0.0001489577673,7.19,score 70 coût 1.1%
+2026-12-06 20:17:39,hasard,ACHAT,NYSE,0.000152447898,306.63,score 70 coût 3.4%
