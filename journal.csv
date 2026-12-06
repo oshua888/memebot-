@@ -7825,3 +7825,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 07:45:47,agressive,VENTE,QXM,0.0003948,116.60,palier +100% PnL +59.91$ coût 1.6%
 2026-12-06 07:45:47,hasard,VENTE,QXM,0.0003948,220.43,palier +100% PnL +111.52$ coût 2.1%
 2026-12-06 07:51:46,hasard,VENTE,P=NIS,0.0003424,221.75,stop-loss (-31%) PnL -103.93$ coût 1.9%
+2026-12-06 07:58:47,actuelle,ACHAT,PMC,0.000523906829,440.21,score 60 coût 2.8%
+2026-12-06 07:58:47,hasard,ACHAT,MoonBoy,0.0004777199684,324.66,score 45 coût 1.8%
+2026-12-06 07:59:47,hasard,ACHAT,qrBTC,0.0007273494497,324.31,score 34 coût 2.2%
