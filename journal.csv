@@ -7832,3 +7832,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 08:16:46,actuelle,VENTE,QXM,0.0003287,243.95,trailing-stop PnL +97.70$ coût 2.3%
 2026-12-06 08:16:46,hasard,VENTE,QXM,0.0003287,183.70,trailing-stop PnL +74.79$ coût 2.0%
 2026-12-06 08:16:46,hasard,ACHAT,Pinu,0.0001528893167,324.64,score 62 coût 3.4%
+2026-12-06 08:26:45,prudente,ACHAT,PMC,0.0006558665649,7.25,score 74 coût 1.0%
+2026-12-06 08:26:45,actuelle,VENTE,Pinu,0.0001059,287.03,stop-loss (-32%) PnL -153.35$ coût 3.7%
+2026-12-06 08:26:45,hasard,VENTE,Pinu,0.0001059,218.10,stop-loss (-31%) PnL -106.55$ coût 3.0%
