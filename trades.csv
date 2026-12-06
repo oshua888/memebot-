@@ -3510,3 +3510,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-05 23:58,2026-12-06 02:02,prudente,MEMESTONK,profil,stop-loss (-21%),2.07,-21.87,81,112022,25.1,3.0,2.214,0.703,-3.38,56.87,3770,0
 2026-12-05 23:05,2026-12-06 02:02,actuelle,MEMESTONK,profil,trailing-stop,2.95,25.47,64,91003,20.87,2.1,1.038,0.658,-1.42,9.18,2513,0
 2026-12-05 23:05,2026-12-06 02:02,hasard,MEMESTONK,profil,trailing-stop,2.95,25.95,64,91003,20.87,2.1,1.038,0.658,-1.42,9.18,2513,0
+2026-12-06 01:38,2026-12-06 02:19,prudente,Blep,tendance,trailing-stop,0.68,29.63,78,29206,5.74,8.8,3.245,0.604,-8.39,47.67,5.24,0
