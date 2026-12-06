@@ -7885,3 +7885,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 20:17:39,prudente,ACHAT,NYSE,0.0001489577673,7.19,score 70 coût 1.1%
 2026-12-06 20:17:39,hasard,ACHAT,NYSE,0.000152447898,306.63,score 70 coût 3.4%
 2026-12-06 20:22:38,prudente,VENTE,NYSE,0.0001182,5.64,stop-loss (-21%) PnL -1.54$ coût 1.1%
+2026-12-06 20:45:38,actuelle,VENTE,QBTC,0.0001261,276.52,stop-loss (-31%) PnL -137.87$ coût 3.5%
+2026-12-06 20:45:38,hasard,VENTE,QBTC,0.0001261,206.21,stop-loss (-30%) PnL -98.30$ coût 2.9%
