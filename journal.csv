@@ -7794,3 +7794,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 01:33:06,prudente,VENTE,Blep,0.0001825,2.50,trailing-stop PnL +0.69$ coût 1.0%
 2026-12-06 01:37:05,hasard,VENTE,SQI,0.0001898,310.79,durée max 12h PnL -24.70$ coût 3.2%
 2026-12-06 01:38:04,prudente,ACHAT,Blep,0.0001694605837,7.28,score 78 coût 1.0%
+2026-12-06 01:58:04,prudente,VENTE,Blep,0.0002206,4.69,palier +30% PnL +1.05$ coût 1.0%
