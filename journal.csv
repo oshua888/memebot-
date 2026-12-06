@@ -7897,3 +7897,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 21:37:38,actuelle,VENTE,qrBTC,0.001261,237.91,palier +50% PnL +104.29$ coût 1.6%
 2026-12-06 21:38:38,actuelle,VENTE,qrBTC,0.001482,283.67,palier +100% PnL +148.03$ coût 1.7%
 2026-12-06 21:41:38,prudente,VENTE,qrBTC,0.00114,2.76,trailing-stop PnL +0.97$ coût 1.0%
+2026-12-06 21:47:38,prudente,ACHAT,qrBTC,0.001123338372,7.21,score 77 coût 1.0%
+2026-12-06 21:47:38,hasard,ACHAT,LAURA,0.0002765853001,299.76,score 48 coût 2.3%
+2026-12-06 21:49:38,actuelle,VENTE,qrBTC,0.001,191.64,trailing-stop PnL +56.00$ coût 1.6%
+2026-12-06 21:49:38,actuelle,ACHAT,qrBTC,0.001021811958,411.07,score 80 coût 2.2%
+2026-12-06 21:50:39,prudente,VENTE,qrBTC,0.0007805,4.96,stop-loss (-31%) PnL -2.25$ coût 1.0%
+2026-12-06 21:51:39,actuelle,VENTE,qrBTC,0.0006994,275.82,stop-loss (-32%) PnL -135.24$ coût 2.0%
