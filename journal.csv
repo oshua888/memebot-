@@ -7804,3 +7804,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 02:47:06,actuelle,ACHAT,QUANTONK,0.0006002642048,438.43,score 69 coût 2.7%
 2026-12-06 02:48:06,prudente,ACHAT,QUANTONK,0.0006217264942,7.29,score 70 coût 1.0%
 2026-12-06 02:52:06,hasard,ACHAT,P=NIS,0.0004931217836,325.68,score 41 coût 2.1%
+2026-12-06 03:19:06,agressive,VENTE,SQI,7.032e-05,74.24,stop-loss (-57%) PnL -101.46$ coût 1.7%
+2026-12-06 03:19:06,agressive,ACHAT,QUANTONK,0.0006178258503,167.45,score 64 coût 1.6%
+2026-12-06 03:21:06,prudente,VENTE,Blep,0.0001783,5.70,stop-loss (-21%) PnL -1.59$ coût 1.0%

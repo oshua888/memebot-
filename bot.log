@@ -5624,3 +5624,71 @@ agressive     5719.71$  +472.0%  +4469.57$17481329.15$  199/530     5
 hasard       16293.65$ +1529.4% +15232.19$12426029.71$  444/778     3
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 201 — 2026-12-06 03:16:59 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 87 ; rejets : liquidité faible ×60, volume faible ×48, trop récent ×36, trop ancien ×19, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 35% ×1, RugCheck: top 10 détient 39% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       727.30$   -27.3%   -271.20$   91.13$  461/354     2
+actuelle     21896.96$ +2089.7% +20814.51$12590862.12$  395/666     2
+agressive     5715.68$  +471.6%  +4469.57$17481329.15$  199/530     5
+hasard       16289.47$ +1528.9% +15232.19$12426029.71$  444/778     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 202 — 2026-12-06 03:17:59 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 87 ; rejets : liquidité faible ×60, volume faible ×48, trop récent ×35, trop ancien ×19, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 35% ×1, RugCheck: top 10 détient 39% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       727.33$   -27.3%   -271.20$   91.13$  461/354     2
+actuelle     21917.63$ +2091.8% +20814.51$12590862.12$  395/666     2
+agressive     5727.17$  +472.7%  +4469.57$17481329.15$  199/530     5
+hasard       16298.11$ +1529.8% +15232.19$12426029.71$  444/778     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 203 — 2026-12-06 03:18:59 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  7 retenus / 85 ; rejets : liquidité faible ×57, volume faible ×46, trop récent ×34, trop ancien ×19, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 35% ×1, RugCheck: top 10 détient 39% ×1
+  [agressive] VENTE SQI @ 7.032e-05$ — 74.24$ stop-loss (-57%) PnL -101.46$ coût 1.7%
+  [agressive] ACHAT QUANTONK @ 0.00061782585$ — 167.45$ score 64 coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       727.48$   -27.3%   -271.20$   91.13$  461/354     2
+actuelle     21911.16$ +2091.1% +20814.51$12590862.12$  395/666     2
+agressive     5576.23$  +457.6%  +4368.11$17481333.18$  199/531     5
+hasard       16297.64$ +1529.8% +15232.19$12426029.71$  444/778     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 204 — 2026-12-06 03:19:59 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 87 ; rejets : liquidité faible ×58, volume faible ×47, trop récent ×36, trop ancien ×19, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 35% ×1, RugCheck: top 10 détient 39% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       727.15$   -27.3%   -271.20$   91.13$  461/354     2
+actuelle     21933.66$ +2093.4% +20814.51$12590862.12$  395/666     2
+agressive     5589.70$  +459.0%  +4368.11$17481333.18$  199/531     5
+hasard       16317.36$ +1531.7% +15232.19$12426029.71$  444/778     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 205 — 2026-12-06 03:20:59 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  7 retenus / 87 ; rejets : liquidité faible ×58, volume faible ×47, trop récent ×36, trop ancien ×19, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 35% ×1, RugCheck: top 10 détient 39% ×1
+  [prudente] VENTE Blep @ 0.0001783$ — 5.70$ stop-loss (-21%) PnL -1.59$ coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       726.60$   -27.3%   -272.78$   91.19$  461/355     1
+actuelle     21930.67$ +2093.1% +20814.51$12590862.12$  395/666     2
+agressive     5586.55$  +458.7%  +4368.11$17481333.18$  199/531     5
+hasard       16333.11$ +1533.3% +15232.19$12426029.71$  444/778     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
