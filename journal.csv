@@ -7821,3 +7821,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 07:13:46,hasard,VENTE,MoonBoy,0.0004458,369.69,durée max 12h PnL +39.45$ coût 1.9%
 2026-12-06 07:13:46,hasard,ACHAT,PMC,0.0006865337184,324.14,score 39 coût 2.2%
 2026-12-06 07:42:47,hasard,VENTE,PMC,0.0004435,205.32,stop-loss (-35%) PnL -118.82$ coût 1.9%
+2026-12-06 07:45:47,actuelle,VENTE,QXM,0.0003948,292.64,palier +100% PnL +146.39$ coût 2.4%
+2026-12-06 07:45:47,agressive,VENTE,QXM,0.0003948,116.60,palier +100% PnL +59.91$ coût 1.6%
+2026-12-06 07:45:47,hasard,VENTE,QXM,0.0003948,220.43,palier +100% PnL +111.52$ coût 2.1%
