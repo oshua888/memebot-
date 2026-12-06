@@ -7019,3 +7019,72 @@ agressive     5146.99$  +414.7%  +4234.54$17481374.24$  203/536     5
 hasard       14985.68$ +1398.6% +13999.10$12426229.50$  447/792     1
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 306 — 2026-12-06 21:37:32 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  9 retenus / 85 ; rejets : liquidité faible ×62, volume faible ×47, trop récent ×36, trop ancien ×12, FDV/liquidité trop élevé ×3
+  [prudente] VENTE qrBTC @ 0.001261$ — 3.06$ palier +60% PnL +1.26$ coût 1.0%
+  [actuelle] VENTE qrBTC @ 0.001261$ — 237.91$ palier +50% PnL +104.29$ coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       720.88$   -27.9%   -280.39$   92.06$  463/361     1
+actuelle     20557.86$ +1955.8% +19349.25$12591102.59$  399/677     1
+agressive     5195.43$  +419.5%  +4234.54$17481374.24$  203/536     5
+hasard       14983.41$ +1398.3% +13999.10$12426229.50$  447/792     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 307 — 2026-12-06 21:38:32 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  9 retenus / 85 ; rejets : liquidité faible ×63, volume faible ×45, trop récent ×36, trop ancien ×12, FDV/liquidité trop élevé ×3
+  [actuelle] VENTE qrBTC @ 0.001482$ — 283.67$ palier +100% PnL +148.03$ coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       721.41$   -27.9%   -280.39$   92.06$  463/361     1
+actuelle     20645.31$ +1964.5% +19497.28$12591107.43$  400/677     1
+agressive     5236.80$  +423.7%  +4234.54$17481374.24$  203/536     5
+hasard       14987.95$ +1398.8% +13999.10$12426229.50$  447/792     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 308 — 2026-12-06 21:39:32 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 85 ; rejets : liquidité faible ×63, volume faible ×45, trop récent ×36, trop ancien ×12, FDV/liquidité trop élevé ×3
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       721.19$   -27.9%   -280.39$   92.06$  463/361     1
+actuelle     20627.94$ +1962.8% +19497.28$12591107.43$  400/677     1
+agressive     5220.48$  +422.0%  +4234.54$17481374.24$  203/536     5
+hasard       14990.22$ +1399.0% +13999.10$12426229.50$  447/792     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 309 — 2026-12-06 21:40:32 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 86 ; rejets : liquidité faible ×65, volume faible ×48, trop récent ×37, trop ancien ×12, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       721.03$   -27.9%   -280.39$   92.06$  463/361     1
+actuelle     20615.15$ +1961.5% +19497.28$12591107.43$  400/677     1
+agressive     5202.86$  +420.3%  +4234.54$17481374.24$  203/536     5
+hasard       14982.49$ +1398.2% +13999.10$12426229.50$  447/792     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 310 — 2026-12-06 21:41:32 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  8 retenus / 84 ; rejets : liquidité faible ×61, volume faible ×46, trop récent ×35, trop ancien ×12, FDV/liquidité trop élevé ×3
+  [prudente] VENTE qrBTC @ 0.00114$ — 2.76$ trailing-stop PnL +0.97$ coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       720.58$   -27.9%   -279.42$   92.09$  464/361     0
+actuelle     20580.03$ +1958.0% +19497.28$12591107.43$  400/677     1
+agressive     5162.34$  +416.2%  +4234.54$17481374.24$  203/536     5
+hasard       14981.73$ +1398.2% +13999.10$12426229.50$  447/792     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
