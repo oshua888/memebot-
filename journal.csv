@@ -7808,3 +7808,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 03:19:06,agressive,ACHAT,QUANTONK,0.0006178258503,167.45,score 64 coût 1.6%
 2026-12-06 03:21:06,prudente,VENTE,Blep,0.0001783,5.70,stop-loss (-21%) PnL -1.59$ coût 1.0%
 2026-12-06 04:11:06,agressive,VENTE,SLOP,0.0004429,139.10,trailing-stop PnL +72.32$ coût 1.6%
+2026-12-06 04:12:06,agressive,VENTE,FUNNY,0.0002803,217.08,durée max 24h PnL +38.84$ coût 2.3%
+2026-12-06 04:12:06,agressive,ACHAT,Blep,0.0002097420244,166.26,score 53 coût 2.0%
+2026-12-06 04:15:06,prudente,VENTE,QUANTONK,0.0004535,5.26,stop-loss (-27%) PnL -2.03$ coût 1.0%
