@@ -7829,3 +7829,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 07:58:47,hasard,ACHAT,MoonBoy,0.0004777199684,324.66,score 45 coût 1.8%
 2026-12-06 07:59:47,hasard,ACHAT,qrBTC,0.0007273494497,324.31,score 34 coût 2.2%
 2026-12-06 08:04:46,actuelle,ACHAT,Pinu,0.000156523174,440.38,score 62 coût 4.3%
+2026-12-06 08:16:46,actuelle,VENTE,QXM,0.0003287,243.95,trailing-stop PnL +97.70$ coût 2.3%
+2026-12-06 08:16:46,hasard,VENTE,QXM,0.0003287,183.70,trailing-stop PnL +74.79$ coût 2.0%
+2026-12-06 08:16:46,hasard,ACHAT,Pinu,0.0001528893167,324.64,score 62 coût 3.4%
