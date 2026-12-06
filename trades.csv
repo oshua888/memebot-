@@ -3513,3 +3513,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-06 01:38,2026-12-06 02:19,prudente,Blep,tendance,trailing-stop,0.68,29.63,78,29206,5.74,8.8,3.245,0.604,-8.39,47.67,5.24,0
 2026-12-05 18:01,2026-12-06 03:19,agressive,SQI,tendance,stop-loss (-57%),9.3,-57.75,50,26474,6.04,48.4,0.281,0.692,0.99,-17.64,0.65,0
 2026-12-06 02:19,2026-12-06 03:21,prudente,Blep,tendance,stop-loss (-21%),1.03,-21.8,78,34062,6.55,9.5,2.873,0.607,-12.01,36.05,71.71,0
+2026-12-03 14:23,2026-12-06 04:11,agressive,SLOP,profil,trailing-stop,61.79,135.42,54,30273,6.75,8.2,0.661,0.536,14.45,6.18,20.78,0

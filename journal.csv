@@ -7807,3 +7807,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 03:19:06,agressive,VENTE,SQI,7.032e-05,74.24,stop-loss (-57%) PnL -101.46$ coût 1.7%
 2026-12-06 03:19:06,agressive,ACHAT,QUANTONK,0.0006178258503,167.45,score 64 coût 1.6%
 2026-12-06 03:21:06,prudente,VENTE,Blep,0.0001783,5.70,stop-loss (-21%) PnL -1.59$ coût 1.0%
+2026-12-06 04:11:06,agressive,VENTE,SLOP,0.0004429,139.10,trailing-stop PnL +72.32$ coût 1.6%
