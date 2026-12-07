@@ -7923,3 +7923,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 01:25:16,agressive,VENTE,Blip,0.0003215,87.71,stop-loss (-43%) PnL -67.82$ coût 1.4%
 2026-12-07 01:25:16,agressive,ACHAT,NYSE,0.0001606139137,148.18,score 53 coût 2.1%
 2026-12-07 02:08:15,agressive,VENTE,NYSE,9.274e-05,83.99,stop-loss (-42%) PnL -64.19$ coût 1.8%
+2026-12-07 02:14:37,actuelle,ACHAT,SCHROD,0.0002571404273,405.12,score 67 coût 3.5%
+2026-12-07 02:14:37,agressive,ACHAT,SCHROD,0.0002532155915,146.81,score 67 coût 1.9%
+2026-12-07 02:14:37,hasard,ACHAT,SCHROD,0.0002554149989,291.56,score 67 coût 2.8%
+2026-12-07 02:15:15,prudente,ACHAT,SCHROD,0.000270691622,7.16,score 76 coût 1.0%
