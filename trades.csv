@@ -3573,3 +3573,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-07 00:29,2026-12-07 02:43,agressive,WBTC,profil,stop-loss (-43%),2.23,-43.61,61,37535,8.27,2.5,3.636,0.727,7.82,-32.03,265,0
 2026-12-07 02:14,2026-12-07 03:02,actuelle,SCHROD,profil,trailing-stop,0.79,28.87,67,32710,7.6,2.0,3.166,0.846,-5.53,0.97,358,0
 2026-12-07 02:14,2026-12-07 03:02,hasard,SCHROD,profil,trailing-stop,0.79,30.28,67,32710,7.6,2.0,3.166,0.846,-5.53,0.97,358,0
+2026-12-06 23:11,2026-12-07 03:16,prudente,QBTC,boost,trailing-stop,4.08,25.21,72,26178,6.44,6.4,0.807,0.7,1.83,9.04,87.64,1

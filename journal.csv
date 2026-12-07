@@ -7942,3 +7942,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 03:04:16,actuelle,ACHAT,BITCOINER,0.0004164865106,407.40,score 68 coût 2.4%
 2026-12-07 03:04:16,hasard,ACHAT,BITCOINER,0.00041486162,293.67,score 68 coût 2.0%
 2026-12-07 03:15:17,prudente,VENTE,QBTC,0.0002703,5.64,palier +30% PnL +2.05$ coût 1.0%
+2026-12-07 03:16:17,prudente,VENTE,QBTC,0.0001608,3.35,trailing-stop PnL -0.24$ coût 1.0%
