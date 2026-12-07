@@ -7959,3 +7959,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 06:50:43,actuelle,VENTE,TERELAC,0.0002494,201.89,palier +50% PnL +67.58$ coût 2.2%
 2026-12-07 06:57:39,actuelle,VENTE,TERELAC,0.0001856,302.05,trailing-stop PnL +29.36$ coût 3.2%
 2026-12-07 06:57:39,actuelle,ACHAT,SATINU,0.0006233947785,405.76,score 72 coût 2.5%
+2026-12-07 07:01:40,prudente,ACHAT,TERELAC,0.0001767388595,7.16,score 75 coût 1.1%
+2026-12-07 07:04:40,agressive,VENTE,QROLL,0.0003384,86.38,stop-loss (-44%) PnL -69.30$ coût 1.4%
+2026-12-07 07:04:40,agressive,ACHAT,TERELAC,0.0001523651669,144.47,score 75 coût 2.1%
+2026-12-07 07:05:40,prudente,VENTE,TERELAC,0.0001337,5.36,stop-loss (-24%) PnL -1.80$ coût 1.0%
