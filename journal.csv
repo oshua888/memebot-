@@ -7991,3 +7991,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 16:17:06,prudente,VENTE,LAURA,0.003957,6.68,durée max 8h PnL -0.41$ coût 1.0%
 2026-12-07 16:18:07,agressive,ACHAT,BITCOINER,0.0002494853411,134.50,score 51 coût 1.6%
 2026-12-07 17:06:07,agressive,VENTE,LAURA,0.002551,82.72,stop-loss (-43%) PnL -65.18$ coût 1.2%
+2026-12-07 17:10:06,hasard,VENTE,PumpFrog,0.00163,233.81,trailing-stop PnL +36.19$ coût 1.5%
+2026-12-07 17:11:06,actuelle,VENTE,PumpFrog,0.001495,264.09,stop-loss (-32%) PnL -132.39$ coût 1.6%
