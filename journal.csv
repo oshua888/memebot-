@@ -7993,3 +7993,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 17:06:07,agressive,VENTE,LAURA,0.002551,82.72,stop-loss (-43%) PnL -65.18$ coût 1.2%
 2026-12-07 17:10:06,hasard,VENTE,PumpFrog,0.00163,233.81,trailing-stop PnL +36.19$ coût 1.5%
 2026-12-07 17:11:06,actuelle,VENTE,PumpFrog,0.001495,264.09,stop-loss (-32%) PnL -132.39$ coût 1.6%
+2026-12-07 17:26:07,actuelle,ACHAT,Poppy,0.0003104133442,390.73,score 61 coût 3.0%
+2026-12-07 17:26:07,agressive,ACHAT,Poppy,0.0003063885494,132.94,score 61 coût 1.7%
+2026-12-07 17:26:07,hasard,ACHAT,Poppy,0.0003088523311,290.75,score 61 coût 2.5%
+2026-12-07 17:27:07,hasard,ACHAT,PumpFrog,0.001605466596,290.32,score 30 coût 1.7%
+2026-12-07 17:28:09,hasard,ACHAT,Suzy,0.0004312026131,290.19,score 20 coût 2.2%
+2026-12-07 17:29:07,hasard,ACHAT,JIMMY,0.0001317471689,289.90,score 28 coût 2.8%
