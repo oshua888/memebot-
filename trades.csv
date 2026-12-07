@@ -3588,3 +3588,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-07 06:31,2026-12-07 07:23,actuelle,MEME,profil,stop-loss (-30%),0.87,-31.73,61,56396,11.92,2.0,9.395,0.687,-1.33,80.76,857,0
 2026-12-07 07:17,2026-12-07 07:41,actuelle,TERELAC,boost+profil,trailing-stop,0.4,35.87,60,25512,5.73,3.7,6.332,0.74,5.17,-22.46,470,1
 2026-12-07 07:41,2026-12-07 07:49,actuelle,TERELAC,boost+profil,stop-loss (-41%),0.13,-42.94,75,29932,6.56,4.1,6.252,0.757,-16.6,35.54,666,1
+2026-12-07 06:48,2026-12-07 08:12,prudente,SATINU,profil,stop-loss (-23%),1.4,-23.9,71,49174,10.66,2.0,1.563,0.773,-1.6,22.75,467,0
