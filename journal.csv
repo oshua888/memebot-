@@ -7954,3 +7954,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 06:08:39,actuelle,ACHAT,TERELAC,0.0001622501033,407.00,score 60 coût 4.1%
 2026-12-07 06:31:39,actuelle,ACHAT,MEME,0.0006883931622,405.90,score 61 coût 2.4%
 2026-12-07 06:33:40,prudente,ACHAT,MEME,0.000752529089,7.19,score 77 coût 1.0%
+2026-12-07 06:47:40,prudente,VENTE,MEME,0.0006002,5.67,stop-loss (-20%) PnL -1.51$ coût 1.0%
+2026-12-07 06:48:40,prudente,ACHAT,SATINU,0.000529695871,7.17,score 71 coût 1.0%
+2026-12-07 06:50:43,actuelle,VENTE,TERELAC,0.0002494,201.89,palier +50% PnL +67.58$ coût 2.2%
