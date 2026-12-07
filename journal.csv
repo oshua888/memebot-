@@ -7988,3 +7988,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 16:10:06,hasard,VENTE,Warren,0.01004,316.02,durée max 12h PnL +21.57$ coût 2.1%
 2026-12-07 16:10:06,hasard,VENTE,LAURA,0.004319,277.70,durée max 12h PnL -16.85$ coût 1.4%
 2026-12-07 16:10:06,hasard,VENTE,SCHROD,0.0002197,200.04,stop-loss (-30%) PnL -93.36$ coût 2.3%
+2026-12-07 16:17:06,prudente,VENTE,LAURA,0.003957,6.68,durée max 8h PnL -0.41$ coût 1.0%
+2026-12-07 16:18:07,agressive,ACHAT,BITCOINER,0.0002494853411,134.50,score 51 coût 1.6%
