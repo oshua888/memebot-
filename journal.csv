@@ -7914,3 +7914,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-06 23:59:16,actuelle,ACHAT,WBTC,0.0004941793889,408.36,score 62 coût 2.7%
 2026-12-06 23:59:16,hasard,ACHAT,WBTC,0.0004918405199,294.24,score 62 coût 2.3%
 2026-12-07 00:03:16,prudente,ACHAT,WBTC,0.0004840376892,7.17,score 77 coût 1.0%
+2026-12-07 00:09:16,prudente,VENTE,WBTC,0.0003487,5.12,stop-loss (-28%) PnL -2.06$ coût 1.0%
+2026-12-07 00:10:26,actuelle,VENTE,WBTC,0.0003051,246.18,stop-loss (-38%) PnL -162.18$ coût 2.4%
+2026-12-07 00:10:26,hasard,VENTE,WBTC,0.0003051,178.91,stop-loss (-38%) PnL -115.33$ coût 2.0%
