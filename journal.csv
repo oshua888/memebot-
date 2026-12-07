@@ -7931,3 +7931,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 02:40:15,actuelle,VENTE,SCHROD,0.0004064,207.07,palier +50% PnL +73.38$ coût 2.0%
 2026-12-07 02:40:15,hasard,VENTE,SCHROD,0.0004064,150.45,palier +50% PnL +54.24$ coût 1.7%
 2026-12-07 02:43:15,agressive,VENTE,WBTC,0.0001811,85.10,stop-loss (-43%) PnL -65.81$ coût 1.6%
+2026-12-07 02:46:15,prudente,ACHAT,LAURA,0.004499986084,7.14,score 70 coût 1.0%
+2026-12-07 02:46:15,actuelle,ACHAT,LAURA,0.004524556673,409.51,score 70 coût 1.6%
+2026-12-07 02:46:15,agressive,ACHAT,LAURA,0.004508581741,147.90,score 70 coût 1.2%
+2026-12-07 02:46:15,hasard,ACHAT,LAURA,0.004517536677,294.55,score 70 coût 1.4%
