@@ -3604,3 +3604,5 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-07 04:14,2026-12-07 17:10,hasard,PumpFrog,boost+profil,trailing-stop,12.93,31.54,39,78001,17.1,2.0,1.568,0.505,1.93,-5.58,1474,1
 2026-12-07 09:28,2026-12-07 17:11,actuelle,PumpFrog,boost,stop-loss (-32%),7.71,-33.39,61,101812,21.31,7.3,1.095,0.5,23.56,53.3,39.15,1
 2026-12-07 16:18,2026-12-07 17:40,agressive,BITCOINER,tendance,stop-loss (-42%),1.37,-42.6,51,46223,5.31,15.2,0.771,0.555,-1.02,0.57,15.98,0
+2026-12-07 17:26,2026-12-07 17:48,actuelle,Poppy,profil+tendance,stop-loss (-31%),0.37,-32.48,61,38597,7.81,2.0,13.322,0.555,-1.97,41.31,1203,0
+2026-12-07 17:26,2026-12-07 17:48,hasard,Poppy,profil+tendance,stop-loss (-30%),0.37,-31.85,61,38597,7.81,2.0,13.322,0.555,-1.97,41.31,1203,0
