@@ -8072,3 +8072,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 18:55:09,hasard,ACHAT,BITCOINER,0.0001802280488,269.80,score 36 coût 2.3%
 2026-12-08 18:59:09,agressive,VENTE,HOE,8.776e-05,61.17,stop-loss (-44%) PnL -49.52$ coût 1.7%
 2026-12-08 19:00:08,agressive,VENTE,BITCOINER,0.0001558,63.82,stop-loss (-43%) PnL -49.41$ coût 1.3%
+2026-12-08 19:59:19,actuelle,ACHAT,NOTHING,0.0001625954393,368.24,score 60 coût 3.9%
+2026-12-08 19:59:19,agressive,ACHAT,NOTHING,0.0001593938577,108.01,score 60 coût 1.8%
+2026-12-08 19:59:19,hasard,ACHAT,Blip,0.0001116112376,268.64,score 26 coût 2.8%
