@@ -8080,3 +8080,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 20:03:10,actuelle,ACHAT,SHITCAT,0.0001625735138,366.29,score 75 coût 3.9%
 2026-12-08 20:03:10,agressive,ACHAT,SHITCAT,0.0001593883284,107.51,score 75 coût 1.8%
 2026-12-08 20:15:10,prudente,VENTE,SHITCAT,0.0002079,4.54,palier +30% PnL +1.05$ coût 1.0%
+2026-12-08 20:20:09,prudente,VENTE,NOTHING,0.0001214,5.32,stop-loss (-23%) PnL -1.66$ coût 1.0%
+2026-12-08 20:20:09,prudente,VENTE,SHITCAT,0.0001591,3.47,trailing-stop PnL -0.02$ coût 1.0%
+2026-12-08 20:24:20,actuelle,VENTE,NOTHING,9.621e-05,210.91,stop-loss (-41%) PnL -157.33$ coût 3.2%
