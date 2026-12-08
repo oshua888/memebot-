@@ -8102,3 +8102,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 21:37:22,actuelle,VENTE,URANUS,0.0001835,279.18,trailing-stop PnL +30.68$ coût 2.9%
 2026-12-08 21:41:22,hasard,VENTE,BITCOINER,0.0002689,132.78,trailing-stop PnL +42.40$ coût 1.5%
 2026-12-08 21:41:22,hasard,ACHAT,SATS,0.0002210775767,269.74,score 56 coût 2.4%
+2026-12-08 21:45:23,prudente,VENTE,SATS,0.0001763,5.17,stop-loss (-25%) PnL -1.80$ coût 1.0%
+2026-12-08 21:45:23,agressive,ACHAT,UEI,8.76855904e-05,105.80,score 54 coût 1.8%
+2026-12-08 21:46:23,actuelle,ACHAT,URANUS,0.000256062659,361.34,score 61 coût 3.1%
