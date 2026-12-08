@@ -8022,3 +8022,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 05:22:12,hasard,VENTE,SATINU,0.001753,110.51,stop-loss (-61%) PnL -173.52$ coût 1.2%
 2026-12-08 05:22:12,hasard,ACHAT,BITCOINER,0.0001456493295,278.23,score 32 coût 2.6%
 2026-12-08 05:23:12,hasard,ACHAT,Flokimas,0.0006282388876,277.91,score 49 coût 2.1%
+2026-12-08 05:28:12,prudente,VENTE,Poppy,0.0002684,7.70,durée max 8h PnL +0.63$ coût 1.0%
+2026-12-08 05:28:12,hasard,VENTE,Suzy,0.0003837,252.73,durée max 12h PnL -37.46$ coût 2.1%
+2026-12-08 05:29:12,hasard,VENTE,JIMMY,0.0001268,271.44,durée max 12h PnL -18.46$ coût 2.7%
