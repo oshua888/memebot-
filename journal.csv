@@ -8016,3 +8016,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-07 21:01:07,hasard,VENTE,PumpFrog,0.001074,191.20,stop-loss (-33%) PnL -99.12$ coût 1.6%
 2026-12-07 21:24:07,prudente,ACHAT,BITCOINER,0.0002015621523,7.08,score 70 coût 1.0%
 2026-12-07 21:28:07,prudente,ACHAT,Poppy,0.0002440117295,7.08,score 73 coût 1.0%
+2026-12-08 05:22:12,prudente,VENTE,BITCOINER,0.000142,4.94,stop-loss (-30%) PnL -2.14$ coût 1.0%
+2026-12-08 05:22:12,agressive,VENTE,SCHROD,1.286e-06,0.74,stop-loss (-99%) PnL -146.07$ coût 1.1%
+2026-12-08 05:22:12,agressive,VENTE,SATINU,0.001753,51.01,stop-loss (-61%) PnL -79.66$ coût 1.1%
+2026-12-08 05:22:12,hasard,VENTE,SATINU,0.001753,110.51,stop-loss (-61%) PnL -173.52$ coût 1.2%
+2026-12-08 05:22:12,hasard,ACHAT,BITCOINER,0.0001456493295,278.23,score 32 coût 2.6%
+2026-12-08 05:23:12,hasard,ACHAT,Flokimas,0.0006282388876,277.91,score 49 coût 2.1%
