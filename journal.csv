@@ -8094,3 +8094,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 20:38:13,hasard,VENTE,LIANG,0.0004835,312.17,durée max 12h PnL +35.60$ coût 2.2%
 2026-12-08 20:38:13,hasard,ACHAT,LIANG,0.00049326814,264.31,score 33 coût 2.0%
 2026-12-08 20:49:28,actuelle,VENTE,Poppy,8.036e-05,243.83,stop-loss (-32%) PnL -124.91$ coût 3.4%
+2026-12-08 20:51:16,agressive,VENTE,SHITCAT,9.014e-05,59.81,stop-loss (-43%) PnL -47.70$ coût 1.6%
+2026-12-08 20:54:00,actuelle,VENTE,URANUS,0.000238,179.90,palier +50% PnL +57.51$ coût 2.1%
+2026-12-08 20:54:00,hasard,VENTE,BITCOINER,0.0003324,161.61,palier +50% PnL +72.57$ coût 1.6%

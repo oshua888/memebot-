@@ -5988,3 +5988,74 @@ agressive     3544.52$  +254.5%  +2526.52$17481456.57$  203/562     4
 hasard       13208.26$ +1220.8% +12337.74$12426528.46$  455/812     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 226 — 2026-12-08 20:50:04 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/latest/v1 : The read operation timed out
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 75 ; rejets : liquidité faible ×52, volume faible ×31, trop récent ×29, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 37% ×1, RugCheck: liquidité non verrouillée ×1
+  [agressive] VENTE SHITCAT @ 9.014e-05$ — 59.81$ stop-loss (-43%) PnL -47.70$ coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.28$   -30.3%   -302.72$   94.19$  469/375     0
+actuelle     18098.82$ +1709.9% +16978.92$12591563.10$  408/697     1
+agressive     3528.84$  +252.9%  +2478.81$17481457.56$  203/563     3
+hasard       13216.24$ +1221.6% +12337.74$12426528.46$  455/812     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 227 — 2026-12-08 20:51:16 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  6 retenus / 59 ; rejets : liquidité faible ×36, trop ancien ×16, volume faible ×15, trop récent ×13, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 37% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.28$   -30.3%   -302.72$   94.19$  469/375     0
+actuelle     18096.84$ +1709.7% +16978.92$12591563.10$  408/697     1
+agressive     3528.21$  +252.8%  +2478.81$17481457.56$  203/563     3
+hasard       13216.24$ +1221.6% +12337.74$12426528.46$  455/812     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 228 — 2026-12-08 20:52:16 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 77 ; rejets : liquidité faible ×53, volume faible ×33, trop récent ×31, trop ancien ×16, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 37% ×1, aucune vente ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.28$   -30.3%   -302.72$   94.19$  469/375     0
+actuelle     18078.30$ +1707.8% +16978.92$12591563.10$  408/697     1
+agressive     3521.27$  +252.1%  +2478.81$17481457.56$  203/563     3
+hasard       13349.00$ +1234.9% +12337.74$12426528.46$  455/812     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 229 — 2026-12-08 20:53:16 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  80 tokens trouvés, analyse en cours…
+  7 retenus / 79 ; rejets : liquidité faible ×55, volume faible ×35, trop récent ×33, trop ancien ×16, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 37% ×1
+  [actuelle] VENTE URANUS @ 0.000238$ — 179.90$ palier +50% PnL +57.51$ coût 2.1%
+  [hasard] VENTE BITCOINER @ 0.0003324$ — 161.61$ palier +50% PnL +72.57$ coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.28$   -30.3%   -302.72$   94.19$  469/375     0
+actuelle     18149.01$ +1714.9% +17036.43$12591566.94$  409/697     1
+agressive     3545.05$  +254.5%  +2478.81$17481457.56$  203/563     3
+hasard       13501.78$ +1250.2% +12410.31$12426531.06$  456/812     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 230 — 2026-12-08 20:54:16 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 79 ; rejets : liquidité faible ×56, volume faible ×35, trop récent ×33, trop ancien ×16, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 37% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.28$   -30.3%   -302.72$   94.19$  469/375     0
+actuelle     18154.72$ +1715.5% +17036.43$12591566.94$  409/697     1
+agressive     3547.45$  +254.7%  +2478.81$17481457.56$  203/563     3
+hasard       13467.71$ +1246.8% +12410.31$12426531.06$  456/812     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
