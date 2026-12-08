@@ -8040,3 +8040,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 08:12:51,actuelle,ACHAT,SATINU,0.001413549509,383.10,score 64 coût 1.9%
 2026-12-08 08:15:19,prudente,ACHAT,Flokimas,0.0007189991045,7.05,score 70 coût 1.0%
 2026-12-08 08:15:19,actuelle,ACHAT,Flokimas,0.000728674937,381.61,score 70 coût 2.4%
+2026-12-08 08:37:20,actuelle,ACHAT,LIANG,0.0004206685487,382.59,score 62 coût 2.7%
+2026-12-08 08:37:20,agressive,VENTE,Poppy,0.0001822,77.87,stop-loss (-41%) PnL -55.07$ coût 1.5%
+2026-12-08 08:37:20,agressive,ACHAT,LIANG,0.0004160075219,119.21,score 62 coût 1.5%
+2026-12-08 08:37:20,hasard,ACHAT,LIANG,0.0004187923284,276.57,score 62 coût 2.2%
