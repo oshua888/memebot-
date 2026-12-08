@@ -8083,3 +8083,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 20:20:09,prudente,VENTE,NOTHING,0.0001214,5.32,stop-loss (-23%) PnL -1.66$ coût 1.0%
 2026-12-08 20:20:09,prudente,VENTE,SHITCAT,0.0001591,3.47,trailing-stop PnL -0.02$ coût 1.0%
 2026-12-08 20:24:20,actuelle,VENTE,NOTHING,9.621e-05,210.91,stop-loss (-41%) PnL -157.33$ coût 3.2%
+2026-12-08 20:25:09,agressive,ACHAT,SANTAHAT,0.000182877596,107.97,score 50 coût 1.7%
+2026-12-08 20:25:09,hasard,VENTE,Poppy,8.437e-05,183.55,stop-loss (-30%) PnL -86.94$ coût 2.7%
+2026-12-08 20:25:09,hasard,ACHAT,SHITCAT,0.0001982475758,266.77,score 49 coût 2.9%
+2026-12-08 20:27:10,hasard,VENTE,SHITCAT,0.0001358,178.09,stop-loss (-31%) PnL -88.68$ coût 2.5%
+2026-12-08 20:27:10,hasard,ACHAT,SANTAHAT,0.0001866248206,264.83,score 41 coût 2.6%
