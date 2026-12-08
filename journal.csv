@@ -8060,3 +8060,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 17:41:11,agressive,ACHAT,BITCOINER,0.0002727150336,113.23,score 54 coût 1.5%
 2026-12-08 17:41:11,hasard,ACHAT,URANUS,0.0001857069961,274.04,score 42 coût 2.9%
 2026-12-08 18:14:07,hasard,VENTE,URANUS,0.0001285,184.81,stop-loss (-31%) PnL -89.23$ coût 2.5%
+2026-12-08 18:16:10,hasard,VENTE,BITCOINER,0.0002032,254.35,trailing-stop PnL +67.93$ coût 2.2%
