@@ -8089,3 +8089,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 20:27:10,hasard,VENTE,SHITCAT,0.0001358,178.09,stop-loss (-31%) PnL -88.68$ coût 2.5%
 2026-12-08 20:27:10,hasard,ACHAT,SANTAHAT,0.0001866248206,264.83,score 41 coût 2.6%
 2026-12-08 20:31:09,agressive,VENTE,NOTHING,9.513e-05,63.40,stop-loss (-40%) PnL -44.62$ coût 1.7%
+2026-12-08 20:37:09,actuelle,VENTE,SHITCAT,0.0001032,224.91,stop-loss (-37%) PnL -141.37$ coût 3.3%
+2026-12-08 20:38:13,actuelle,VENTE,LIANG,0.0004835,427.87,durée max 12h PnL +45.28$ coût 2.7%
+2026-12-08 20:38:13,hasard,VENTE,LIANG,0.0004835,312.17,durée max 12h PnL +35.60$ coût 2.2%
+2026-12-08 20:38:13,hasard,ACHAT,LIANG,0.00049326814,264.31,score 33 coût 2.0%
