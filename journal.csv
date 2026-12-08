@@ -8061,3 +8061,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 17:41:11,hasard,ACHAT,URANUS,0.0001857069961,274.04,score 42 coût 2.9%
 2026-12-08 18:14:07,hasard,VENTE,URANUS,0.0001285,184.81,stop-loss (-31%) PnL -89.23$ coût 2.5%
 2026-12-08 18:16:10,hasard,VENTE,BITCOINER,0.0002032,254.35,trailing-stop PnL +67.93$ coût 2.2%
+2026-12-08 18:27:08,actuelle,ACHAT,URANUS,0.0001585430075,370.90,score 61 coût 3.8%
+2026-12-08 18:27:08,agressive,VENTE,SATOSHIT,0.0001019,61.67,stop-loss (-45%) PnL -52.85$ coût 1.6%
+2026-12-08 18:27:08,agressive,ACHAT,URANUS,0.0001555941166,111.41,score 61 coût 1.8%
+2026-12-08 18:27:08,hasard,ACHAT,Poppy,0.0001209292308,270.49,score 47 coût 3.1%
