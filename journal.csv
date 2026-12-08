@@ -8055,3 +8055,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 17:05:10,hasard,VENTE,BITCOINER,0.0002526,156.58,palier +50% PnL +64.77$ coût 1.7%
 2026-12-08 17:05:10,hasard,VENTE,Flokimas,1.309e-06,0.57,stop-loss (-100%) PnL -277.34$ coût 1.1%
 2026-12-08 17:05:10,hasard,VENTE,GRINDOOR,0.0002553,162.26,stop-loss (-41%) PnL -115.27$ coût 1.6%
+2026-12-08 17:41:11,actuelle,ACHAT,SATS,0.000194538681,371.74,score 63 coût 3.1%
+2026-12-08 17:41:11,agressive,ACHAT,SATS,0.0001917918841,113.34,score 63 coût 1.6%
+2026-12-08 17:41:11,agressive,ACHAT,BITCOINER,0.0002727150336,113.23,score 54 coût 1.5%
+2026-12-08 17:41:11,hasard,ACHAT,URANUS,0.0001857069961,274.04,score 42 coût 2.9%
