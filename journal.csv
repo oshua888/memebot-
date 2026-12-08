@@ -8099,3 +8099,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-08 20:54:00,hasard,VENTE,BITCOINER,0.0003324,161.61,palier +50% PnL +72.57$ coût 1.6%
 2026-12-08 21:00:31,prudente,ACHAT,SATS,0.0002351077979,6.97,score 76 coût 1.0%
 2026-12-08 21:01:22,hasard,VENTE,BITCOINER,0.0003781,186.53,palier +100% PnL +96.14$ coût 1.6%
+2026-12-08 21:37:22,actuelle,VENTE,URANUS,0.0001835,279.18,trailing-stop PnL +30.68$ coût 2.9%
