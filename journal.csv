@@ -8231,3 +8231,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 19:54:26,actuelle,VENTE,AU79,0.001468,132.99,stop-loss (-61%) PnL -212.50$ coût 1.2%
 2026-12-09 19:54:26,hasard,VENTE,AU79,0.001468,107.61,stop-loss (-34%) PnL -57.39$ coût 1.2%
 2026-12-09 19:54:26,hasard,ACHAT,AU79,0.001488709124,245.98,score 48 coût 1.4%
+2026-12-09 19:56:26,prudente,VENTE,TWO,0.0007184,3.86,trailing-stop PnL +0.39$ coût 1.0%
+2026-12-09 19:57:26,prudente,ACHAT,TWO,0.0007180693775,6.99,score 75 coût 1.0%
+2026-12-09 19:57:26,hasard,VENTE,AU79,0.002626,141.51,palier +50% PnL +60.34$ coût 1.2%
