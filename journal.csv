@@ -8211,3 +8211,12 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 19:27:26,agressive,VENTE,Blip,7.504e-05,51.09,stop-loss (-46%) PnL -44.42$ coût 1.4%
 2026-12-09 19:37:26,hasard,VENTE,ALM,0.0006939,166.37,stop-loss (-31%) PnL -79.41$ coût 1.6%
 2026-12-09 19:39:26,agressive,VENTE,TWO,0.0007733,57.09,palier +100% PnL +29.44$ coût 1.2%
+2026-12-09 19:42:27,prudente,ACHAT,AU79,0.002257559852,6.95,score 73 coût 1.0%
+2026-12-09 19:42:27,actuelle,ACHAT,AU79,0.002267717024,343.49,score 73 coût 1.5%
+2026-12-09 19:42:27,agressive,ACHAT,AU79,0.002259890042,84.16,score 73 coût 1.1%
+2026-12-09 19:42:27,hasard,ACHAT,AU79,0.002264736927,244.75,score 73 coût 1.3%
+2026-12-09 19:43:29,prudente,VENTE,AU79,0.003984,6.07,palier +30% PnL +2.60$ coût 1.0%
+2026-12-09 19:43:29,actuelle,VENTE,AU79,0.003984,196.77,palier +50% PnL +83.41$ coût 1.2%
+2026-12-09 19:43:29,hasard,VENTE,AU79,0.003984,140.47,palier +50% PnL +59.70$ coût 1.1%
+2026-12-09 19:43:29,hasard,ACHAT,UEI,0.0005116297175,248.24,score 59 coût 2.0%
+2026-12-09 19:44:28,prudente,VENTE,AU79,0.003975,3.03,palier +60% PnL +1.29$ coût 1.0%
