@@ -3721,3 +3721,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-09 19:43,2026-12-09 20:27,hasard,UEI,tendance,token disparu (rug ?),0.74,-100.0,59,48681,10.3,21.9,1.272,0.594,-1.1,13.33,-46.43,0
 2026-12-09 16:20,2026-12-09 20:31,agressive,ALM,tendance,token disparu (rug ?),4.18,-100.0,77,70807,14.71,18.8,1.266,0.658,9.18,32.48,68.36,0
 2026-12-09 20:32,2026-12-09 20:56,hasard,TWO,profil+tendance,token disparu (rug ?),0.39,-100.0,74,61166,11.46,8.4,2.076,0.542,0,21.38,291,0
+2026-12-09 21:26,2026-12-09 21:30,prudente,AU79,profil,stop-loss (-47%),0.07,-47.8,75,169266,15.66,45.6,0.147,0.706,0,13.85,51.44,0
