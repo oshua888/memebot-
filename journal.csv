@@ -8172,3 +8172,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 06:07:42,prudente,VENTE,UEI,0.0008635,4.58,palier +30% PnL +1.11$ coût 1.0%
 2026-12-09 06:08:43,hasard,ACHAT,LAURA,0.0003121111605,250.83,score 20 coût 2.0%
 2026-12-09 07:31:42,prudente,VENTE,UEI,0.000732,3.88,trailing-stop PnL +0.41$ coût 1.0%
+2026-12-09 07:41:41,prudente,ACHAT,UEI,0.0008189947778,6.97,score 76 coût 1.0%
+2026-12-09 07:42:42,actuelle,ACHAT,ForeFork,0.0002444313762,350.60,score 60 coût 3.2%
+2026-12-09 07:42:42,hasard,ACHAT,ForeFork,0.0002429397992,251.24,score 60 coût 2.6%
