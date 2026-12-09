@@ -8199,3 +8199,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 17:32:25,prudente,VENTE,ALM,0.0008397,5.51,stop-loss (-20%) PnL -1.46$ coût 1.0%
 2026-12-09 17:48:26,actuelle,VENTE,UEI,0.0007976,275.87,trailing-stop PnL +38.83$ coût 1.9%
 2026-12-09 17:55:25,agressive,VENTE,UEI,0.0003894,54.77,stop-loss (-42%) PnL -40.07$ coût 1.3%
+2026-12-09 18:09:27,hasard,VENTE,LAURA,0.0002463,194.29,durée max 12h PnL -56.55$ coût 1.8%
+2026-12-09 18:09:27,hasard,ACHAT,TWO,0.0003936154906,244.48,score 28 coût 2.1%
