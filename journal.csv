@@ -8162,3 +8162,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 04:30:43,actuelle,VENTE,BITCAT,0.0004611,175.53,palier +50% PnL +58.53$ coût 1.8%
 2026-12-09 04:33:42,prudente,VENTE,BITCAT,0.0004147,2.61,trailing-stop PnL +0.87$ coût 1.0%
 2026-12-09 04:33:42,prudente,ACHAT,BITCAT,0.000418980446,6.97,score 88 coût 1.0%
+2026-12-09 04:41:42,actuelle,VENTE,BITCAT,0.000349,268.09,trailing-stop PnL +30.53$ coût 2.4%
+2026-12-09 04:41:42,actuelle,ACHAT,BITCAT,0.0003586422974,349.87,score 73 coût 2.8%

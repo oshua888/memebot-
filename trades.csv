@@ -3678,3 +3678,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-09 03:50,2026-12-09 04:10,hasard,AMEP,tendance,stop-loss (-92%),0.33,-92.51,78,72710,15.81,3.5,2.632,0.771,2.51,12.82,1826,0
 2026-12-09 03:39,2026-12-09 04:11,hasard,BITCAT,tendance,stop-loss (-32%),0.53,-33.63,50,41621,9.37,5.1,0.886,0.58,16.28,48.24,372,0
 2026-12-09 04:11,2026-12-09 04:33,prudente,BITCAT,tendance,trailing-stop,0.37,45.66,70,34661,7.79,5.7,1.528,0.715,-11.88,16.58,227,0
+2026-12-09 03:59,2026-12-09 04:41,actuelle,BITCAT,tendance,trailing-stop,0.7,25.12,60,36152,8.11,5.5,1.278,0.637,-17.97,31.82,255,0
