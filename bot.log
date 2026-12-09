@@ -6491,3 +6491,89 @@ agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
 hasard       11255.87$ +1025.6% +10263.53$12426737.01$  466/836     1
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 256 — 2026-12-09 20:43:36 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  87 tokens trouvés, analyse en cours…
+  [!] tokens : HTTP Error 500: Internal Server Error
+  [!] tokens : HTTP Error 500: Internal Server Error
+  2 retenus / 30 ; rejets : liquidité faible ×24, volume faible ×17, trop récent ×6, trop ancien ×6
+  [!] tokens : HTTP Error 500: Internal Server Error
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11255.87$ +1025.6% +10263.53$12426737.01$  466/836     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 257 — 2026-12-09 20:44:38 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  87 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  3 retenus / 30 ; rejets : liquidité faible ×19, trop récent ×9, volume faible ×8, trop ancien ×7, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11261.78$ +1026.2% +10263.53$12426737.01$  466/836     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 258 — 2026-12-09 20:45:43 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  87 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  2 retenus / 30 ; rejets : liquidité faible ×24, volume faible ×18, trop récent ×7, trop ancien ×6
+  [!] tokens : HTTP Error 500: Internal Server Error
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11261.78$ +1026.2% +10263.53$12426737.01$  466/836     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 259 — 2026-12-09 20:46:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/latest/v1 : The read operation timed out
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  65 tokens trouvés, analyse en cours…
+  [!] tokens : HTTP Error 500: Internal Server Error
+  [!] tokens : The read operation timed out
+  3 retenus / 30 ; rejets : liquidité faible ×26, trop récent ×15, volume faible ×13, trop ancien ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11271.65$ +1027.2% +10263.53$12426737.01$  466/836     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 260 — 2026-12-09 20:48:15 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/latest/v1 : The read operation timed out
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  65 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  [!] tokens : HTTP Error 500: Internal Server Error
+  0 retenus / 0 ; rejets : 
+  [!] tokens : HTTP Error 500: Internal Server Error
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11271.65$ +1027.2% +10263.53$12426737.01$  466/836     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
