@@ -8137,3 +8137,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-09 03:02:42,hasard,VENTE,RUMORS,0.0001487,148.32,stop-loss (-42%) PnL -111.66$ coût 2.1%
 2026-12-09 03:02:42,hasard,ACHAT,FOLD,0.0003100934933,256.23,score 17 coût 2.3%
 2026-12-09 03:08:48,agressive,ACHAT,FOLD,0.000266352429,94.79,score 50 coût 1.5%
+2026-12-09 03:38:43,prudente,VENTE,AMEP,0.000698,5.36,stop-loss (-22%) PnL -1.59$ coût 1.0%
+2026-12-09 03:39:42,actuelle,VENTE,RUMORS,0.0001899,213.80,stop-loss (-39%) PnL -144.16$ coût 2.3%
+2026-12-09 03:39:42,hasard,VENTE,RUMORS,0.0001899,170.82,stop-loss (-33%) PnL -89.17$ coût 2.1%
+2026-12-09 03:39:42,hasard,ACHAT,BITCAT,0.0003988592481,253.72,score 50 coût 2.2%
