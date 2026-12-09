@@ -3083,3 +3083,74 @@ agressive     3214.18$  +221.4%  +2210.83$17481467.97$  203/567     4
 hasard       12997.74$ +1199.8% +11998.73$12426603.10$  458/818     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 6 — 2026-12-09 02:58:34 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 80 ; rejets : liquidité faible ×56, volume faible ×42, trop récent ×28, trop ancien ×16, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 38% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.87$   -30.4%   -304.52$   94.39$  469/376     1
+actuelle     17827.49$ +1682.7% +16934.08$12591620.20$  410/698     3
+agressive     3199.54$  +220.0%  +2210.83$17481467.97$  203/567     4
+hasard       12944.08$ +1194.4% +11998.73$12426603.10$  458/818     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 7 — 2026-12-09 02:59:34 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 80 ; rejets : liquidité faible ×56, volume faible ×42, trop récent ×29, trop ancien ×16, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 38% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.75$   -30.4%   -304.52$   94.39$  469/376     1
+actuelle     17771.52$ +1677.2% +16934.08$12591620.20$  410/698     3
+agressive     3185.43$  +218.5%  +2210.83$17481467.97$  203/567     4
+hasard       12887.92$ +1188.8% +11998.73$12426603.10$  458/818     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 8 — 2026-12-09 03:00:34 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  7 retenus / 78 ; rejets : liquidité faible ×56, volume faible ×40, trop récent ×27, trop ancien ×16, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 38% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.56$   -30.4%   -304.52$   94.39$  469/376     1
+actuelle     17727.72$ +1672.8% +16934.08$12591620.20$  410/698     3
+agressive     3170.93$  +217.1%  +2210.83$17481467.97$  203/567     4
+hasard       12844.58$ +1184.5% +11998.73$12426603.10$  458/818     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 9 — 2026-12-09 03:01:34 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  7 retenus / 78 ; rejets : liquidité faible ×56, volume faible ×39, trop récent ×26, trop ancien ×16, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 38% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.42$   -30.5%   -304.52$   94.39$  469/376     1
+actuelle     17756.70$ +1675.7% +16934.08$12591620.20$  410/698     3
+agressive     3178.89$  +217.9%  +2210.83$17481467.97$  203/567     4
+hasard       12867.08$ +1186.7% +11998.73$12426603.10$  458/818     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 10 — 2026-12-09 03:02:34 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  8 retenus / 80 ; rejets : liquidité faible ×57, volume faible ×41, trop récent ×28, trop ancien ×16, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 38% ×1
+  [actuelle] VENTE RUMORS @ 0.0001487$ — 202.44$ stop-loss (-42%) PnL -155.94$ coût 2.6%
+  [actuelle] ACHAT UEI @ 0.00067223609$ — 353.80$ score 66 coût 2.3%
+  [agressive] VENTE RUMORS @ 0.0001487$ — 56.08$ stop-loss (-41%) PnL -40.60$ coût 1.4%
+  [agressive] ACHAT UEI @ 0.00066581902$ — 94.84$ score 66 coût 1.4%
+  [hasard] VENTE RUMORS @ 0.0001487$ — 148.32$ stop-loss (-42%) PnL -111.66$ coût 2.1%
+  [hasard] ACHAT FOLD @ 0.00031009349$ — 256.23$ score 17 coût 2.3%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.31$   -30.5%   -304.52$   94.39$  469/376     1
+actuelle     17673.94$ +1667.4% +16778.14$12591633.59$  410/699     3
+agressive     3158.66$  +215.9%  +2170.23$17481470.05$  203/568     4
+hasard       12800.34$ +1180.0% +11887.07$12426612.03$  458/819     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
