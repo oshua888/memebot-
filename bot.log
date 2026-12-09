@@ -6763,3 +6763,77 @@ agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
 hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 271 — 2026-12-09 21:05:00 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  2 retenus / 30 ; rejets : liquidité faible ×23, volume faible ×16, trop ancien ×8, trop récent ×6
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 272 — 2026-12-09 21:06:00 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  86 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  2 retenus / 30 ; rejets : liquidité faible ×23, volume faible ×16, trop ancien ×8, trop récent ×6
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 273 — 2026-12-09 21:07:00 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  [!] tokens : The read operation timed out
+  [!] tokens : HTTP Error 500: Internal Server Error
+  0 retenus / 25 ; rejets : volume faible ×19, liquidité faible ×19, trop récent ×18, trop ancien ×6, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 274 — 2026-12-09 21:08:00 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] dexscreener /token-boosts/top/v1 : The read operation timed out
+  85 tokens trouvés, analyse en cours…
+  7 retenus / 85 ; rejets : liquidité faible ×59, volume faible ×43, trop récent ×33, trop ancien ×21, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 275 — 2026-12-09 21:09:00 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  [!] tokens : HTTP Error 500: Internal Server Error
+  7 retenus / 60 ; rejets : liquidité faible ×40, volume faible ×24, trop ancien ×15, trop récent ×15, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.37$   -30.8%   -307.63$   95.85$  479/383     0
+actuelle     16641.53$ +1564.2% +15641.53$12591761.11$  419/707     0
+agressive     2458.11$  +145.8%  +1458.11$17481482.94$  204/579     0
+hasard       11038.26$ +1003.8% +10038.26$12426737.01$  466/837     0
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
