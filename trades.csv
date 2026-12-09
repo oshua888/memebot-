@@ -3683,3 +3683,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-09 04:33,2026-12-09 05:32,prudente,BITCAT,tendance,stop-loss (-20%),0.98,-20.96,88,43311,9.57,6.0,2.479,0.78,-5,26.3,160,0
 2026-12-09 05:20,2026-12-09 05:51,actuelle,BITCAT,tendance,stop-loss (-30%),0.52,-31.97,88,42858,9.42,6.8,2.854,0.727,-14.67,27.71,22.58,0
 2026-12-09 04:09,2026-12-09 07:31,prudente,UEI,boost,trailing-stop,3.37,22.02,77,52642,12.17,6.3,1.079,0.848,-3.65,5.73,287,1
+2026-12-09 07:49,2026-12-09 07:52,prudente,ForeFork,boost+profil,stop-loss (-24%),0.05,-24.89,76,34183,8.03,2.1,7.54,0.762,-8.88,51.76,1006,1
