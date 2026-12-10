@@ -6078,3 +6078,69 @@ agressive     2392.22$  +139.2%  +1458.11$17481487.49$  204/579     5
 hasard       10761.01$  +976.1%  +9893.34$12426773.89$  466/839     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 236 — 2026-12-10 10:19:06 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  64 tokens trouvés, analyse en cours…
+  5 retenus / 64 ; rejets : liquidité faible ×44, volume faible ×30, trop récent ×26, trop ancien ×13, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: High ownership ×1, RugCheck: top 10 détient 85% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -312.38$   96.08$  479/385     0
+actuelle     16421.42$ +1542.1% +15537.41$12591794.49$  419/708     3
+agressive     2392.36$  +139.2%  +1458.11$17481487.49$  204/579     5
+hasard       10765.48$  +976.5%  +9893.34$12426773.89$  466/839     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 237 — 2026-12-10 10:20:06 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  67 tokens trouvés, analyse en cours…
+  5 retenus / 67 ; rejets : liquidité faible ×47, volume faible ×33, trop récent ×30, trop ancien ×13, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: High ownership ×1, RugCheck: top 10 détient 85% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -312.38$   96.08$  479/385     0
+actuelle     16446.92$ +1544.7% +15537.41$12591794.49$  419/708     3
+agressive     2395.34$  +139.5%  +1458.11$17481487.49$  204/579     5
+hasard       10782.89$  +978.3%  +9893.34$12426773.89$  466/839     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 238 — 2026-12-10 10:21:06 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  65 tokens trouvés, analyse en cours…
+  5 retenus / 65 ; rejets : liquidité faible ×45, volume faible ×31, trop récent ×28, trop ancien ×13, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: High ownership ×1, RugCheck: top 10 détient 85% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -312.38$   96.08$  479/385     0
+actuelle     16418.74$ +1541.9% +15537.41$12591794.49$  419/708     3
+agressive     2397.65$  +139.8%  +1458.11$17481487.49$  204/579     5
+hasard       10760.66$  +976.1%  +9893.34$12426773.89$  466/839     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 239 — 2026-12-10 10:22:06 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  65 tokens trouvés, analyse en cours…
+  5 retenus / 63 ; rejets : liquidité faible ×43, volume faible ×29, trop récent ×26, trop ancien ×13, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: High ownership ×1, RugCheck: top 10 détient 85% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -312.38$   96.08$  479/385     0
+actuelle     16427.19$ +1542.7% +15537.41$12591794.49$  419/708     3
+agressive     2400.72$  +140.1%  +1458.11$17481487.49$  204/579     5
+hasard       10762.30$  +976.2%  +9893.34$12426773.89$  466/839     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 240 — 2026-12-10 10:23:06 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  67 tokens trouvés, analyse en cours…
+  5 retenus / 66 ; rejets : liquidité faible ×46, volume faible ×32, trop récent ×29, trop ancien ×13, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: High ownership ×1, RugCheck: top 10 détient 85% ×1
+  [apprentissage] 1906 observations — règle sl15_tp25 — top 25 % : -8.8% vs moyenne -7.3% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -312.38$   96.08$  479/385     0
+actuelle     16399.82$ +1540.0% +15537.41$12591794.49$  419/708     3
+agressive     2401.46$  +140.1%  +1458.11$17481487.49$  204/579     5
+hasard       10747.16$  +974.7%  +9893.34$12426773.89$  466/839     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
