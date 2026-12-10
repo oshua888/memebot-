@@ -8281,3 +8281,15 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-10 11:28:12,actuelle,VENTE,SC,0.0002268,169.62,palier +50% PnL +61.10$ coût 2.1%
 2026-12-10 11:28:12,hasard,VENTE,SC,0.0002268,112.55,palier +50% PnL +41.42$ coût 1.7%
 2026-12-10 11:31:12,prudente,VENTE,SC,0.0002286,2.73,palier +60% PnL +1.01$ coût 1.0%
+2026-12-10 23:24:35,actuelle,VENTE,Cupsey,1.293e-06,0.24,stop-loss (-100%) PnL -330.36$ coût 1.0%
+2026-12-10 23:24:35,actuelle,VENTE,SC,0.0003762,284.81,palier +100% PnL +174.65$ coût 2.3%
+2026-12-10 23:24:35,actuelle,VENTE,ZOGE,0.0007572,273.45,durée max 12h PnL -53.81$ coût 2.0%
+2026-12-10 23:24:35,agressive,VENTE,SHRINCS,5.433e-05,12.01,stop-loss (-83%) PnL -61.11$ coût 1.1%
+2026-12-10 23:24:35,agressive,VENTE,Cupsey,1.293e-06,0.05,stop-loss (-100%) PnL -72.74$ coût 1.0%
+2026-12-10 23:24:35,hasard,VENTE,SPRTN,0.0002522,220.25,durée max 12h PnL -0.08$ coût 2.4%
+2026-12-10 23:24:35,hasard,VENTE,ZOGE,0.0007572,172.15,durée max 12h PnL -47.92$ coût 1.6%
+2026-12-10 23:24:35,hasard,VENTE,LIANG,0.0001051,167.24,durée max 12h PnL -52.69$ coût 2.4%
+2026-12-10 23:24:35,hasard,VENTE,SC,0.0003762,189.16,palier +100% PnL +116.96$ coût 1.9%
+2026-12-10 23:24:35,hasard,VENTE,Cupsey,1.293e-06,0.17,stop-loss (-100%) PnL -215.69$ coût 1.0%
+2026-12-10 23:24:35,hasard,ACHAT,QLAUDIA,0.0005637583416,215.69,score 40 coût 1.9%
+2026-12-10 23:26:35,agressive,VENTE,QEPE,0.000375,43.55,stop-loss (-40%) PnL -30.19$ coût 1.1%
