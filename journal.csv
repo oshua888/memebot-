@@ -8294,3 +8294,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-10 23:24:35,hasard,ACHAT,QLAUDIA,0.0005637583416,215.69,score 40 coût 1.9%
 2026-12-10 23:26:35,agressive,VENTE,QEPE,0.000375,43.55,stop-loss (-40%) PnL -30.19$ coût 1.1%
 2026-12-10 23:29:35,agressive,ACHAT,LDR,0.0001286568806,68.46,score 51 coût 1.5%
+2026-12-10 23:54:34,prudente,VENTE,SC,0.0003695,4.41,trailing-stop PnL +2.69$ coût 1.0%
+2026-12-10 23:57:34,agressive,ACHAT,bob,0.0001459743475,68.30,score 50 coût 1.5%
