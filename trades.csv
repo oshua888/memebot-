@@ -3770,3 +3770,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-11 13:02,2026-12-11 13:33,hasard,PUNCH,boost+profil,stop-loss (-41%),0.52,-42.52,61,25617,5.9,3.9,1.592,0.611,12.5,20.68,361,1
 2026-12-11 01:39,2026-12-11 13:39,actuelle,Poppy,boost+tendance,durée max 12h,12.01,-16.84,61,52296,8.08,82.2,1.179,0.591,15.38,5.5,219,1
 2026-12-11 01:39,2026-12-11 13:39,hasard,FAKEBEAR,profil,durée max 12h,12.01,-9.52,52,51673,12.18,33.2,0.164,0.561,0.11,6.26,9.12,0
+2026-12-11 14:44,2026-12-11 15:19,prudente,パンチ,tendance,trailing-stop,0.58,44.21,73,26940,5.27,6.2,2.098,0.558,1.4,15.87,266,0

@@ -8376,3 +8376,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 15:12:56,actuelle,VENTE,パンチ,0.0002007,155.57,palier +50% PnL +51.97$ coût 2.0%
 2026-12-11 15:12:56,hasard,VENTE,パンチ,0.0002007,102.68,palier +50% PnL +35.53$ coût 1.6%
 2026-12-11 15:13:56,prudente,VENTE,パンチ,0.0002336,2.78,palier +60% PnL +1.05$ coût 1.0%
+2026-12-11 15:19:56,prudente,VENTE,パンチ,0.0002013,2.40,trailing-stop PnL +0.67$ coût 1.0%
