@@ -8390,3 +8390,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 16:03:56,actuelle,ACHAT,bob,0.0001501950241,309.43,score 62 coût 3.2%
 2026-12-11 16:06:56,prudente,VENTE,PUNCH,0.0001908,5.26,stop-loss (-23%) PnL -1.67$ coût 1.0%
 2026-12-11 16:19:56,actuelle,VENTE,パンチ,0.0001291,210.27,stop-loss (-30%) PnL -99.96$ coût 2.6%
+2026-12-11 16:35:57,hasard,ACHAT,PERPUP,8.018387552e-05,201.38,score 48 coût 2.4%
+2026-12-11 16:36:57,hasard,VENTE,パンチ,0.0001236,132.07,stop-loss (-33%) PnL -68.85$ coût 2.1%
+2026-12-11 16:37:57,agressive,VENTE,BITPE,0.000635,34.34,stop-loss (-47%) PnL -31.73$ coût 1.1%
+2026-12-11 16:37:57,agressive,ACHAT,PUNCH,0.000303153412,65.26,score 62 coût 1.4%
