@@ -8384,3 +8384,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 15:23:56,hasard,VENTE,パンチ,0.00018,185.83,trailing-stop PnL +49.51$ coût 2.2%
 2026-12-11 15:23:56,hasard,ACHAT,パンチ,0.0001841603302,200.92,score 63 coût 2.3%
 2026-12-11 15:27:55,prudente,VENTE,PUNCH,0.0002614,4.60,palier +30% PnL +1.13$ coût 1.0%
+2026-12-11 15:30:57,prudente,VENTE,PUNCH,0.0002158,3.80,trailing-stop PnL +0.33$ coût 1.0%
