@@ -8348,3 +8348,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 12:15:55,hasard,VENTE,QLAUDIA,0.000713,90.17,trailing-stop PnL +17.91$ coût 1.3%
 2026-12-11 12:15:55,hasard,VENTE,QWOJAK,1.243e-06,0.61,stop-loss (-100%) PnL -206.93$ coût 1.1%
 2026-12-11 12:23:56,agressive,ACHAT,Punch,0.0003610166405,67.96,score 51 coût 1.4%
+2026-12-11 12:31:56,hasard,VENTE,Poppy,0.0003933,205.53,durée max 12h PnL -10.59$ coût 1.8%
+2026-12-11 12:33:56,hasard,VENTE,FUNNY,0.0004186,160.74,durée max 12h PnL -55.48$ coût 1.8%
+2026-12-11 12:34:56,agressive,ACHAT,TWO,0.0007711972379,67.51,score 51 coût 1.2%
