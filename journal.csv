@@ -8351,3 +8351,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 12:31:56,hasard,VENTE,Poppy,0.0003933,205.53,durée max 12h PnL -10.59$ coût 1.8%
 2026-12-11 12:33:56,hasard,VENTE,FUNNY,0.0004186,160.74,durée max 12h PnL -55.48$ coût 1.8%
 2026-12-11 12:34:56,agressive,ACHAT,TWO,0.0007711972379,67.51,score 51 coût 1.2%
+2026-12-11 12:36:56,actuelle,VENTE,BITPE,0.00113,217.45,stop-loss (-32%) PnL -107.90$ coût 1.6%
+2026-12-11 12:36:56,agressive,ACHAT,パンチ,0.0001401881485,67.66,score 53 coût 1.5%
+2026-12-11 12:38:56,actuelle,ACHAT,パンチ,0.0001310094236,313.95,score 61 coût 3.5%
+2026-12-11 12:38:56,hasard,ACHAT,Punch,0.0002770154131,204.86,score 50 coût 2.2%

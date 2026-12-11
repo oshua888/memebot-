@@ -3274,3 +3274,72 @@ agressive     2248.89$  +124.9%  +1249.55$17481495.09$  204/585     4
 hasard       10239.95$  +924.0%  +9260.74$12426867.66$  472/852     1
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 21 — 2026-12-11 12:35:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  10 retenus / 77 ; rejets : liquidité faible ×53, volume faible ×39, trop récent ×23, trop ancien ×14, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       690.08$   -31.0%   -309.92$   96.96$  488/388     0
+actuelle     15720.19$ +1472.0% +14848.98$12591905.99$  424/715     2
+agressive     2242.71$  +124.3%  +1249.55$17481495.09$  204/585     4
+hasard       10239.85$  +924.0%  +9260.74$12426867.66$  472/852     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 22 — 2026-12-11 12:36:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  73 tokens trouvés, analyse en cours…
+  10 retenus / 73 ; rejets : liquidité faible ×50, volume faible ×35, trop récent ×20, trop ancien ×14, FDV/liquidité trop élevé ×2
+  [actuelle] VENTE BITPE @ 0.00113$ — 217.45$ stop-loss (-32%) PnL -107.90$ coût 1.6%
+  [agressive] ACHAT パンチ @ 0.00014018815$ — 67.66$ score 53 coût 1.5%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       690.08$   -31.0%   -309.92$   96.96$  488/388     0
+actuelle     15697.72$ +1469.8% +14741.09$12591909.53$  424/716     1
+agressive     2253.36$  +125.3%  +1249.55$17481496.09$  204/585     5
+hasard       10240.98$  +924.1%  +9260.74$12426867.66$  472/852     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 23 — 2026-12-11 12:37:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  73 tokens trouvés, analyse en cours…
+  10 retenus / 73 ; rejets : liquidité faible ×50, volume faible ×35, trop récent ×20, trop ancien ×14, FDV/liquidité trop élevé ×2, aucune vente ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       690.08$   -31.0%   -309.92$   96.96$  488/388     0
+actuelle     15701.10$ +1470.1% +14741.09$12591909.53$  424/716     1
+agressive     2247.49$  +124.7%  +1249.55$17481496.09$  204/585     5
+hasard       10242.25$  +924.2%  +9260.74$12426867.66$  472/852     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 24 — 2026-12-11 12:38:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  75 tokens trouvés, analyse en cours…
+  10 retenus / 75 ; rejets : liquidité faible ×52, volume faible ×37, trop récent ×21, trop ancien ×14, FDV/liquidité trop élevé ×3
+  [actuelle] ACHAT パンチ @ 0.00013100942$ — 313.95$ score 61 coût 3.5%
+  [hasard] ACHAT Punch @ 0.00027701541$ — 204.86$ score 50 coût 2.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       690.08$   -31.0%   -309.92$   96.96$  488/388     0
+actuelle     15676.84$ +1467.7% +14741.09$12591920.10$  424/716     2
+agressive     2235.93$  +123.6%  +1249.55$17481496.09$  204/585     5
+hasard       10234.31$  +923.4%  +9260.74$12426872.11$  472/852     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 25 — 2026-12-11 12:39:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  9 retenus / 74 ; rejets : liquidité faible ×52, volume faible ×36, trop récent ×21, trop ancien ×14, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       690.08$   -31.0%   -309.92$   96.96$  488/388     0
+actuelle     15660.82$ +1466.1% +14741.09$12591920.10$  424/716     2
+agressive     2231.02$  +123.1%  +1249.55$17481496.09$  204/585     5
+hasard       10235.13$  +923.5%  +9260.74$12426872.11$  472/852     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
