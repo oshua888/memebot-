@@ -8327,3 +8327,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 03:54:38,actuelle,ACHAT,QWOJAK,0.000420962323,323.63,score 76 coût 2.5%
 2026-12-11 03:54:38,hasard,ACHAT,QWOJAK,0.0004186819803,207.54,score 76 coût 2.0%
 2026-12-11 03:59:36,prudente,VENTE,BITPE,0.002198,4.55,palier +30% PnL +1.10$ coût 1.0%
+2026-12-11 04:05:36,prudente,VENTE,QLAUDIA,0.0008521,4.48,palier +30% PnL +1.02$ coût 1.0%
+2026-12-11 04:05:36,hasard,VENTE,QLAUDIA,0.0008521,106.12,palier +50% PnL +34.95$ coût 1.4%
+2026-12-11 04:07:36,prudente,VENTE,QLAUDIA,0.001046,2.75,palier +60% PnL +1.02$ coût 1.0%
+2026-12-11 04:07:36,actuelle,VENTE,QLAUDIA,0.001046,176.82,palier +50% PnL +69.49$ coût 1.5%
