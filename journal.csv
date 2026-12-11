@@ -8365,3 +8365,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 12:57:55,agressive,ACHAT,BITPE,0.001208030086,66.08,score 50 coût 1.2%
 2026-12-11 13:02:56,actuelle,ACHAT,PUNCH,0.0001562624712,309.53,score 61 coût 3.4%
 2026-12-11 13:02:56,hasard,ACHAT,PUNCH,0.0001549867125,201.39,score 61 coût 2.6%
+2026-12-11 13:33:55,actuelle,VENTE,PUNCH,9.109e-05,175.35,stop-loss (-42%) PnL -134.18$ coût 2.8%
+2026-12-11 13:33:55,hasard,VENTE,PUNCH,9.109e-05,115.77,stop-loss (-41%) PnL -85.62$ coût 2.2%
