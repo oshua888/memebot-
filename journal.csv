@@ -8333,3 +8333,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 04:07:36,actuelle,VENTE,QLAUDIA,0.001046,176.82,palier +50% PnL +69.49$ coût 1.5%
 2026-12-11 04:13:36,hasard,VENTE,QLAUDIA,0.001152,145.55,palier +100% PnL +73.30$ coût 1.4%
 2026-12-11 04:18:37,actuelle,ACHAT,MOONCAT,0.000152968072,328.58,score 68 coût 3.5%
+2026-12-11 04:19:36,prudente,VENTE,BITPE,0.001937,4.01,trailing-stop PnL +0.56$ coût 1.0%
+2026-12-11 04:19:36,prudente,ACHAT,BITPE,0.001956652324,6.96,score 84 coût 1.0%
+2026-12-11 04:20:37,actuelle,VENTE,MOONCAT,0.0001005,209.17,stop-loss (-34%) PnL -119.41$ coût 3.1%
