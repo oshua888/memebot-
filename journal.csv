@@ -8297,3 +8297,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-10 23:54:34,prudente,VENTE,SC,0.0003695,4.41,trailing-stop PnL +2.69$ coût 1.0%
 2026-12-10 23:57:34,agressive,ACHAT,bob,0.0001459743475,68.30,score 50 coût 1.5%
 2026-12-11 00:15:34,agressive,ACHAT,QLAUDIA,0.0006318028626,68.56,score 54 coût 1.3%
+2026-12-11 00:31:35,hasard,ACHAT,Poppy,0.000406001463,216.12,score 57 coût 1.9%
+2026-12-11 00:32:35,hasard,ACHAT,bob,0.0001499008589,215.92,score 45 coût 2.6%
+2026-12-11 00:33:35,hasard,ACHAT,FUNNY,0.0005529876363,216.22,score 23 coût 1.9%
