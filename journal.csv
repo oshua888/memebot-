@@ -8308,3 +8308,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 01:30:36,prudente,VENTE,PUMPCHAN,0.0001071,5.19,stop-loss (-24%) PnL -1.74$ coût 1.0%
 2026-12-11 01:37:36,actuelle,VENTE,PUMPCHAN,9.666e-05,214.46,stop-loss (-33%) PnL -113.84$ coût 2.6%
 2026-12-11 01:37:36,hasard,VENTE,PUMPCHAN,9.666e-05,143.43,stop-loss (-31%) PnL -70.15$ coût 2.0%
+2026-12-11 01:39:36,actuelle,ACHAT,Poppy,0.0004319928572,326.02,score 61 coût 2.2%
+2026-12-11 01:39:36,hasard,ACHAT,FAKEBEAR,0.0006406588968,212.17,score 52 coût 1.8%
