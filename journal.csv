@@ -8302,3 +8302,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 00:33:35,hasard,ACHAT,FUNNY,0.0005529876363,216.22,score 23 coût 1.9%
 2026-12-11 00:48:35,actuelle,VENTE,SC,0.0003186,241.46,trailing-stop PnL +131.30$ coût 2.2%
 2026-12-11 00:48:35,hasard,VENTE,SC,0.0003186,160.31,trailing-stop PnL +88.11$ coût 1.8%
+2026-12-11 01:17:35,hasard,ACHAT,PUMPCHAN,0.0001410047155,213.58,score 56 coût 2.3%
+2026-12-11 01:18:35,prudente,ACHAT,PUMPCHAN,0.0001415575296,6.93,score 70 coût 1.0%
+2026-12-11 01:18:35,actuelle,ACHAT,PUMPCHAN,0.0001441807763,328.30,score 70 coût 2.9%
