@@ -8323,3 +8323,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 03:15:37,hasard,VENTE,MOONCAT,0.0003304,139.86,stop-loss (-33%) PnL -70.77$ coût 1.5%
 2026-12-11 03:25:38,hasard,ACHAT,OPENFACE,0.0001699848282,209.23,score 47 coût 2.6%
 2026-12-11 03:38:38,hasard,VENTE,OPENFACE,0.0001184,142.37,stop-loss (-30%) PnL -66.86$ coût 2.3%
+2026-12-11 03:54:38,prudente,ACHAT,QWOJAK,0.0004147408678,6.92,score 76 coût 1.0%
+2026-12-11 03:54:38,actuelle,ACHAT,QWOJAK,0.000420962323,323.63,score 76 coût 2.5%
+2026-12-11 03:54:38,hasard,ACHAT,QWOJAK,0.0004186819803,207.54,score 76 coût 2.0%
