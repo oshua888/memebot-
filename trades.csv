@@ -3740,3 +3740,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-10 10:29,2026-12-10 23:54,prudente,SC,profil,trailing-stop,13.42,71.56,70,25791,5.47,2.7,3.36,0.648,1.36,9.54,482,0
 2026-12-10 09:59,2026-12-11 00:48,actuelle,SC,profil,trailing-stop,14.82,111.62,67,25432,5.39,2.2,2.981,0.618,6.25,57.22,466,0
 2026-12-10 09:59,2026-12-11 00:48,hasard,SC,profil,trailing-stop,14.82,114.36,67,25432,5.39,2.2,2.981,0.618,6.25,57.22,466,0
+2026-12-11 01:18,2026-12-11 01:30,prudente,PUMPCHAN,profil,stop-loss (-24%),0.2,-25.12,70,34327,4.08,7.9,1.55,0.579,14.51,53.83,56.23,0
