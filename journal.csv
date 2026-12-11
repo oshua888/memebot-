@@ -8319,3 +8319,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-11 02:54:37,hasard,VENTE,BITPE,0.001499,145.47,stop-loss (-30%) PnL -65.87$ coût 1.4%
 2026-12-11 03:02:38,hasard,ACHAT,MOONCAT,0.0004900142488,210.63,score 51 coût 1.6%
 2026-12-11 03:09:37,actuelle,ACHAT,MOONCAT,0.0004793353465,325.91,score 65 coût 2.0%
+2026-12-11 03:15:37,actuelle,VENTE,MOONCAT,0.0003304,220.54,stop-loss (-31%) PnL -105.37$ coût 1.8%
+2026-12-11 03:15:37,hasard,VENTE,MOONCAT,0.0003304,139.86,stop-loss (-33%) PnL -70.77$ coût 1.5%
