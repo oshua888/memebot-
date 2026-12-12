@@ -8435,3 +8435,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-12 22:40:30,actuelle,VENTE,BEAT,0.001519,203.26,palier +100% PnL +101.42$ coût 1.4%
 2026-12-12 22:40:30,hasard,VENTE,BEAT,0.001519,135.38,palier +100% PnL +67.84$ coût 1.3%
 2026-12-12 22:40:30,hasard,ACHAT,LAURA,0.0006655165933,204.99,score 52 coût 1.5%
+2026-12-12 23:20:30,prudente,VENTE,BEAT,0.001285,2.37,trailing-stop PnL +0.64$ coût 1.0%
+2026-12-12 23:20:30,hasard,VENTE,BITCOINER,0.0001291,97.75,trailing-stop PnL +30.59$ coût 1.6%
