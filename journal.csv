@@ -8464,3 +8464,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 03:05:31,prudente,VENTE,BEPE,0.0003985,5.27,stop-loss (-23%) PnL -1.67$ coût 1.0%
 2026-12-13 03:05:31,hasard,VENTE,BEPE,0.0003985,168.04,trailing-stop PnL +31.89$ coût 1.8%
 2026-12-13 03:06:30,hasard,ACHAT,BEPE,0.0003908026998,205.76,score 61 coût 2.0%
+2026-12-13 03:23:31,prudente,ACHAT,TRUMPMAS,0.0002705877529,6.92,score 76 coût 1.0%
+2026-12-13 03:23:31,actuelle,ACHAT,TRUMPMAS,0.0002752722228,302.29,score 76 coût 2.8%
