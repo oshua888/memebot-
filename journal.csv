@@ -8469,3 +8469,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 03:36:32,prudente,VENTE,TRUMPMAS,0.000413,5.23,palier +30% PnL +1.77$ coût 1.0%
 2026-12-13 03:36:32,actuelle,VENTE,TRUMPMAS,0.000413,147.11,palier +50% PnL +47.35$ coût 1.7%
 2026-12-13 03:37:32,prudente,VENTE,TRUMPMAS,0.0004746,3.00,palier +60% PnL +1.27$ coût 1.0%
+2026-12-13 03:39:32,actuelle,VENTE,TRUMPMAS,0.0005992,216.33,palier +100% PnL +115.07$ coût 1.9%
+2026-12-13 03:40:32,prudente,VENTE,TRUMPMAS,0.0003923,2.48,trailing-stop PnL +0.75$ coût 1.0%
+2026-12-13 03:40:32,actuelle,VENTE,BEATCAT,0.0009933,149.08,palier +50% PnL +48.91$ coût 1.4%
+2026-12-13 03:40:32,actuelle,VENTE,TRUMPMAS,0.0003923,141.87,trailing-stop PnL +40.60$ coût 1.7%
+2026-12-13 03:41:31,actuelle,ACHAT,TRUMPMAS,0.0004240745598,309.43,score 61 coût 2.5%

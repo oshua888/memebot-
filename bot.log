@@ -6953,3 +6953,73 @@ agressive     2133.47$  +113.3%  +1057.86$17481506.70$  207/591     5
 hasard       10296.98$  +929.7%  +9094.81$12427005.12$  483/862     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 301 — 2026-12-13 03:39:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  9 retenus / 86 ; rejets : liquidité faible ×60, trop récent ×37, volume faible ×36, trop ancien ×17, RugCheck: liquidité non verrouillée ×1
+  [actuelle] VENTE TRUMPMAS @ 0.0005992$ — 216.33$ palier +100% PnL +115.07$ coût 1.9%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       697.13$   -30.3%   -304.93$   98.14$  498/392     1
+actuelle     15511.38$ +1451.1% +14090.64$12592148.73$  433/727     5
+agressive     2129.90$  +113.0%  +1057.86$17481506.70$  207/591     5
+hasard       10308.92$  +930.9%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 302 — 2026-12-13 03:40:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 82 ; rejets : liquidité faible ×56, volume faible ×32, trop récent ×31, trop ancien ×18, RugCheck: liquidité non verrouillée ×1, aucune vente ×1
+  [prudente] VENTE TRUMPMAS @ 0.0003923$ — 2.48$ trailing-stop PnL +0.75$ coût 1.0%
+  [actuelle] VENTE BEATCAT @ 0.0009933$ — 149.08$ palier +50% PnL +48.91$ coût 1.4%
+  [actuelle] VENTE TRUMPMAS @ 0.0003923$ — 141.87$ trailing-stop PnL +40.60$ coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.82$   -30.4%   -304.18$   98.16$  499/392     0
+actuelle     15460.52$ +1446.1% +14180.15$12592153.25$  435/727     4
+agressive     2137.61$  +113.8%  +1057.86$17481506.70$  207/591     5
+hasard       10305.72$  +930.6%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 303 — 2026-12-13 03:41:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  8 retenus / 68 ; rejets : liquidité faible ×43, trop récent ×19, volume faible ×19, trop ancien ×17, RugCheck: liquidité non verrouillée ×1
+  [actuelle] ACHAT TRUMPMAS @ 0.00042407456$ — 309.43$ score 61 coût 2.5%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.82$   -30.4%   -304.18$   98.16$  499/392     0
+actuelle     15456.91$ +1445.7% +14180.15$12592160.68$  435/727     5
+agressive     2137.10$  +113.7%  +1057.86$17481506.70$  207/591     5
+hasard       10299.78$  +930.0%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 304 — 2026-12-13 03:42:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  8 retenus / 72 ; rejets : liquidité faible ×47, trop récent ×23, volume faible ×23, trop ancien ×17, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.82$   -30.4%   -304.18$   98.16$  499/392     0
+actuelle     15460.18$ +1446.0% +14180.15$12592160.68$  435/727     5
+agressive     2138.00$  +113.8%  +1057.86$17481506.70$  207/591     5
+hasard       10296.80$  +929.7%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 305 — 2026-12-13 03:43:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 84 ; rejets : liquidité faible ×58, trop récent ×35, volume faible ×35, trop ancien ×17, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       695.82$   -30.4%   -304.18$   98.16$  499/392     0
+actuelle     15438.77$ +1443.9% +14180.15$12592160.68$  435/727     5
+agressive     2128.83$  +112.9%  +1057.86$17481506.70$  207/591     5
+hasard       10301.58$  +930.2%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
