@@ -8466,3 +8466,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 03:06:30,hasard,ACHAT,BEPE,0.0003908026998,205.76,score 61 coût 2.0%
 2026-12-13 03:23:31,prudente,ACHAT,TRUMPMAS,0.0002705877529,6.92,score 76 coût 1.0%
 2026-12-13 03:23:31,actuelle,ACHAT,TRUMPMAS,0.0002752722228,302.29,score 76 coût 2.8%
+2026-12-13 03:36:32,prudente,VENTE,TRUMPMAS,0.000413,5.23,palier +30% PnL +1.77$ coût 1.0%
+2026-12-13 03:36:32,actuelle,VENTE,TRUMPMAS,0.000413,147.11,palier +50% PnL +47.35$ coût 1.7%
+2026-12-13 03:37:32,prudente,VENTE,TRUMPMAS,0.0004746,3.00,palier +60% PnL +1.27$ coût 1.0%
