@@ -3823,3 +3823,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-12 22:40,2026-12-13 10:41,hasard,LAURA,tendance,durée max 12h,12.01,24.98,52,77637,8.44,172.2,0.08,0.7,-0.26,3.3,3.77,0
 2026-12-13 10:28,2026-12-13 11:02,prudente,PULSE,profil,stop-loss (-22%),0.57,-22.47,72,29054,7.13,2.1,1.75,0.869,-9.14,5.24,755,0
 2026-12-13 03:45,2026-12-13 11:06,prudente,CONCENTRIC,tendance,stop-loss (-21%),7.35,-21.37,74,26612,5.35,6.0,2.957,0.574,15.9,15.09,276,0
+2026-12-13 09:57,2026-12-13 11:18,hasard,CONCENTRIC,tendance,stop-loss (-31%),1.35,-32.8,63,28003,5.22,12.2,0.999,0.58,20.18,5.43,22.58,0
