@@ -8474,3 +8474,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 03:40:32,actuelle,VENTE,BEATCAT,0.0009933,149.08,palier +50% PnL +48.91$ coût 1.4%
 2026-12-13 03:40:32,actuelle,VENTE,TRUMPMAS,0.0003923,141.87,trailing-stop PnL +40.60$ coût 1.7%
 2026-12-13 03:41:31,actuelle,ACHAT,TRUMPMAS,0.0004240745598,309.43,score 61 coût 2.5%
+2026-12-13 03:45:32,prudente,ACHAT,CONCENTRIC,0.0001441005722,6.96,score 74 coût 1.1%
+2026-12-13 03:47:32,prudente,ACHAT,TRUMPMAS,0.0003926176222,6.96,score 76 coût 1.0%
