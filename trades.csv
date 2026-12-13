@@ -3809,3 +3809,5 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-13 02:37,2026-12-13 03:05,hasard,BEPE,profil,trailing-stop,0.47,34.7,60,36318,8.55,2.4,2.755,0.692,-12.22,-24.58,293,0
 2026-12-13 03:23,2026-12-13 03:40,prudente,TRUMPMAS,profil,trailing-stop,0.28,54.82,76,33771,7.93,2.0,3.464,0.817,5.73,13.26,369,0
 2026-12-13 03:23,2026-12-13 03:40,actuelle,TRUMPMAS,profil,trailing-stop,0.28,67.16,76,33771,7.93,2.0,3.464,0.817,5.73,13.26,369,0
+2026-12-13 03:47,2026-12-13 03:53,prudente,TRUMPMAS,profil,stop-loss (-42%),0.1,-42.73,76,41091,9.46,2.4,3.104,0.81,-9.19,53,580,0
+2026-12-13 03:41,2026-12-13 03:53,actuelle,TRUMPMAS,profil,stop-loss (-46%),0.2,-47.53,61,42440,9.75,2.3,3.04,0.819,1.69,158,624,0
