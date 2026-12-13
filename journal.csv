@@ -8449,3 +8449,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 00:52:29,actuelle,VENTE,CONCENTRIC,0.000208,202.82,stop-loss (-32%) PnL -103.57$ coût 2.3%
 2026-12-13 01:17:31,actuelle,ACHAT,DECINTERN,0.0001742750394,304.45,score 60 coût 3.4%
 2026-12-13 01:18:30,actuelle,ACHAT,BEATCAT,0.000658286488,303.56,score 65 coût 1.9%
+2026-12-13 01:19:30,agressive,VENTE,TWO,0.001084,62.85,trailing-stop PnL +17.62$ coût 1.1%
+2026-12-13 01:19:30,agressive,ACHAT,BEATCAT,0.0006669426538,62.40,score 64 coût 1.2%
