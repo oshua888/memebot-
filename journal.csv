@@ -8491,3 +8491,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 10:25:18,agressive,ACHAT,BEAT,0.001345843757,60.26,score 54 coût 1.1%
 2026-12-13 10:28:18,prudente,ACHAT,PULSE,0.0002095728351,6.92,score 72 coût 1.0%
 2026-12-13 10:28:18,actuelle,ACHAT,PULSE,0.0002136696879,293.88,score 72 coût 3.0%
+2026-12-13 10:40:19,actuelle,VENTE,LAURA,0.0008463,382.30,durée max 12h PnL +75.11$ coût 1.9%
+2026-12-13 10:40:19,agressive,VENTE,TA,0.0002476,47.59,durée max 24h PnL -14.47$ coût 1.2%
+2026-12-13 10:40:19,hasard,VENTE,Poppy,0.0002034,153.24,durée max 12h PnL -52.06$ coût 1.8%
+2026-12-13 10:41:19,hasard,VENTE,LAURA,0.0008452,256.20,durée max 12h PnL +51.21$ coût 1.6%
+2026-12-13 10:41:19,hasard,VENTE,ADAM,0.0002374,135.12,palier +100% PnL +67.37$ coût 1.6%
