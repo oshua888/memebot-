@@ -8458,3 +8458,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 02:28:30,actuelle,VENTE,BEPE,0.0002497,206.40,stop-loss (-30%) PnL -96.66$ coût 2.3%
 2026-12-13 02:37:30,hasard,VENTE,TA,0.0002297,137.01,stop-loss (-32%) PnL -68.13$ coût 1.7%
 2026-12-13 02:37:30,hasard,ACHAT,BEPE,0.0003169775058,203.21,score 60 coût 2.1%
+2026-12-13 02:49:30,hasard,VENTE,BEPE,0.0005069,105.68,palier +50% PnL +38.62$ coût 1.5%
+2026-12-13 02:51:30,prudente,ACHAT,BEPE,0.000519593988,6.94,score 73 coût 1.0%
