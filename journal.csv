@@ -8446,3 +8446,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 00:19:30,hasard,ACHAT,ADAM,0.0001171332345,202.23,score 39 coût 2.3%
 2026-12-13 00:23:30,actuelle,VENTE,CONCENTRIC,0.0002804,220.05,trailing-stop PnL +14.75$ coût 2.2%
 2026-12-13 00:30:29,actuelle,ACHAT,CONCENTRIC,0.0003069232872,306.38,score 60 coût 2.6%
+2026-12-13 00:52:29,actuelle,VENTE,CONCENTRIC,0.000208,202.82,stop-loss (-32%) PnL -103.57$ coût 2.3%
