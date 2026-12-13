@@ -8461,3 +8461,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 02:49:30,hasard,VENTE,BEPE,0.0005069,105.68,palier +50% PnL +38.62$ coût 1.5%
 2026-12-13 02:51:30,prudente,ACHAT,BEPE,0.000519593988,6.94,score 73 coût 1.0%
 2026-12-13 02:57:31,prudente,VENTE,BTC,0.0002435,5.50,stop-loss (-20%) PnL -1.45$ coût 1.0%
+2026-12-13 03:05:31,prudente,VENTE,BEPE,0.0003985,5.27,stop-loss (-23%) PnL -1.67$ coût 1.0%
+2026-12-13 03:05:31,hasard,VENTE,BEPE,0.0003985,168.04,trailing-stop PnL +31.89$ coût 1.8%
+2026-12-13 03:06:30,hasard,ACHAT,BEPE,0.0003908026998,205.76,score 61 coût 2.0%

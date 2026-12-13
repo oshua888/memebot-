@@ -6489,3 +6489,71 @@ agressive     2072.53$  +107.3%  +1057.86$17481506.70$  207/591     5
 hasard       10294.17$  +929.4%  +9062.92$12426997.95$  482/862     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 266 — 2026-12-13 03:04:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 83 ; rejets : liquidité faible ×58, volume faible ×37, trop récent ×32, trop ancien ×17
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.46$   -30.8%   -306.30$   97.92$  496/391     1
+actuelle     15034.36$ +1403.4% +13928.22$12592133.86$  431/727     4
+agressive     2080.36$  +108.0%  +1057.86$17481506.70$  207/591     5
+hasard       10302.15$  +930.2%  +9062.92$12426997.95$  482/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 267 — 2026-12-13 03:05:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 74 ; rejets : liquidité faible ×48, volume faible ×28, trop récent ×23, trop ancien ×17
+  [prudente] VENTE BEPE @ 0.0003985$ — 5.27$ stop-loss (-23%) PnL -1.67$ coût 1.0%
+  [hasard] VENTE BEPE @ 0.0003985$ — 168.04$ trailing-stop PnL +31.89$ coût 1.8%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.03$   -30.8%   -307.97$   97.98$  496/392     0
+actuelle     15001.86$ +1400.2% +13928.22$12592133.86$  431/727     4
+agressive     2078.54$  +107.9%  +1057.86$17481506.70$  207/591     5
+hasard       10285.60$  +928.6%  +9094.81$12427001.07$  483/862     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 268 — 2026-12-13 03:06:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  8 retenus / 74 ; rejets : liquidité faible ×50, volume faible ×27, trop récent ×23, trop ancien ×17
+  [hasard] ACHAT BEPE @ 0.0003908027$ — 205.76$ score 61 coût 2.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.03$   -30.8%   -307.97$   97.98$  496/392     0
+actuelle     15020.92$ +1402.1% +13928.22$12592133.86$  431/727     4
+agressive     2076.17$  +107.6%  +1057.86$17481506.70$  207/591     5
+hasard       10279.86$  +928.0%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 269 — 2026-12-13 03:07:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  8 retenus / 70 ; rejets : liquidité faible ×46, volume faible ×23, trop récent ×19, trop ancien ×17
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.03$   -30.8%   -307.97$   97.98$  496/392     0
+actuelle     15034.64$ +1403.5% +13928.22$12592133.86$  431/727     4
+agressive     2076.45$  +107.6%  +1057.86$17481506.70$  207/591     5
+hasard       10283.63$  +928.4%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 270 — 2026-12-13 03:08:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  7 retenus / 73 ; rejets : liquidité faible ×49, volume faible ×27, trop récent ×23, trop ancien ×17
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       692.03$   -30.8%   -307.97$   97.98$  496/392     0
+actuelle     15043.45$ +1404.3% +13928.22$12592133.86$  431/727     4
+agressive     2082.77$  +108.3%  +1057.86$17481506.70$  207/591     5
+hasard       10298.74$  +929.9%  +9094.81$12427005.12$  483/862     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
