@@ -8524,3 +8524,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 14:32:38,hasard,ACHAT,FAUCAT,0.0001144148015,195.70,score 60 coût 2.5%
 2026-12-13 14:43:50,prudente,VENTE,Punch,0.0003373,5.38,stop-loss (-21%) PnL -1.52$ coût 1.0%
 2026-12-13 14:51:56,hasard,VENTE,ADAM,0.0001539,136.79,stop-loss (-30%) PnL -62.33$ coût 1.7%
+2026-12-13 15:12:29,actuelle,ACHAT,BRUME,0.0001436824838,291.75,score 61 coût 3.3%
+2026-12-13 15:12:29,hasard,ACHAT,BRUME,0.000142639993,196.45,score 61 coût 2.5%
+2026-12-13 15:15:35,actuelle,VENTE,Punch,0.0006565,143.18,palier +50% PnL +47.32$ coût 1.5%
+2026-12-13 15:15:35,hasard,VENTE,Punch,0.0006565,97.26,palier +50% PnL +32.50$ coût 1.3%
