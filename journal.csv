@@ -8478,3 +8478,12 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 03:47:32,prudente,ACHAT,TRUMPMAS,0.0003926176222,6.96,score 76 coût 1.0%
 2026-12-13 03:53:31,prudente,VENTE,TRUMPMAS,0.0002272,3.99,stop-loss (-42%) PnL -2.97$ coût 1.0%
 2026-12-13 03:53:31,actuelle,VENTE,TRUMPMAS,0.0002272,162.36,stop-loss (-46%) PnL -147.07$ coût 2.1%
+2026-12-13 09:57:18,actuelle,VENTE,BEATCAT,1.157e-06,0.35,stop-loss (-100%) PnL -203.03$ coût 1.1%
+2026-12-13 09:57:18,actuelle,VENTE,BTC,1.139e-06,1.10,stop-loss (-100%) PnL -301.03$ coût 1.2%
+2026-12-13 09:57:18,agressive,VENTE,QEPE,0.000184,44.98,durée max 24h PnL -17.69$ coût 1.2%
+2026-12-13 09:57:18,agressive,VENTE,BEAT,0.001308,94.36,durée max 24h PnL +32.14$ coût 1.2%
+2026-12-13 09:57:18,agressive,VENTE,BEATCAT,1.157e-06,0.11,stop-loss (-100%) PnL -62.30$ coût 1.0%
+2026-12-13 09:57:18,agressive,ACHAT,CONCENTRIC,0.0001485967302,60.38,score 63 coût 1.4%
+2026-12-13 09:57:18,hasard,VENTE,ADAM,0.0001992,111.75,palier +50% PnL +45.02$ coût 1.5%
+2026-12-13 09:57:18,hasard,VENTE,BEPE,1.211e-06,0.63,stop-loss (-100%) PnL -205.13$ coût 1.1%
+2026-12-13 09:57:18,hasard,ACHAT,CONCENTRIC,0.0001500724073,201.41,score 63 coût 2.4%
