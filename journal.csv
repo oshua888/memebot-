@@ -8610,3 +8610,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-14 17:49:06,hasard,ACHAT,ZOGE,0.001345095008,185.76,score 14 coût 1.5%
 2026-12-14 18:05:06,actuelle,VENTE,WEIGHTS,0.0003711,212.02,trailing-stop PnL +25.28$ coût 1.9%
 2026-12-14 18:05:06,actuelle,ACHAT,WEIGHTS,0.0003792900412,279.29,score 69 coût 2.2%
+2026-12-14 18:16:06,prudente,VENTE,WEIGHTS,0.0003216,5.16,stop-loss (-24%) PnL -1.74$ coût 1.0%
+2026-12-14 18:18:06,actuelle,ACHAT,SI-01,0.0008687408531,279.09,score 61 coût 1.9%
