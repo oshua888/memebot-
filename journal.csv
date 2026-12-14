@@ -8608,3 +8608,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-14 17:44:07,actuelle,VENTE,WEIGHTS,0.000487,137.62,palier +50% PnL +45.64$ coût 1.5%
 2026-12-14 17:49:06,hasard,VENTE,BCAT,0.0001276,124.74,stop-loss (-32%) PnL -61.52$ coût 1.8%
 2026-12-14 17:49:06,hasard,ACHAT,ZOGE,0.001345095008,185.76,score 14 coût 1.5%
+2026-12-14 18:05:06,actuelle,VENTE,WEIGHTS,0.0003711,212.02,trailing-stop PnL +25.28$ coût 1.9%
+2026-12-14 18:05:06,actuelle,ACHAT,WEIGHTS,0.0003792900412,279.29,score 69 coût 2.2%
