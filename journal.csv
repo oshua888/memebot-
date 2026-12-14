@@ -8584,3 +8584,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-14 05:08:18,actuelle,ACHAT,Dogeball,0.0008648196567,281.44,score 60 coût 1.9%
 2026-12-14 05:50:18,actuelle,VENTE,Dogeball,0.0005832,186.46,stop-loss (-33%) PnL -94.98$ coût 1.8%
 2026-12-14 06:23:18,hasard,VENTE,BROK,0.001826,92.71,palier +50% PnL +30.88$ coût 1.1%
+2026-12-14 06:42:19,hasard,VENTE,BROK,0.001355,139.53,trailing-stop PnL +13.99$ coût 1.2%
+2026-12-14 06:42:19,hasard,ACHAT,ORDILINK,0.0002275613792,190.29,score 32 coût 1.9%
