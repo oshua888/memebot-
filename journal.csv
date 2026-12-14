@@ -8575,3 +8575,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-14 03:58:18,prudente,ACHAT,Dogeball,0.0005368678353,6.90,score 73 coût 1.0%
 2026-12-14 03:58:18,actuelle,ACHAT,Dogeball,0.0005429284218,278.56,score 73 coût 2.2%
 2026-12-14 04:17:18,prudente,VENTE,Dogeball,0.00071,4.51,palier +30% PnL +1.07$ coût 1.0%
+2026-12-14 04:20:18,prudente,VENTE,Dogeball,0.0005857,3.72,trailing-stop PnL +0.28$ coût 1.0%
