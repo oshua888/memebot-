@@ -3739,3 +3739,69 @@ agressive     1792.43$   +79.2%   +791.99$17481518.99$  209/600     4
 hasard        9390.26$  +839.0%  +8403.24$12427091.88$  490/872     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 56 — 2026-12-14 02:40:11 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  9 retenus / 80 ; rejets : liquidité faible ×56, volume faible ×36, trop récent ×34, trop ancien ×13, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.62$   -31.2%   -311.71$   98.73$  499/396     1
+actuelle     14117.03$ +1311.7% +13163.62$12592237.58$  439/733     3
+agressive     1790.52$   +79.1%   +791.99$17481518.99$  209/600     4
+hasard        9369.15$  +836.9%  +8403.24$12427091.88$  490/872     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 57 — 2026-12-14 02:41:11 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  9 retenus / 80 ; rejets : liquidité faible ×56, volume faible ×36, trop récent ×34, trop ancien ×13
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.68$   -31.2%   -311.71$   98.73$  499/396     1
+actuelle     14123.55$ +1312.4% +13163.62$12592237.58$  439/733     3
+agressive     1790.58$   +79.1%   +791.99$17481518.99$  209/600     4
+hasard        9371.41$  +837.1%  +8403.24$12427091.88$  490/872     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 58 — 2026-12-14 02:42:11 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  9 retenus / 80 ; rejets : liquidité faible ×57, volume faible ×36, trop récent ×34, trop ancien ×13
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.60$   -31.2%   -311.71$   98.73$  499/396     1
+actuelle     14116.81$ +1311.7% +13163.62$12592237.58$  439/733     3
+agressive     1789.27$   +78.9%   +791.99$17481518.99$  209/600     4
+hasard        9373.38$  +837.3%  +8403.24$12427091.88$  490/872     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 59 — 2026-12-14 02:43:11 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  9 retenus / 78 ; rejets : liquidité faible ×54, volume faible ×35, trop récent ×33, trop ancien ×13
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.63$   -31.2%   -311.71$   98.73$  499/396     1
+actuelle     14114.17$ +1311.4% +13163.62$12592237.58$  439/733     3
+agressive     1788.74$   +78.9%   +791.99$17481518.99$  209/600     4
+hasard        9374.99$  +837.5%  +8403.24$12427091.88$  490/872     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 60 — 2026-12-14 02:44:11 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  78 tokens trouvés, analyse en cours…
+  9 retenus / 78 ; rejets : liquidité faible ×53, volume faible ×34, trop récent ×33, trop ancien ×13, FDV/liquidité trop élevé ×1
+  [apprentissage] 1979 observations — règle sl15_tp25 — top 25 % : -8.7% vs moyenne -7.2% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       687.65$   -31.2%   -311.71$   98.73$  499/396     1
+actuelle     14118.32$ +1311.8% +13163.62$12592237.58$  439/733     3
+agressive     1789.45$   +78.9%   +791.99$17481518.99$  209/600     4
+hasard        9380.43$  +838.0%  +8403.24$12427091.88$  490/872     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
