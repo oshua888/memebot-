@@ -8528,3 +8528,19 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-13 15:12:29,hasard,ACHAT,BRUME,0.000142639993,196.45,score 61 coût 2.5%
 2026-12-13 15:15:35,actuelle,VENTE,Punch,0.0006565,143.18,palier +50% PnL +47.32$ coût 1.5%
 2026-12-13 15:15:35,hasard,VENTE,Punch,0.0006565,97.26,palier +50% PnL +32.50$ coût 1.3%
+2026-12-14 01:45:16,actuelle,VENTE,Punch,0.00046,203.02,trailing-stop PnL +8.40$ coût 1.8%
+2026-12-14 01:45:16,actuelle,VENTE,FAUCAT,1.221e-05,30.13,stop-loss (-89%) PnL -259.35$ coût 1.8%
+2026-12-14 01:45:16,actuelle,VENTE,BRUME,6.817e-05,134.88,stop-loss (-53%) PnL -156.86$ coût 2.6%
+2026-12-14 01:45:16,actuelle,ACHAT,Vibed,0.0001128224723,283.27,score 64 coût 3.0%
+2026-12-14 01:45:16,agressive,VENTE,LAURA,0.0007731,73.00,durée max 24h PnL +9.64$ coût 1.2%
+2026-12-14 01:45:16,agressive,VENTE,CONCENTRIC,4.267e-05,17.12,stop-loss (-71%) PnL -43.25$ coût 1.2%
+2026-12-14 01:45:16,agressive,VENTE,BEAT,0.0004225,18.72,stop-loss (-69%) PnL -41.54$ coût 1.1%
+2026-12-14 01:45:16,agressive,VENTE,FAUCAT,1.221e-05,6.45,stop-loss (-89%) PnL -50.97$ coût 1.2%
+2026-12-14 01:45:16,agressive,ACHAT,Vibed,0.0001110185409,53.86,score 64 coût 1.4%
+2026-12-14 01:45:16,hasard,VENTE,LAURA,0.0007731,174.05,durée max 12h PnL -27.77$ coût 1.4%
+2026-12-14 01:45:16,hasard,VENTE,BEAT,0.0004225,69.83,stop-loss (-65%) PnL -130.22$ coût 1.2%
+2026-12-14 01:45:16,hasard,VENTE,Punch,0.00046,138.06,trailing-stop PnL +6.58$ coût 1.5%
+2026-12-14 01:45:16,hasard,VENTE,FAUCAT,1.221e-05,20.57,stop-loss (-89%) PnL -175.14$ coût 1.5%
+2026-12-14 01:45:16,hasard,VENTE,BRUME,6.817e-05,91.96,stop-loss (-52%) PnL -104.49$ coût 2.1%
+2026-12-14 01:45:16,hasard,ACHAT,Vibed,0.0001120738204,188.06,score 64 coût 2.4%
+2026-12-14 01:46:16,hasard,ACHAT,Punch,0.0004546981989,187.83,score 49 coût 1.7%
