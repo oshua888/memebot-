@@ -8631,3 +8631,13 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-14 21:25:06,agressive,VENTE,SI-01,0.0002811,19.69,stop-loss (-60%) PnL -30.46$ coût 1.1%
 2026-12-14 21:25:06,hasard,VENTE,SI-01,0.0002811,60.07,stop-loss (-67%) PnL -122.30$ coût 1.3%
 2026-12-14 22:26:05,agressive,ACHAT,CLANKER,0.0003047379126,48.34,score 50 coût 1.3%
+2026-12-15 13:27:28,actuelle,VENTE,WEIGHTS,0.0001726,124.84,stop-loss (-54%) PnL -154.45$ coût 1.8%
+2026-12-15 13:27:28,agressive,VENTE,UGR,6.13e-06,0.20,stop-loss (-100%) PnL -53.63$ coût 1.0%
+2026-12-15 13:27:28,agressive,VENTE,ZOGE,0.001289,50.29,durée max 24h PnL -2.36$ coût 1.1%
+2026-12-15 13:27:28,agressive,VENTE,WEIGHTS,0.0001726,20.15,stop-loss (-60%) PnL -30.17$ coût 1.1%
+2026-12-15 13:27:28,agressive,ACHAT,HAMX,0.0001631067067,47.75,score 56 coût 1.3%
+2026-12-15 13:27:28,agressive,ACHAT,ORDYNALS,0.0001762538998,47.71,score 50 coût 1.4%
+2026-12-15 13:27:28,hasard,VENTE,Poppy,0.0001562,124.40,stop-loss (-32%) PnL -61.59$ coût 1.8%
+2026-12-15 13:27:28,hasard,VENTE,ZOGE,0.001289,175.30,durée max 12h PnL -10.46$ coût 1.5%
+2026-12-15 13:27:28,hasard,VENTE,CLANKER,0.0003681,237.42,durée max 12h PnL +55.26$ coût 2.3%
+2026-12-15 13:27:28,hasard,ACHAT,HAMX,0.000164491174,180.85,score 56 coût 2.2%
