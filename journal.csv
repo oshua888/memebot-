@@ -8664,3 +8664,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-15 15:00:28,prudente,VENTE,UEI,0.0006617,3.67,trailing-stop PnL +0.24$ coût 1.0%
 2026-12-15 15:00:28,prudente,ACHAT,UEI,0.0006684876443,6.87,score 78 coût 1.0%
 2026-12-15 15:04:28,hasard,VENTE,Pikku,0.0007337,90.07,palier +50% PnL +31.51$ coût 1.3%
+2026-12-15 15:08:28,actuelle,ACHAT,Pikku,0.0007104028842,275.79,score 60 coût 1.9%
+2026-12-15 15:11:28,prudente,VENTE,UEI,0.0008997,4.58,palier +30% PnL +1.14$ coût 1.0%
+2026-12-15 15:11:28,actuelle,VENTE,UEI,0.0008997,183.89,palier +100% PnL +92.45$ coût 1.6%
