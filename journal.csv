@@ -8686,3 +8686,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-15 16:01:29,prudente,VENTE,LAST,0.0004108,3.71,trailing-stop PnL +0.26$ coût 1.0%
 2026-12-15 16:01:29,prudente,ACHAT,LAST,0.0004150453724,6.88,score 72 coût 1.0%
 2026-12-15 16:19:28,prudente,VENTE,LAST,0.0003294,5.40,stop-loss (-21%) PnL -1.48$ coût 1.0%
+2026-12-15 16:24:28,agressive,VENTE,HAMX,9.544e-05,27.60,stop-loss (-41%) PnL -20.16$ coût 1.2%
+2026-12-15 16:24:28,agressive,ACHAT,NOVA,0.0004357574333,47.35,score 55 coût 1.2%
