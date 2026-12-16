@@ -8776,3 +8776,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-16 20:30:00,agressive,VENTE,QUOTA,0.0002214,25.52,stop-loss (-41%) PnL -18.20$ coût 1.2%
 2026-12-16 20:38:00,actuelle,VENTE,ULTIMA,0.0002051,169.54,stop-loss (-34%) PnL -91.60$ coût 2.1%
 2026-12-16 20:38:00,hasard,VENTE,ULTIMA,0.0002051,109.62,stop-loss (-33%) PnL -57.74$ coût 1.7%
+2026-12-16 20:50:00,actuelle,VENTE,SANTA,9.141e-06,10.90,stop-loss (-96%) PnL -251.60$ coût 1.4%
+2026-12-16 20:50:00,agressive,VENTE,SANTA,9.141e-06,2.19,stop-loss (-95%) PnL -41.32$ coût 1.1%
+2026-12-16 20:50:00,hasard,VENTE,SANTA,9.141e-06,8.33,stop-loss (-95%) PnL -159.00$ coût 1.3%
