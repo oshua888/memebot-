@@ -8736,3 +8736,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-16 11:17:10,actuelle,VENTE,BROK,0.003326,262.00,trailing-stop PnL +79.05$ coût 1.3%
 2026-12-16 11:24:09,hasard,VENTE,BROK,0.002959,120.63,stop-loss (-31%) PnL -55.67$ coût 1.1%
 2026-12-16 11:25:09,hasard,ACHAT,Achi,0.0006370217544,175.64,score 77 coût 1.6%
+2026-12-16 11:37:09,prudente,VENTE,DMR,0.000874,5.30,stop-loss (-22%) PnL -1.56$ coût 1.0%
