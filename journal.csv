@@ -8739,3 +8739,23 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-16 11:37:09,prudente,VENTE,DMR,0.000874,5.30,stop-loss (-22%) PnL -1.56$ coût 1.0%
 2026-12-16 11:57:09,agressive,VENTE,BROK,0.002573,28.08,stop-loss (-40%) PnL -19.31$ coût 1.0%
 2026-12-16 11:57:09,agressive,ACHAT,Achi,0.0005197727087,47.08,score 58 coût 1.2%
+2026-12-16 17:52:59,actuelle,VENTE,UNCLEMILO,0.0001907,108.34,stop-loss (-60%) PnL -164.13$ coût 1.8%
+2026-12-16 17:52:59,actuelle,VENTE,DMR,0.0005663,142.46,stop-loss (-47%) PnL -131.31$ coût 1.5%
+2026-12-16 17:52:59,actuelle,VENTE,Achi,0.0002493,100.09,stop-loss (-63%) PnL -177.48$ coût 1.6%
+2026-12-16 17:52:59,actuelle,VENTE,RUNE,6.187e-05,134.89,stop-loss (-50%) PnL -143.20$ coût 2.3%
+2026-12-16 17:52:59,actuelle,ACHAT,BROK,0.0005014652143,265.72,score 60 coût 1.7%
+2026-12-16 17:52:59,actuelle,ACHAT,BROK,0.000911047788,265.55,score 60 coût 1.4%
+2026-12-16 17:52:59,agressive,VENTE,Pikku,0.0004061,33.71,durée max 24h PnL -13.91$ coût 1.1%
+2026-12-16 17:52:59,agressive,VENTE,LAST,4.155e-05,5.52,stop-loss (-88%) PnL -42.11$ coût 1.1%
+2026-12-16 17:52:59,agressive,VENTE,NOVA,0.0002793,29.99,durée max 24h PnL -17.35$ coût 1.2%
+2026-12-16 17:52:59,agressive,VENTE,UNCLEMILO,0.0001907,18.57,stop-loss (-59%) PnL -27.38$ coût 1.1%
+2026-12-16 17:52:59,agressive,VENTE,Achi,0.0002493,22.33,stop-loss (-52%) PnL -24.75$ coût 1.1%
+2026-12-16 17:52:59,agressive,ACHAT,BROK,0.0009079937712,44.20,score 60 coût 1.1%
+2026-12-16 17:52:59,agressive,ACHAT,DMR,0.0005728261882,44.17,score 56 coût 1.2%
+2026-12-16 17:52:59,hasard,VENTE,UNCLEMILO,0.0001907,75.24,stop-loss (-56%) PnL -100.19$ coût 1.5%
+2026-12-16 17:52:59,hasard,VENTE,NOVA,0.0002793,100.90,stop-loss (-42%) PnL -74.54$ coût 1.5%
+2026-12-16 17:52:59,hasard,VENTE,Jesus,0.0001856,114.89,stop-loss (-33%) PnL -60.50$ coût 1.6%
+2026-12-16 17:52:59,hasard,VENTE,DMR,0.0005663,95.60,stop-loss (-45%) PnL -81.47$ coût 1.3%
+2026-12-16 17:52:59,hasard,VENTE,Achi,0.0002493,67.79,stop-loss (-61%) PnL -107.85$ coût 1.4%
+2026-12-16 17:52:59,hasard,ACHAT,BROK,0.0009097090991,168.52,score 60 coût 1.3%
+2026-12-16 17:52:59,hasard,ACHAT,ZOGE,0.001224341415,168.44,score 33 coût 1.5%
