@@ -8812,3 +8812,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-17 05:49:47,hasard,VENTE,BROKBTC,9.618e-05,21.13,stop-loss (-87%) PnL -140.67$ coût 1.2%
 2026-12-17 05:53:47,hasard,VENTE,ZOGE,0.001315,178.17,durée max 12h PnL +9.73$ coût 1.5%
 2026-12-17 06:04:46,actuelle,ACHAT,MCU,0.003224149887,241.09,score 60 coût 1.3%
+2026-12-17 06:43:47,actuelle,VENTE,MCU,0.001564,115.56,stop-loss (-51%) PnL -125.53$ coût 1.2%
+2026-12-17 06:43:47,agressive,VENTE,MCU,0.001564,19.45,stop-loss (-51%) PnL -20.45$ coût 1.0%
+2026-12-17 06:43:47,hasard,VENTE,MCU,0.001564,76.85,stop-loss (-50%) PnL -80.12$ coût 1.1%

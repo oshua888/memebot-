@@ -8,26 +8,6 @@
   "losses": 405,
   "history": [
    [
-    1797007077,
-    691.35
-   ],
-   [
-    1797007137,
-    691.35
-   ],
-   [
-    1797007197,
-    691.35
-   ],
-   [
-    1797007257,
-    691.35
-   ],
-   [
-    1797007317,
-    691.35
-   ],
-   [
     1797007377,
     691.35
    ],
@@ -12006,6 +11986,26 @@
    [
     1797489707,
     683.26
+   ],
+   [
+    1797489767,
+    683.26
+   ],
+   [
+    1797489827,
+    683.26
+   ],
+   [
+    1797489888,
+    683.26
+   ],
+   [
+    1797489948,
+    683.26
+   ],
+   [
+    1797490007,
+    683.26
    ]
   ],
   "cooldown": {
@@ -12031,7 +12031,7 @@
   }
  },
  "actuelle": {
-  "cash": 11627.59554988425,
+  "cash": 11743.153387245356,
   "positions": {
    "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
     "symbol": "Matrioshka",
@@ -12041,8 +12041,8 @@
     "cost0": 250.96161109142307,
     "proceeds": 0.0,
     "high": 0.0002196,
-    "last": 0.0001673,
-    "liq": 28244.73,
+    "last": 0.0001738,
+    "liq": 28798.49,
     "tp_idx": 0,
     "opened": 1797473356.628168,
     "missing": 0,
@@ -12064,65 +12064,13 @@
      "top10": 20.92386879991681,
      "rug_score": 1
     }
-   },
-   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": {
-    "symbol": "MCU",
-    "entry": 0.0032241498872939652,
-    "qty": 74775.73106009935,
-    "cost": 241.0881648697432,
-    "cost0": 241.0881648697432,
-    "proceeds": 0.0,
-    "high": 0.0032241498872939652,
-    "last": 0.002788,
-    "liq": 172717.75,
-    "tp_idx": 0,
-    "opened": 1797487486.6363828,
-    "missing": 0,
-    "sources": [
-     "profil"
-    ],
-    "features": {
-     "score": 60,
-     "liq": 184750,
-     "fdv_liq": 17.24,
-     "age_h": 144.6,
-     "turnover": 0.053,
-     "buy_ratio": 0.987,
-     "m5": 1.06,
-     "h1": 3.82,
-     "h6": 81.21,
-     "boost": 0,
-     "lp_locked": 100,
-     "top10": 23.425275605279513,
-     "rug_score": 1
-    }
    }
   },
-  "realized": 11119.645325845951,
-  "fees": 12592525.306220783,
+  "realized": 10994.114998337314,
+  "fees": 12592526.6976268,
   "wins": 452,
-  "losses": 760,
+  "losses": 761,
   "history": [
-   [
-    1797007077,
-    15460.07
-   ],
-   [
-    1797007137,
-    15460.96
-   ],
-   [
-    1797007197,
-    15457.38
-   ],
-   [
-    1797007257,
-    15456.76
-   ],
-   [
-    1797007317,
-    15471.37
-   ],
    [
     1797007377,
     15469.02
@@ -24102,6 +24050,26 @@
    [
     1797489707,
     12021.11
+   ],
+   [
+    1797489767,
+    12026.12
+   ],
+   [
+    1797489827,
+    11935.34
+   ],
+   [
+    1797489888,
+    11938.57
+   ],
+   [
+    1797489948,
+    11938.57
+   ],
+   [
+    1797490007,
+    11938.02
    ]
   ],
   "cooldown": {
@@ -24154,10 +24122,6 @@
    "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": 1828527355.1886647,
    "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump": 1828691838.232853,
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.9237077,
-   "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": 1797489970.8739989,
-   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797489970.8742895,
-   "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797489970.8747756,
-   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797489970.875462,
    "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797529979.4151864,
    "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797529979.4154549,
    "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797529979.415775,
@@ -24169,11 +24133,12 @@
    "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump": 1828990200.2128189,
    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797562457.4436586,
    "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1829012837.6656628,
-   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2772722
+   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2772722,
+   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": 1797576227.1707098
   }
  },
  "agressive": {
-  "cash": 1132.969204622687,
+  "cash": 1152.4144145181706,
   "positions": {
    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
     "symbol": "BROK",
@@ -24183,8 +24148,8 @@
     "cost0": 44.19519868925207,
     "proceeds": 0.0,
     "high": 0.001261,
-    "last": 0.001037,
-    "liq": 136119.93,
+    "last": 0.00103,
+    "liq": 132494.69,
     "tp_idx": 0,
     "opened": 1797443579.4191055,
     "missing": 0,
@@ -24215,8 +24180,8 @@
     "cost0": 41.53925076102798,
     "proceeds": 0.0,
     "high": 0.004042,
-    "last": 0.002117,
-    "liq": 140582.99,
+    "last": 0.00204,
+    "liq": 138745.8,
     "tp_idx": 0,
     "opened": 1797454620.1218374,
     "missing": 0,
@@ -24247,8 +24212,8 @@
     "cost0": 41.43428106750918,
     "proceeds": 0.0,
     "high": 0.0002293,
-    "last": 0.0001673,
-    "liq": 28244.73,
+    "last": 0.0001738,
+    "liq": 28798.49,
     "tp_idx": 0,
     "opened": 1797456359.3745205,
     "missing": 0,
@@ -24279,8 +24244,8 @@
     "cost0": 41.225525576147064,
     "proceeds": 0.0,
     "high": 0.003314,
-    "last": 0.002633,
-    "liq": 148312.42,
+    "last": 0.002577,
+    "liq": 146688.7,
     "tp_idx": 0,
     "opened": 1797467235.6051188,
     "missing": 0,
@@ -24302,65 +24267,13 @@
      "top10": 16.180619291930228,
      "rug_score": 1
     }
-   },
-   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": {
-    "symbol": "MCU",
-    "entry": 0.003175796563961513,
-    "qty": 12562.629808684083,
-    "cost": 39.89635658073939,
-    "cost0": 39.89635658073939,
-    "proceeds": 0.0,
-    "high": 0.003202,
-    "last": 0.002788,
-    "liq": 172717.75,
-    "tp_idx": 0,
-    "opened": 1797486587.279272,
-    "missing": 0,
-    "sources": [
-     "profil"
-    ],
-    "features": {
-     "score": 52,
-     "liq": 183518,
-     "fdv_liq": 17.13,
-     "age_h": 144.3,
-     "turnover": 0.041,
-     "buy_ratio": 0.985,
-     "m5": 0.56,
-     "h1": 87.19,
-     "h6": 84.26,
-     "boost": 0,
-     "lp_locked": 100,
-     "top10": 23.437472100256965,
-     "rug_score": 1
-    }
    }
   },
-  "realized": 341.2598172964895,
-  "fees": 17481542.007300414,
+  "realized": 320.8086706112337,
+  "fees": 17481542.21004354,
   "wins": 215,
-  "losses": 622,
+  "losses": 623,
   "history": [
-   [
-    1797007077,
-    2173.57
-   ],
-   [
-    1797007137,
-    2162.45
-   ],
-   [
-    1797007197,
-    2169.01
-   ],
-   [
-    1797007257,
-    2163.26
-   ],
-   [
-    1797007317,
-    2161.53
-   ],
    [
     1797007377,
     2164.23
@@ -36340,6 +36253,26 @@
    [
     1797489707,
     1330.61
+   ],
+   [
+    1797489767,
+    1328.01
+   ],
+   [
+    1797489827,
+    1313.24
+   ],
+   [
+    1797489888,
+    1312.67
+   ],
+   [
+    1797489948,
+    1312.72
+   ],
+   [
+    1797490007,
+    1314.55
    ]
   ],
   "cooldown": {
@@ -36415,7 +36348,6 @@
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.927683,
    "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": 1828804267.5239089,
    "4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump": 1828877248.913969,
-   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797489970.8769286,
    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797508629.3634298,
    "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": 1797529979.4177454,
    "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1828979579.418049,
@@ -36426,11 +36358,12 @@
    "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump": 1828990200.2137258,
    "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797541200.0744486,
    "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": 1797548157.7312236,
-   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2788274
+   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2788274,
+   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": 1797576227.1722124
   }
  },
  "hasard": {
-  "cash": 7222.536133266593,
+  "cash": 7299.387772197662,
   "positions": {
    "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
     "symbol": "Matrioshka",
@@ -36440,8 +36373,8 @@
     "cost0": 161.47872261903987,
     "proceeds": 0.0,
     "high": 0.0002293,
-    "last": 0.0001673,
-    "liq": 28244.73,
+    "last": 0.0001738,
+    "liq": 28798.49,
     "tp_idx": 0,
     "opened": 1797468076.704601,
     "missing": 0,
@@ -36464,38 +36397,6 @@
      "rug_score": 1
     }
    },
-   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": {
-    "symbol": "MCU",
-    "entry": 0.003158579127129738,
-    "qty": 49697.526970604355,
-    "cost": 156.97357135931813,
-    "cost0": 156.97357135931813,
-    "proceeds": 0.0,
-    "high": 0.003202,
-    "last": 0.002788,
-    "liq": 172717.75,
-    "tp_idx": 0,
-    "opened": 1797485868.0545242,
-    "missing": 0,
-    "sources": [
-     "profil"
-    ],
-    "features": {
-     "score": 52,
-     "liq": 182892,
-     "fdv_liq": 17.07,
-     "age_h": 144.1,
-     "turnover": 0.037,
-     "buy_ratio": 0.982,
-     "m5": 0.1,
-     "h1": 86.19,
-     "h6": 87.48,
-     "boost": 0,
-     "lp_locked": 100,
-     "top10": 23.446261988735404,
-     "rug_score": 1
-    }
-   },
    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
     "symbol": "LAURA",
     "entry": 0.0007397737709574916,
@@ -36504,8 +36405,8 @@
     "cost0": 156.88291655947103,
     "proceeds": 0.0,
     "high": 0.0007397737709574916,
-    "last": 0.00071,
-    "liq": 81377.75,
+    "last": 0.0006917,
+    "liq": 80351.64,
     "tp_idx": 0,
     "opened": 1797485928.218398,
     "missing": 0,
@@ -36529,31 +36430,11 @@
     }
    }
   },
-  "realized": 6697.871343804329,
-  "fees": 12427337.174236601,
+  "realized": 6617.7494113760795,
+  "fees": 12427338.049529852,
   "wins": 510,
-  "losses": 907,
+  "losses": 908,
   "history": [
-   [
-    1797007077,
-    10072.98
-   ],
-   [
-    1797007137,
-    10067.23
-   ],
-   [
-    1797007197,
-    10061.51
-   ],
-   [
-    1797007257,
-    10089.42
-   ],
-   [
-    1797007317,
-    10099.76
-   ],
    [
     1797007377,
     10106.58
@@ -48533,6 +48414,26 @@
    [
     1797489707,
     7679.98
+   ],
+   [
+    1797489767,
+    7684.58
+   ],
+   [
+    1797489827,
+    7624.07
+   ],
+   [
+    1797489888,
+    7623.21
+   ],
+   [
+    1797489948,
+    7623.21
+   ],
+   [
+    1797490007,
+    7622.7
    ]
   ],
   "cooldown": {
@@ -48588,10 +48489,6 @@
    "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": 1828527355.1935482,
    "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump": 1828691838.2399492,
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.9308665,
-   "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1797489970.879588,
-   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797489970.8799477,
-   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797489970.8802142,
-   "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": 1797489970.8809085,
    "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797499150.7011957,
    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797506649.0404515,
    "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797529979.4203098,
@@ -48606,7 +48503,8 @@
    "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797558375.7308693,
    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797562457.444417,
    "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1829012837.6667402,
-   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.280515
+   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.280515,
+   "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": 1797576227.1734776
   }
  },
  "apprentie": {
@@ -48617,26 +48515,6 @@
   "wins": 220,
   "losses": 250,
   "history": [
-   [
-    1797007077,
-    789.34
-   ],
-   [
-    1797007137,
-    789.34
-   ],
-   [
-    1797007197,
-    789.34
-   ],
-   [
-    1797007257,
-    789.34
-   ],
-   [
-    1797007317,
-    789.34
-   ],
    [
     1797007377,
     789.34
@@ -60615,6 +60493,26 @@
    ],
    [
     1797489707,
+    789.34
+   ],
+   [
+    1797489767,
+    789.34
+   ],
+   [
+    1797489827,
+    789.34
+   ],
+   [
+    1797489888,
+    789.34
+   ],
+   [
+    1797489948,
+    789.34
+   ],
+   [
+    1797490007,
     789.34
    ]
   ],
