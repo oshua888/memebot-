@@ -3985,3 +3985,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-17 05:38,2026-12-17 19:12,hasard,LAURA,tendance,trailing-stop,13.56,75.15,26,82454,8.85,275.1,0.034,0.517,0.8,-4.65,18.57,0
 2026-12-16 20:57,2026-12-17 20:57,agressive,NOAH,profil,durée max 24h,24.01,6.72,59,133953,16.66,2.3,0.643,0.632,0.32,57.06,10090,0
 2026-12-16 21:25,2026-12-17 21:26,agressive,Matrioshka,tendance,durée max 24h,24.01,-7.42,54,27187,6.03,18.4,0.577,0.544,15.98,14.5,42.03,0
+2026-12-17 20:44,2026-12-17 21:38,hasard,DMR,tendance,stop-loss (-30%),0.9,-31.12,61,50405,7.33,49.6,0.898,0.555,18.81,30.91,4.57,0
