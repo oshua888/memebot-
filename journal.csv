@@ -8783,3 +8783,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-16 21:00:00,agressive,VENTE,DMR,0.0003392,25.86,stop-loss (-41%) PnL -18.31$ coût 1.1%
 2026-12-16 21:25:59,agressive,ACHAT,Matrioshka,0.0001662411985,41.43,score 54 coût 1.3%
 2026-12-16 22:55:57,agressive,VENTE,ULTIMA,0.0001791,25.43,stop-loss (-41%) PnL -18.51$ coût 1.2%
+2026-12-16 23:56:15,prudente,ACHAT,BROKBTC,0.0007158654663,6.83,score 70 coût 1.0%
+2026-12-16 23:56:15,actuelle,ACHAT,BROKBTC,0.000722340232,253.40,score 70 coût 1.9%
+2026-12-16 23:56:15,agressive,ACHAT,BROKBTC,0.0007167631158,41.02,score 70 coût 1.2%
+2026-12-16 23:56:15,hasard,ACHAT,NOAH,0.003015937387,162.08,score 35 coût 1.2%
+2026-12-16 23:57:09,hasard,ACHAT,BROKBTC,0.0007276328077,161.80,score 69 coût 1.6%
