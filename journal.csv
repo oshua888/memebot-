@@ -8822,3 +8822,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-17 10:43:47,hasard,ACHAT,AI,0.0003142375181,153.72,score 58 coût 1.9%
 2026-12-17 10:44:47,prudente,ACHAT,AI,0.0002776594931,6.83,score 73 coût 1.0%
 2026-12-17 10:44:47,actuelle,ACHAT,AI,0.0002814579759,239.62,score 73 coût 2.4%
+2026-12-17 10:53:46,prudente,VENTE,AI,0.0002195,5.35,stop-loss (-21%) PnL -1.49$ coût 1.0%
+2026-12-17 10:53:46,hasard,VENTE,AI,0.0002195,105.53,stop-loss (-30%) PnL -48.19$ coût 1.7%
