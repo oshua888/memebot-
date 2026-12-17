@@ -8830,3 +8830,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-17 12:47:50,hasard,VENTE,SI,1.356e-06,1.27,stop-loss (-99%) PnL -152.45$ coût 1.2%
 2026-12-17 12:48:51,actuelle,ACHAT,ON1,0.0001633235321,235.17,score 62 coût 2.8%
 2026-12-17 12:48:51,hasard,ACHAT,BROK,0.000114957789,149.79,score 29 coût 1.8%
+2026-12-17 12:55:50,actuelle,VENTE,ON1,0.0001045,146.76,stop-loss (-36%) PnL -88.41$ coût 2.5%
+2026-12-17 12:56:50,hasard,ACHAT,PNUT,0.0003601127249,150.97,score 41 coût 1.8%
