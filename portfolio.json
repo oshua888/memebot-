@@ -8,26 +8,6 @@
   "losses": 407,
   "history": [
    [
-    1797126090,
-    695.15
-   ],
-   [
-    1797126150,
-    695.15
-   ],
-   [
-    1797126210,
-    695.15
-   ],
-   [
-    1797126270,
-    695.15
-   ],
-   [
-    1797126330,
-    695.15
-   ],
-   [
     1797126390,
     695.15
    ],
@@ -12006,6 +11986,26 @@
    [
     1797529910,
     679.8
+   ],
+   [
+    1797529970,
+    679.8
+   ],
+   [
+    1797530030,
+    679.8
+   ],
+   [
+    1797530090,
+    679.8
+   ],
+   [
+    1797530150,
+    679.8
+   ],
+   [
+    1797530210,
+    679.8
    ]
   ],
   "cooldown": {
@@ -12038,26 +12038,6 @@
   "wins": 453,
   "losses": 765,
   "history": [
-   [
-    1797126090,
-    15086.21
-   ],
-   [
-    1797126150,
-    15085.15
-   ],
-   [
-    1797126210,
-    15084.41
-   ],
-   [
-    1797126270,
-    15078.59
-   ],
-   [
-    1797126330,
-    15080.4
-   ],
    [
     1797126390,
     15087.03
@@ -24037,6 +24017,26 @@
    [
     1797529910,
     11405.25
+   ],
+   [
+    1797529970,
+    11405.25
+   ],
+   [
+    1797530030,
+    11405.25
+   ],
+   [
+    1797530090,
+    11405.25
+   ],
+   [
+    1797530150,
+    11405.25
+   ],
+   [
+    1797530210,
+    11405.25
    ]
   ],
   "cooldown": {
@@ -24089,10 +24089,6 @@
    "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": 1828527355.1886647,
    "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump": 1828691838.232853,
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.9237077,
-   "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797529979.4151864,
-   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797529979.4154549,
-   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797529979.415775,
-   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797529979.4160838,
    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797535319.198295,
    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797535379.224183,
    "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797538799.833642,
@@ -24109,40 +24105,8 @@
   }
  },
  "agressive": {
-  "cash": 1095.2541427487029,
+  "cash": 1127.4154043620765,
   "positions": {
-   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
-    "symbol": "BROK",
-    "entry": 0.0009079937712216064,
-    "qty": 48673.46020423935,
-    "cost": 44.19519868925207,
-    "cost0": 44.19519868925207,
-    "proceeds": 0.0,
-    "high": 0.001322,
-    "last": 0.0006694,
-    "liq": 93665.15,
-    "tp_idx": 0,
-    "opened": 1797443579.4191055,
-    "missing": 0,
-    "sources": [
-     "tendance"
-    ],
-    "features": {
-     "score": 60,
-     "liq": 130229,
-     "fdv_liq": 6.89,
-     "age_h": 69.4,
-     "turnover": 2.45,
-     "buy_ratio": 0.506,
-     "m5": 14.56,
-     "h1": -53.49,
-     "h6": 5716,
-     "boost": 0,
-     "lp_locked": 100,
-     "top10": 18.65837909038856,
-     "rug_score": 1
-    }
-   },
    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
     "symbol": "NOAH",
     "entry": 0.002255704299958487,
@@ -24151,8 +24115,8 @@
     "cost0": 41.53925076102798,
     "proceeds": 0.0,
     "high": 0.004042,
-    "last": 0.002036,
-    "liq": 148168.37,
+    "last": 0.001977,
+    "liq": 146689.83,
     "tp_idx": 0,
     "opened": 1797454620.1218374,
     "missing": 0,
@@ -24183,8 +24147,8 @@
     "cost0": 41.43428106750918,
     "proceeds": 0.0,
     "high": 0.0002796,
-    "last": 0.0001447,
-    "liq": 27118.75,
+    "last": 0.000136,
+    "liq": 26261.84,
     "tp_idx": 0,
     "opened": 1797456359.3745205,
     "missing": 0,
@@ -24215,8 +24179,8 @@
     "cost0": 41.225525576147064,
     "proceeds": 0.0,
     "high": 0.003314,
-    "last": 0.002164,
-    "liq": 137993.96,
+    "last": 0.002177,
+    "liq": 138352.8,
     "tp_idx": 0,
     "opened": 1797467235.6051188,
     "missing": 0,
@@ -24240,31 +24204,11 @@
     }
    }
   },
-  "realized": 263.64839884176587,
-  "fees": 17481543.45356847,
+  "realized": 251.6144617658874,
+  "fees": 17481543.801310927,
   "wins": 215,
-  "losses": 625,
+  "losses": 626,
   "history": [
-   [
-    1797126090,
-    2064.47
-   ],
-   [
-    1797126150,
-    2066.38
-   ],
-   [
-    1797126210,
-    2064.8
-   ],
-   [
-    1797126270,
-    2062.96
-   ],
-   [
-    1797126330,
-    2063.99
-   ],
    [
     1797126390,
     2066.58
@@ -36244,6 +36188,26 @@
    [
     1797529910,
     1227.58
+   ],
+   [
+    1797529970,
+    1226.5
+   ],
+   [
+    1797530030,
+    1225.31
+   ],
+   [
+    1797530090,
+    1224.2
+   ],
+   [
+    1797530150,
+    1224.86
+   ],
+   [
+    1797530210,
+    1224.46
    ]
   ],
   "cooldown": {
@@ -36319,11 +36283,7 @@
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.927683,
    "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": 1828804267.5239089,
    "4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump": 1828877248.913969,
-   "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": 1797529979.4177454,
    "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1828979579.418049,
-   "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797529979.4183125,
-   "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797529979.418594,
-   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797529979.4188595,
    "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797539400.0138988,
    "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump": 1828990200.2137258,
    "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797541200.0744486,
@@ -36331,7 +36291,8 @@
    "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2788274,
    "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": 1797576227.1722124,
    "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": 1829047670.6156073,
-   "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump": 1797599391.6680484
+   "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump": 1797599391.6680484,
+   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797616429.9109817
   }
  },
  "hasard": {
@@ -36345,8 +36306,8 @@
     "cost0": 156.88291655947103,
     "proceeds": 81.97122002498922,
     "high": 0.001442,
-    "last": 0.001273,
-    "liq": 111538.8,
+    "last": 0.001275,
+    "liq": 111585.52,
     "tp_idx": 1,
     "opened": 1797485928.218398,
     "missing": 0,
@@ -36376,9 +36337,9 @@
     "cost": 149.7891146086025,
     "cost0": 149.7891146086025,
     "proceeds": 0.0,
-    "high": 0.0001318,
-    "last": 0.0001318,
-    "liq": 39757.72,
+    "high": 0.0001415,
+    "last": 0.0001333,
+    "liq": 40028.02,
     "tp_idx": 0,
     "opened": 1797511731.0435746,
     "missing": 0,
@@ -36407,26 +36368,6 @@
   "wins": 513,
   "losses": 911,
   "history": [
-   [
-    1797126090,
-    10121.04
-   ],
-   [
-    1797126150,
-    10120.53
-   ],
-   [
-    1797126210,
-    10125.53
-   ],
-   [
-    1797126270,
-    10127.44
-   ],
-   [
-    1797126330,
-    10128.95
-   ],
    [
     1797126390,
     10140.25
@@ -48406,6 +48347,26 @@
    [
     1797529910,
     7555.7
+   ],
+   [
+    1797529970,
+    7556.81
+   ],
+   [
+    1797530030,
+    7571.27
+   ],
+   [
+    1797530090,
+    7561.33
+   ],
+   [
+    1797530150,
+    7557.61
+   ],
+   [
+    1797530210,
+    7557.89
    ]
   ],
   "cooldown": {
@@ -48461,11 +48422,6 @@
    "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": 1828527355.1935482,
    "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump": 1828691838.2399492,
    "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1828748716.9308665,
-   "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797529979.4203098,
-   "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797529979.4206548,
-   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797529979.420932,
-   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797529979.4212089,
-   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797529979.4214745,
    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797535379.2262235,
    "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797538799.8350122,
    "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": 1797539880.0164065,
@@ -48488,26 +48444,6 @@
   "wins": 220,
   "losses": 250,
   "history": [
-   [
-    1797126090,
-    789.34
-   ],
-   [
-    1797126150,
-    789.34
-   ],
-   [
-    1797126210,
-    789.34
-   ],
-   [
-    1797126270,
-    789.34
-   ],
-   [
-    1797126330,
-    789.34
-   ],
    [
     1797126390,
     789.34
@@ -60486,6 +60422,26 @@
    ],
    [
     1797529910,
+    789.34
+   ],
+   [
+    1797529970,
+    789.34
+   ],
+   [
+    1797530030,
+    789.34
+   ],
+   [
+    1797530090,
+    789.34
+   ],
+   [
+    1797530150,
+    789.34
+   ],
+   [
+    1797530210,
     789.34
    ]
   ],
