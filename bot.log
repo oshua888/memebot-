@@ -3716,3 +3716,70 @@ agressive     1232.28$   +23.2%   +251.61$17481543.80$  215/626     3
 hasard        7595.65$  +659.6%  +6524.06$12427359.44$  514/911     2
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 56 — 2026-12-17 19:12:30 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 79 ; rejets : liquidité faible ×55, volume faible ×47, trop récent ×37, trop ancien ×14, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1, aucune vente ×1
+  [hasard] VENTE LAURA @ 0.001136$ — 79.77$ trailing-stop PnL +27.22$ coût 1.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.80$   -32.0%   -320.20$  100.96$  512/407     0
+actuelle     11405.25$ +1040.5% +10405.25$12592565.68$  453/765     0
+agressive     1231.68$   +23.2%   +251.61$17481543.80$  215/626     3
+hasard        7586.19$  +658.6%  +6551.28$12427360.37$  515/911     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 57 — 2026-12-17 19:13:30 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 79 ; rejets : liquidité faible ×56, volume faible ×47, trop récent ×37, trop ancien ×14, RugCheck: liquidité non verrouillée ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.80$   -32.0%   -320.20$  100.96$  512/407     0
+actuelle     11405.25$ +1040.5% +10405.25$12592565.68$  453/765     0
+agressive     1229.66$   +23.0%   +251.61$17481543.80$  215/626     3
+hasard        7591.28$  +659.1%  +6551.28$12427360.37$  515/911     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 58 — 2026-12-17 19:14:30 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 63 ; rejets : liquidité faible ×39, volume faible ×31, trop récent ×22, trop ancien ×14, RugCheck: liquidité non verrouillée ×1, aucune vente ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.80$   -32.0%   -320.20$  100.96$  512/407     0
+actuelle     11405.25$ +1040.5% +10405.25$12592565.68$  453/765     0
+agressive     1229.26$   +22.9%   +251.61$17481543.80$  215/626     3
+hasard        7591.28$  +659.1%  +6551.28$12427360.37$  515/911     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 59 — 2026-12-17 19:15:30 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  6 retenus / 60 ; rejets : liquidité faible ×37, volume faible ×28, trop récent ×19, trop ancien ×14, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.80$   -32.0%   -320.20$  100.96$  512/407     0
+actuelle     11405.25$ +1040.5% +10405.25$12592565.68$  453/765     0
+agressive     1230.33$   +23.0%   +251.61$17481543.80$  215/626     3
+hasard        7591.79$  +659.2%  +6551.28$12427360.37$  515/911     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 60 — 2026-12-17 19:16:30 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  6 retenus / 63 ; rejets : liquidité faible ×40, volume faible ×30, trop récent ×21, trop ancien ×14, RugCheck: liquidité non verrouillée ×1
+  [apprentissage] 2056 observations — règle sl15_tp25 — top 25 % : -9.7% vs moyenne -7.9% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.80$   -32.0%   -320.20$  100.96$  512/407     0
+actuelle     11405.25$ +1040.5% +10405.25$12592565.68$  453/765     0
+agressive     1230.19$   +23.0%   +251.61$17481543.80$  215/626     3
+hasard        7591.92$  +659.2%  +6551.28$12427360.37$  515/911     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
