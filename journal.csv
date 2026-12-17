@@ -8845,3 +8845,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-17 17:53:49,agressive,VENTE,BROK,0.0006679,32.16,durée max 24h PnL -12.03$ coût 1.1%
 2026-12-17 18:31:36,hasard,VENTE,LAURA,0.00161,113.03,palier +100% PnL +60.47$ coût 1.2%
 2026-12-17 19:12:35,hasard,VENTE,LAURA,0.001136,79.77,trailing-stop PnL +27.22$ coût 1.2%
+2026-12-17 20:42:37,actuelle,ACHAT,DMR,0.0003535096813,228.10,score 61 coût 1.9%
+2026-12-17 20:42:37,hasard,ACHAT,Achi,0.0001256932275,151.82,score 25 coût 2.1%
+2026-12-17 20:44:37,hasard,ACHAT,DMR,0.000375217496,151.81,score 61 coût 1.6%
