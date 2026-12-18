@@ -8898,3 +8898,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 12:31:22,prudente,ACHAT,EARTH,0.0004432258308,6.81,score 75 coût 1.0%
 2026-12-18 12:39:22,prudente,VENTE,EARTH,0.0005807,4.42,palier +30% PnL +1.01$ coût 1.0%
 2026-12-18 12:46:22,prudente,VENTE,EARTH,0.0004863,3.70,trailing-stop PnL +0.29$ coût 1.0%
+2026-12-18 12:50:22,actuelle,VENTE,EARTH,0.0004351,131.92,trailing-stop PnL +57.00$ coût 1.6%
+2026-12-18 12:50:22,actuelle,ACHAT,EARTH,0.0004440127546,227.09,score 61 coût 2.0%
+2026-12-18 12:51:22,prudente,ACHAT,EARTH,0.0003686762136,6.82,score 76 coût 1.0%
