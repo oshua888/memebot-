@@ -8903,3 +8903,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 12:51:22,prudente,ACHAT,EARTH,0.0003686762136,6.82,score 76 coût 1.0%
 2026-12-18 13:00:23,hasard,VENTE,Jesus,0.0002133,102.12,stop-loss (-30%) PnL -46.87$ coût 1.5%
 2026-12-18 13:00:23,hasard,ACHAT,SLUSH,0.0008870794476,146.69,score 40 coût 1.5%
+2026-12-18 13:30:23,hasard,VENTE,BROK,0.0004679,113.41,durée max 12h PnL -35.69$ coût 1.3%
+2026-12-18 13:30:23,hasard,ACHAT,EARTH,0.0003735118357,146.72,score 60 coût 1.7%
+2026-12-18 13:33:23,hasard,VENTE,ODALL,0.0006023,133.81,durée max 12h PnL -15.24$ coût 1.5%
