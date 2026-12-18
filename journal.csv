@@ -8938,3 +8938,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 22:25:39,actuelle,ACHAT,SKYNET,0.002006478273,233.79,score 64 coût 1.4%
 2026-12-18 22:33:40,actuelle,VENTE,BAWK,0.0003001,119.84,palier +50% PnL +43.03$ coût 1.7%
 2026-12-18 22:38:40,hasard,VENTE,SLUSH,0.0006174,100.69,stop-loss (-30%) PnL -46.00$ coût 1.4%
+2026-12-18 22:40:40,hasard,ACHAT,BAWK,0.00023437103,141.76,score 63 coût 1.9%
+2026-12-18 22:44:40,actuelle,VENTE,BAWK,0.0002145,173.05,trailing-stop PnL +17.11$ coût 2.2%
+2026-12-18 22:44:40,actuelle,ACHAT,BAWK,0.000219937586,233.74,score 63 coût 2.5%
