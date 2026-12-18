@@ -8881,3 +8881,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 06:28:36,actuelle,VENTE,SINGULARITY,0.0001164,154.08,stop-loss (-30%) PnL -72.09$ coût 2.5%
 2026-12-18 06:30:36,hasard,VENTE,LAURA,0.001437,127.29,trailing-stop PnL +27.47$ coût 1.2%
 2026-12-18 06:30:36,hasard,ACHAT,LAURA,0.001454934317,147.12,score 29 coût 1.2%
+2026-12-18 06:36:36,agressive,VENTE,SINGULARITY,9.678e-05,21.10,stop-loss (-41%) PnL -15.14$ coût 1.2%
