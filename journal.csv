@@ -8941,3 +8941,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 22:40:40,hasard,ACHAT,BAWK,0.00023437103,141.76,score 63 coût 1.9%
 2026-12-18 22:44:40,actuelle,VENTE,BAWK,0.0002145,173.05,trailing-stop PnL +17.11$ coût 2.2%
 2026-12-18 22:44:40,actuelle,ACHAT,BAWK,0.000219937586,233.74,score 63 coût 2.5%
+2026-12-18 23:23:39,actuelle,VENTE,BAWK,0.0001362,141.57,stop-loss (-38%) PnL -92.17$ coût 2.2%
+2026-12-18 23:23:39,hasard,VENTE,BAWK,0.0001362,81.00,stop-loss (-42%) PnL -60.76$ coût 1.7%
