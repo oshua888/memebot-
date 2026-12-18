@@ -8923,3 +8923,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-18 20:18:11,hasard,VENTE,pixel,0.0002256,99.06,stop-loss (-31%) PnL -47.91$ coût 1.6%
 2026-12-18 20:36:11,prudente,VENTE,SI,0.0004962,4.40,palier +30% PnL +1.00$ coût 1.0%
 2026-12-18 20:40:11,prudente,VENTE,DMR,0.000443,5.38,stop-loss (-20%) PnL -1.43$ coût 1.0%
+2026-12-18 20:53:11,actuelle,VENTE,SI,0.0006002,114.98,palier +50% PnL +40.43$ coût 1.5%
+2026-12-18 20:54:11,prudente,VENTE,SI,0.0006684,2.97,palier +60% PnL +1.27$ coût 1.0%
