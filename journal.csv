@@ -8962,3 +8962,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 03:50:05,hasard,ACHAT,tip,0.000343537578,138.63,score 76 coût 1.7%
 2026-12-19 04:46:07,hasard,VENTE,ZOGE,0.00109,137.36,durée max 12h PnL -8.28$ coût 1.4%
 2026-12-19 04:50:07,prudente,VENTE,tip,0.0002691,5.38,stop-loss (-21%) PnL -1.51$ coût 1.0%
+2026-12-19 04:59:06,actuelle,VENTE,tip,1.887e-06,1.24,stop-loss (-99%) PnL -228.75$ coût 1.1%
+2026-12-19 04:59:06,hasard,VENTE,tip,1.887e-06,0.75,stop-loss (-99%) PnL -137.88$ coût 1.1%
