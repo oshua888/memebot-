@@ -9029,3 +9029,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 21:17:28,hasard,ACHAT,SixM,0.00018756524,131.42,score 59 coût 1.9%
 2026-12-19 21:18:28,actuelle,ACHAT,SixM,0.0002078298174,216.36,score 60 coût 2.4%
 2026-12-19 21:24:28,prudente,VENTE,BAWK,0.0002727,5.20,stop-loss (-23%) PnL -1.62$ coût 1.0%
+2026-12-19 21:51:27,agressive,VENTE,pixel,0.0001658,28.04,durée max 24h PnL -7.43$ coût 1.2%
+2026-12-19 21:51:27,agressive,ACHAT,BAWK,0.0003149402944,34.00,score 54 coût 1.2%
