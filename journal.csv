@@ -9028,3 +9028,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 21:17:28,hasard,VENTE,SixM,0.0001841,112.58,trailing-stop PnL +25.05$ coût 1.8%
 2026-12-19 21:17:28,hasard,ACHAT,SixM,0.00018756524,131.42,score 59 coût 1.9%
 2026-12-19 21:18:28,actuelle,ACHAT,SixM,0.0002078298174,216.36,score 60 coût 2.4%
+2026-12-19 21:24:28,prudente,VENTE,BAWK,0.0002727,5.20,stop-loss (-23%) PnL -1.62$ coût 1.0%

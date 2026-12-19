@@ -4064,3 +4064,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-19 03:47,2026-12-19 21:11,agressive,BAWK,boost,trailing-stop,17.41,73.09,54,30498,6.62,7.5,1.539,0.572,-9.96,-1.34,24.09,1
 2026-12-19 20:43,2026-12-19 21:17,actuelle,SixM,profil,trailing-stop,0.57,36.32,62,25288,5.44,2.0,6.396,0.567,3.4,21.44,429,0
 2026-12-19 20:43,2026-12-19 21:17,hasard,SixM,profil,trailing-stop,0.57,37.77,62,25288,5.44,2.0,6.396,0.567,3.4,21.44,429,0
+2026-12-19 20:47,2026-12-19 21:24,prudente,BAWK,tendance,stop-loss (-23%),0.62,-23.78,74,42401,8.26,24.5,5.605,0.563,-11.96,13.18,84.19,0
