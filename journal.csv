@@ -8981,3 +8981,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 10:50:30,agressive,VENTE,LAURA,0.001586,31.66,durée max 24h PnL -3.57$ coût 1.1%
 2026-12-19 11:02:29,prudente,VENTE,NOAH,0.001057,5.44,stop-loss (-20%) PnL -1.43$ coût 1.0%
 2026-12-19 11:05:30,agressive,ACHAT,SANTAMUS,0.0003275561767,35.66,score 53 coût 1.2%
+2026-12-19 11:07:29,actuelle,ACHAT,SANTAMUS,0.0003292569172,221.39,score 68 coût 2.2%
+2026-12-19 11:07:29,hasard,ACHAT,SANTAMUS,0.0003277622686,135.11,score 68 coût 1.7%
+2026-12-19 11:08:29,actuelle,VENTE,Santa,0.0001166,150.62,stop-loss (-31%) PnL -72.61$ coût 2.3%
