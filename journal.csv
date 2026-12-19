@@ -9040,3 +9040,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 23:07:30,hasard,VENTE,SixM,0.0003955,91.52,palier +100% PnL +47.49$ coût 1.4%
 2026-12-19 23:22:27,hasard,VENTE,SixM,0.0003028,70.10,trailing-stop PnL +26.08$ coût 1.4%
 2026-12-19 23:26:27,agressive,VENTE,Santa,7.788e-05,19.61,stop-loss (-42%) PnL -14.41$ coût 1.2%
+2026-12-19 23:36:27,hasard,ACHAT,e/opt,0.0001410350959,134.22,score 39 coût 2.0%
