@@ -9024,3 +9024,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 21:11:28,agressive,VENTE,BAWK,0.0003035,34.84,trailing-stop PnL +11.06$ coût 1.2%
 2026-12-19 21:11:28,agressive,ACHAT,INSTAR,0.0004881932608,34.22,score 63 coût 1.1%
 2026-12-19 21:13:29,hasard,ACHAT,ODALL,0.0008209206811,131.84,score 43 coût 1.4%
+2026-12-19 21:17:28,actuelle,VENTE,SixM,0.0001841,182.99,trailing-stop PnL +39.08$ coût 2.3%
+2026-12-19 21:17:28,hasard,VENTE,SixM,0.0001841,112.58,trailing-stop PnL +25.05$ coût 1.8%
+2026-12-19 21:17:28,hasard,ACHAT,SixM,0.00018756524,131.42,score 59 coût 1.9%
+2026-12-19 21:18:28,actuelle,ACHAT,SixM,0.0002078298174,216.36,score 60 coût 2.4%
