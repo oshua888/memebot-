@@ -4048,3 +4048,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-19 09:09,2026-12-19 13:23,prudente,NOAH,tendance,stop-loss (-22%),4.23,-22.59,71,140973,9.29,62.5,0.057,0.706,3.51,6.19,8.86,0
 2026-12-19 13:02,2026-12-19 13:30,actuelle,SANTAMUS,boost+profil,stop-loss (-33%),0.47,-34.06,60,28602,6.62,4.0,2.564,0.741,15.52,-20.11,663,1
 2026-12-19 13:03,2026-12-19 13:31,hasard,SANTAMUS,boost+profil,stop-loss (-33%),0.47,-34.01,60,27825,6.46,4.0,2.651,0.739,14.69,-27.44,624,1
+2026-12-19 13:02,2026-12-19 13:32,agressive,SANTAMUS,boost+profil,stop-loss (-42%),0.5,-42.25,60,28602,6.62,4.0,2.564,0.741,15.52,-20.11,663,1
