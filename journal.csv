@@ -8968,3 +8968,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 05:02:07,hasard,ACHAT,SI,0.00115966844,135.51,score 60 coût 1.4%
 2026-12-19 05:15:07,actuelle,VENTE,SI,0.0001854,35.46,stop-loss (-84%) PnL -189.67$ coût 1.2%
 2026-12-19 05:15:07,hasard,VENTE,SI,0.0001854,21.41,stop-loss (-84%) PnL -114.09$ coût 1.1%
+2026-12-19 05:21:11,actuelle,VENTE,SKYNET,0.001129,129.92,stop-loss (-44%) PnL -103.87$ coût 1.2%
+2026-12-19 05:21:11,hasard,VENTE,SKYNET,0.001129,89.81,stop-loss (-36%) PnL -53.10$ coût 1.2%
+2026-12-19 05:22:06,actuelle,ACHAT,Santa,0.000263571803,219.68,score 63 coût 2.3%
+2026-12-19 05:22:06,hasard,ACHAT,Santa,0.0002622612462,132.30,score 63 coût 1.8%
