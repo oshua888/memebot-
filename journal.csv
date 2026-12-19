@@ -9036,3 +9036,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-19 22:39:27,actuelle,VENTE,INSTAR,0.000517,160.52,trailing-stop PnL +15.39$ coût 1.6%
 2026-12-19 22:39:27,actuelle,ACHAT,INSTAR,0.0005264700985,216.16,score 63 coût 1.8%
 2026-12-19 22:52:27,actuelle,VENTE,SixM,0.0001448,147.51,stop-loss (-30%) PnL -68.85$ coût 2.1%
+2026-12-19 23:03:27,hasard,VENTE,SixM,0.000288,65.69,palier +50% PnL +22.32$ coût 1.4%
