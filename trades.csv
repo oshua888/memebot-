@@ -4095,3 +4095,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-20 03:38,2026-12-20 04:07,prudente,Claudn't,profil,trailing-stop,0.48,61.93,76,40284,9.34,2.0,4.478,0.918,4.14,9.62,352,0
 2026-12-20 03:38,2026-12-20 04:08,actuelle,Claudn't,profil,trailing-stop,0.5,34.11,76,40284,9.34,2.0,4.478,0.918,4.14,9.62,352,0
 2026-12-20 03:38,2026-12-20 04:08,hasard,Claudn't,profil,trailing-stop,0.5,34.99,76,40284,9.34,2.0,4.478,0.918,4.14,9.62,352,0
+2026-12-20 04:08,2026-12-20 04:23,prudente,Claudn't,profil,stop-loss (-23%),0.25,-24.22,76,43964,10.02,2.5,4.595,0.925,-3.43,57.91,429,0
