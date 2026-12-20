@@ -9101,3 +9101,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 08:09:21,prudente,VENTE,DOGEMAS,0.001156,4.61,trailing-stop PnL +2.91$ coût 1.0%
 2026-12-20 08:10:21,actuelle,VENTE,DOGEMAS,1.318e-05,2.20,stop-loss (-97%) PnL -68.28$ coût 1.1%
 2026-12-20 08:10:21,agressive,VENTE,DOGEMAS,1.318e-05,0.36,stop-loss (-97%) PnL -11.00$ coût 1.0%
+2026-12-20 08:17:21,actuelle,VENTE,SixM,0.0003253,110.03,palier +50% PnL +38.63$ coût 1.5%
