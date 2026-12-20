@@ -4088,3 +4088,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-20 01:27,2026-12-20 05:03,actuelle,SANTABALLS,profil,stop-loss (-99%),3.59,-99.5,75,32577,7.57,2.0,2.086,0.74,-6.4,22.03,502,0
 2026-12-19 03:15,2026-12-20 05:03,agressive,TWO,tendance,durée max 24h,25.8,-17.96,50,144271,15.77,231.1,0.071,0.706,0.44,-7.28,2.37,0
 2026-12-19 15:04,2026-12-20 05:03,agressive,Santa,boost+tendance,stop-loss (-42%),13.99,-42.74,50,25706,5.13,11.8,1.294,0.57,-2.57,-17.37,136,1
+2026-12-20 00:47,2026-12-20 05:33,prudente,INSTAR,tendance,trailing-stop,4.76,28.14,75,60729,11.13,6.0,4.871,0.551,-7.46,14.84,2401,0
