@@ -9089,3 +9089,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 03:38:54,actuelle,ACHAT,Claudn't,0.0003838259743,212.34,score 76 coût 2.1%
 2026-12-20 03:38:54,agressive,ACHAT,Claudn't,0.0003804919344,33.79,score 76 coût 1.2%
 2026-12-20 03:38:54,hasard,ACHAT,Claudn't,0.0003822683768,128.93,score 76 coût 1.6%
+2026-12-20 04:06:54,prudente,VENTE,Claudn't,0.0006908,6.12,palier +30% PnL +2.72$ coût 1.0%
+2026-12-20 04:06:54,actuelle,VENTE,Claudn't,0.0006908,124.28,palier +50% PnL +54.21$ coût 1.5%
+2026-12-20 04:06:54,hasard,VENTE,Claudn't,0.0006908,75.90,palier +50% PnL +33.36$ coût 1.3%
