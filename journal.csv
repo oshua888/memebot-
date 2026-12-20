@@ -9099,3 +9099,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 04:08:54,hasard,VENTE,Claudn't,0.0004407,98.14,trailing-stop PnL +11.76$ coût 1.5%
 2026-12-20 04:08:54,hasard,ACHAT,Claudn't,0.000447709246,129.80,score 76 coût 1.6%
 2026-12-20 04:23:54,prudente,VENTE,Claudn't,0.0003409,5.19,stop-loss (-23%) PnL -1.66$ coût 1.0%
+2026-12-20 04:42:53,actuelle,VENTE,Claudn't,0.0001086,50.82,stop-loss (-76%) PnL -162.64$ coût 1.5%
+2026-12-20 04:42:53,agressive,VENTE,Claudn't,0.0001086,9.54,stop-loss (-71%) PnL -24.25$ coût 1.1%
+2026-12-20 04:42:53,hasard,VENTE,Claudn't,0.0001086,31.08,stop-loss (-76%) PnL -98.72$ coût 1.3%
+2026-12-20 04:46:53,hasard,ACHAT,ZOGE,0.0008716064094,127.68,score 33 coût 1.4%
