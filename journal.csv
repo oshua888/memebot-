@@ -9077,3 +9077,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 02:00:55,prudente,VENTE,INSTAR,0.0005449,5.38,stop-loss (-20%) PnL -1.43$ coût 1.0%
 2026-12-20 02:10:55,actuelle,VENTE,SANTABALLS,0.0003825,105.97,palier +50% PnL +34.98$ coût 1.5%
 2026-12-20 02:13:54,actuelle,VENTE,SANTABALLS,0.0002808,157.33,trailing-stop PnL +13.20$ coût 1.9%
+2026-12-20 02:20:55,actuelle,VENTE,INSTAR,0.0004501,147.73,stop-loss (-30%) PnL -68.27$ coût 1.6%
+2026-12-20 02:20:55,hasard,VENTE,INSTAR,0.0004501,90.94,stop-loss (-30%) PnL -41.34$ coût 1.4%
