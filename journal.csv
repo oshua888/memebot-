@@ -9065,3 +9065,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 01:27:55,prudente,ACHAT,SANTABALLS,0.0002491698703,6.86,score 75 coût 1.0%
 2026-12-20 01:27:55,actuelle,ACHAT,SANTABALLS,0.0002523228097,215.12,score 75 coût 2.3%
 2026-12-20 01:29:56,actuelle,ACHAT,SANTANA,0.0001781886497,214.90,score 65 coût 2.6%
+2026-12-20 01:32:56,prudente,VENTE,DECLAUDE,0.0004327,3.21,trailing-stop PnL +1.50$ coût 1.0%
+2026-12-20 01:32:56,prudente,VENTE,SANTABALLS,0.0001976,5.38,stop-loss (-21%) PnL -1.48$ coût 1.0%
+2026-12-20 01:33:56,prudente,ACHAT,SANTANA,0.0001804745528,6.84,score 71 coût 1.0%
+2026-12-20 01:35:59,prudente,VENTE,SANTANA,0.0002544,4.77,palier +30% PnL +1.35$ coût 1.0%
