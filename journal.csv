@@ -9085,3 +9085,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-20 03:15:54,agressive,VENTE,TWO,0.001993,30.41,durée max 24h PnL -5.04$ coût 1.0%
 2026-12-20 03:19:54,agressive,ACHAT,ZOGE,0.0008860725191,33.41,score 58 coût 1.1%
 2026-12-20 03:36:54,agressive,VENTE,INSTAR,0.0009831,22.50,palier +100% PnL +11.21$ coût 1.1%
+2026-12-20 03:38:54,prudente,ACHAT,Claudn't,0.000379988093,6.81,score 76 coût 1.0%
+2026-12-20 03:38:54,actuelle,ACHAT,Claudn't,0.0003838259743,212.34,score 76 coût 2.1%
+2026-12-20 03:38:54,agressive,ACHAT,Claudn't,0.0003804919344,33.79,score 76 coût 1.2%
+2026-12-20 03:38:54,hasard,ACHAT,Claudn't,0.0003822683768,128.93,score 76 coût 1.6%
