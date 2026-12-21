@@ -9147,3 +9147,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 01:30:52,agressive,ACHAT,SCLAUDE,0.0003909376183,30.58,score 74 coût 1.1%
 2026-12-21 01:30:52,hasard,ACHAT,SCLAUDE,0.0003928109964,130.61,score 74 coût 1.6%
 2026-12-21 01:33:52,hasard,VENTE,Cheese,0.0003053,75.00,trailing-stop PnL +31.98$ coût 1.4%
+2026-12-21 01:34:52,prudente,VENTE,SCLAUDE,0.0005449,4.66,palier +30% PnL +1.28$ coût 1.0%
+2026-12-21 01:35:52,prudente,VENTE,SCLAUDE,0.0004284,3.66,trailing-stop PnL +0.29$ coût 1.0%
+2026-12-21 01:35:52,prudente,ACHAT,SCLAUDE,0.0004328164877,6.76,score 73 coût 1.0%
+2026-12-21 01:35:52,hasard,ACHAT,Cheese,0.000321509225,130.58,score 57 coût 1.7%
