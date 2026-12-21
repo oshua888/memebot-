@@ -4326,3 +4326,73 @@ agressive     1022.75$    +2.3%    +25.84$17481567.22$  225/651     5
 hasard        6818.12$  +581.8%  +5787.47$12427593.92$  547/946     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 101 — 2026-12-21 10:22:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 74 ; rejets : liquidité faible ×52, volume faible ×35, trop récent ×19, trop ancien ×14, FDV/liquidité trop élevé ×2, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       680.82$   -31.9%   -319.97$  104.84$  536/424     3
+actuelle     10498.63$  +949.9%  +9416.12$12592885.19$  479/792     3
+agressive     1023.16$    +2.3%    +25.84$17481567.22$  225/651     5
+hasard        6817.92$  +581.8%  +5787.47$12427593.92$  547/946     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 102 — 2026-12-21 10:23:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 77 ; rejets : liquidité faible ×55, volume faible ×38, trop récent ×22, trop ancien ×14, FDV/liquidité trop élevé ×2, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       680.73$   -31.9%   -319.97$  104.84$  536/424     3
+actuelle     10496.11$  +949.6%  +9416.12$12592885.19$  479/792     3
+agressive     1023.85$    +2.4%    +25.84$17481567.22$  225/651     5
+hasard        6819.72$  +582.0%  +5787.47$12427593.92$  547/946     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 103 — 2026-12-21 10:24:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  7 retenus / 64 ; rejets : liquidité faible ×42, volume faible ×25, trop ancien ×14, trop récent ×9, FDV/liquidité trop élevé ×2, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       681.18$   -31.9%   -319.97$  104.84$  536/424     3
+actuelle     10519.80$  +952.0%  +9416.12$12592885.19$  479/792     3
+agressive     1024.25$    +2.4%    +25.84$17481567.22$  225/651     5
+hasard        6835.86$  +583.6%  +5787.47$12427593.92$  547/946     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 104 — 2026-12-21 10:25:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  7 retenus / 79 ; rejets : liquidité faible ×57, volume faible ×40, trop récent ×24, trop ancien ×14, FDV/liquidité trop élevé ×2, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       681.14$   -31.9%   -319.97$  104.84$  536/424     3
+actuelle     10518.55$  +951.9%  +9416.12$12592885.19$  479/792     3
+agressive     1022.37$    +2.2%    +25.84$17481567.22$  225/651     5
+hasard        6833.85$  +583.4%  +5787.47$12427593.92$  547/946     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 105 — 2026-12-21 10:26:45 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 81 ; rejets : liquidité faible ×59, volume faible ×42, trop récent ×26, trop ancien ×14, FDV/liquidité trop élevé ×2, RugCheck: liquidité non verrouillée ×1
+  [prudente] VENTE SPEPE @ 0.001649$ — 3.28$ palier +60% PnL +1.60$ coût 1.0%
+  [actuelle] VENTE SPEPE @ 0.001649$ — 157.55$ palier +100% PnL +88.13$ coût 1.4%
+  [agressive] VENTE INSTAR @ 0.0004808$ — 17.44$ stop-loss (-45%) PnL -14.74$ coût 1.1%
+  [agressive] ACHAT BANTHROPIC @ 0.0021546597$ — 30.62$ score 92 coût 1.1%
+  [hasard] VENTE SPEPE @ 0.001649$ — 103.50$ palier +100% PnL +58.07$ coût 1.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       682.92$   -31.7%   -318.37$  104.88$  537/424     3
+actuelle     10600.20$  +960.0%  +9504.25$12592887.38$  480/792     3
+agressive     1019.96$    +2.0%    +11.10$17481567.73$  225/652     5
+hasard        6888.83$  +588.9%  +5845.54$12427595.22$  548/946     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
