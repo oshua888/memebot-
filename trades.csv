@@ -4160,3 +4160,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 09:42,2026-12-21 11:33,prudente,BANTHROPIC,boost,stop-loss (-22%),1.85,-22.31,70,100828,22.64,10.4,10.768,0.62,-4.31,591,723,1
 2026-12-21 10:40,2026-12-21 12:04,actuelle,MIRIN,profil,stop-loss (-44%),1.4,-44.86,61,27185,6.19,2.0,7.118,0.564,11.87,25.4,663,0
 2026-12-21 11:23,2026-12-21 12:04,hasard,MIRIN,profil+tendance,stop-loss (-33%),0.68,-34.6,47,25064,5.7,2.7,2.987,0.571,0,-3.76,548,0
+2026-12-21 05:32,2026-12-21 12:37,prudente,Cheese,nouveau,trailing-stop,7.09,21.94,75,57108,12.22,11.4,3.989,0.562,9.33,40.96,2487,0
