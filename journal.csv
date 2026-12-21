@@ -9215,3 +9215,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 10:38:53,prudente,VENTE,Cheese,0.0009212,4.34,palier +30% PnL +0.98$ coût 1.0%
 2026-12-21 10:40:54,actuelle,ACHAT,MIRIN,0.0001729119313,211.70,score 61 coût 2.6%
 2026-12-21 10:49:54,prudente,VENTE,SPEPE,0.0009722,5.40,stop-loss (-20%) PnL -1.42$ coût 1.0%
+2026-12-21 11:12:54,agressive,VENTE,ZOGE,0.0008005,29.85,durée max 24h PnL -3.05$ coût 1.1%
+2026-12-21 11:12:54,agressive,ACHAT,SPEPE,0.001029113305,30.87,score 82 coût 1.1%
