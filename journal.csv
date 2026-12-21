@@ -9252,3 +9252,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 20:40:04,prudente,VENTE,Cheese,0.000975,5.30,stop-loss (-21%) PnL -1.51$ coût 1.0%
 2026-12-21 20:48:04,agressive,VENTE,Cheese,0.000957,46.47,trailing-stop PnL +36.43$ coût 1.1%
 2026-12-21 20:48:04,agressive,ACHAT,Cheese,0.0009674998939,33.23,score 51 coût 1.1%
+2026-12-21 21:03:04,actuelle,ACHAT,ZOGE,0.0009216475826,208.35,score 60 coût 1.7%
