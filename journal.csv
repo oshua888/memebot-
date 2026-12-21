@@ -9224,3 +9224,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 12:04:53,actuelle,VENTE,MIRIN,9.745e-05,116.74,stop-loss (-44%) PnL -94.97$ coût 2.2%
 2026-12-21 12:04:53,hasard,VENTE,MIRIN,9.745e-05,89.66,stop-loss (-33%) PnL -47.44$ coût 1.9%
 2026-12-21 12:37:53,prudente,VENTE,Cheese,0.0008189,3.86,trailing-stop PnL +0.50$ coût 1.0%
+2026-12-21 12:52:53,agressive,VENTE,SPEPE,0.0005965,17.70,stop-loss (-42%) PnL -13.17$ coût 1.1%
