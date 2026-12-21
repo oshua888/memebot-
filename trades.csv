@@ -4147,3 +4147,5 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 09:15,2026-12-21 09:42,prudente,BANTHROPIC,boost,trailing-stop,0.45,56.34,70,75899,17.48,10.0,12.133,0.647,14.97,385,380,1
 2026-12-21 07:19,2026-12-21 09:47,actuelle,SPEPE,profil,trailing-stop,2.48,88.4,68,37686,9.03,3.6,12.659,0.721,1.06,3.45,276,0
 2026-12-21 07:19,2026-12-21 09:47,hasard,SPEPE,profil,trailing-stop,2.48,89.41,68,37686,9.03,3.6,12.659,0.721,1.06,3.45,276,0
+2026-12-21 09:15,2026-12-21 09:58,actuelle,BANTHROPIC,boost,trailing-stop,0.72,67.65,70,75899,17.48,10.0,12.133,0.647,14.97,385,380,1
+2026-12-21 09:14,2026-12-21 09:58,hasard,BANTHROPIC,boost,trailing-stop,0.73,45.95,56,79032,18.19,10.0,11.45,0.651,35.71,426,420,1
