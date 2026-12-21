@@ -4172,3 +4172,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 00:42,2026-12-21 20:48,agressive,Cheese,profil,trailing-stop,20.09,235.91,57,29294,6.89,6.6,3.542,0.543,24.27,628,921,0
 2026-12-21 21:31,2026-12-21 21:39,prudente,Cheesemas,profil,stop-loss (-21%),0.13,-21.99,76,35350,8.46,2.0,9.607,0.945,4.45,17.88,340,0
 2026-12-21 21:31,2026-12-21 21:45,actuelle,Cheesemas,profil,stop-loss (-32%),0.23,-32.98,76,35350,8.46,2.0,9.607,0.945,4.45,17.88,340,0
+2026-12-21 19:30,2026-12-21 21:49,hasard,SOLC,tendance,trailing-stop,2.32,116.29,76,88190,16.3,19.0,5.463,0.545,-8.58,24.06,98.56,0
