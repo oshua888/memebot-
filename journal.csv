@@ -9271,3 +9271,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 22:50:05,prudente,VENTE,CC,0.0004861,5.09,stop-loss (-24%) PnL -1.72$ coût 1.0%
 2026-12-21 22:53:05,actuelle,ACHAT,ODALL,0.0007899080835,206.90,score 61 coût 1.7%
 2026-12-21 23:39:03,agressive,VENTE,SOLC,0.002221,18.92,stop-loss (-41%) PnL -13.69$ coût 1.0%
+2026-12-21 23:46:03,actuelle,VENTE,CC,0.000927,104.60,palier +50% PnL +36.31$ coût 1.3%
