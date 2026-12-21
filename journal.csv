@@ -9138,3 +9138,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 00:42:51,agressive,ACHAT,Cheese,0.0002045348076,29.99,score 57 coût 1.2%
 2026-12-21 00:46:51,agressive,VENTE,RUNES,6.291e-05,17.50,stop-loss (-42%) PnL -13.04$ coût 1.2%
 2026-12-21 01:09:51,prudente,VENTE,FROGBOY,0.000137,5.18,stop-loss (-22%) PnL -1.57$ coût 1.0%
+2026-12-21 01:14:51,hasard,VENTE,Cheese,0.0002748,66.52,palier +50% PnL +24.13$ coût 1.4%
+2026-12-21 01:16:51,hasard,VENTE,Cheese,0.0003462,85.02,palier +100% PnL +42.00$ coût 1.4%
