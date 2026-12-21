@@ -4126,3 +4126,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 01:41,2026-12-21 01:47,prudente,Dariowa,profil,trailing-stop,0.1,29.09,76,34489,7.96,2.0,4.794,0.967,5.18,18.5,305,0
 2026-12-21 01:42,2026-12-21 01:52,prudente,Cheese,profil,stop-loss (-27%),0.17,-27.54,71,39264,9.07,7.6,7.94,0.536,11.4,58.21,2914,0
 2026-12-21 00:42,2026-12-21 01:52,agressive,Cheese,profil,trailing-stop,1.17,51.13,57,29294,6.89,6.6,3.542,0.543,24.27,628,921,0
+2026-12-21 01:35,2026-12-21 02:01,prudente,SCLAUDE,profil,trailing-stop,0.43,22.53,73,43701,9.8,2.1,6.769,0.67,-5.35,12.11,532,0
