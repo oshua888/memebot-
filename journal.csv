@@ -9198,3 +9198,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 09:58:53,actuelle,ACHAT,BANTHROPIC,0.002076380674,207.76,score 73 coût 1.4%
 2026-12-21 09:58:53,hasard,VENTE,BANTHROPIC,0.002047,125.03,trailing-stop PnL +34.94$ coût 1.3%
 2026-12-21 09:58:53,hasard,ACHAT,BANTHROPIC,0.002073274351,135.33,score 73 coût 1.3%
+2026-12-21 10:21:53,prudente,VENTE,SPEPE,0.001141,4.54,palier +30% PnL +1.17$ coût 1.0%
+2026-12-21 10:21:53,actuelle,VENTE,SPEPE,0.001141,107.46,palier +50% PnL +39.08$ coût 1.3%
+2026-12-21 10:21:53,hasard,VENTE,SPEPE,0.001141,70.58,palier +50% PnL +25.83$ coût 1.2%
