@@ -9160,3 +9160,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 03:29:14,agressive,VENTE,SCLAUDE,0.0001842,18.01,stop-loss (-40%) PnL -12.59$ coût 1.1%
 2026-12-21 03:41:14,hasard,VENTE,SOLC,0.000315,67.48,palier +50% PnL +23.99$ coût 1.4%
 2026-12-21 03:56:14,hasard,VENTE,SOLC,0.0002296,99.59,trailing-stop PnL +11.29$ coût 1.6%
+2026-12-21 04:13:14,hasard,ACHAT,SOLC,0.0005268685042,130.88,score 31 coût 1.5%
