@@ -9262,3 +9262,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 21:55:04,actuelle,ACHAT,CC,0.0005971196236,206.94,score 64 coût 1.8%
 2026-12-21 21:57:04,prudente,ACHAT,CC,0.0005066621382,6.78,score 72 coût 1.0%
 2026-12-21 21:58:00,prudente,VENTE,CC,0.0008051,5.33,palier +30% PnL +1.94$ coût 1.0%
+2026-12-21 21:59:00,agressive,VENTE,SOLC,0.003585,59.44,trailing-stop PnL +48.92$ coût 1.1%
+2026-12-21 21:59:00,agressive,ACHAT,CC,0.0007909087101,32.90,score 59 coût 1.1%
+2026-12-21 22:02:05,prudente,VENTE,CC,0.0006836,4.53,trailing-stop PnL +1.14$ coût 1.0%
