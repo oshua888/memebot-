@@ -9206,3 +9206,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 10:26:53,agressive,VENTE,INSTAR,0.0004808,17.44,stop-loss (-45%) PnL -14.74$ coût 1.1%
 2026-12-21 10:26:53,agressive,ACHAT,BANTHROPIC,0.002154659744,30.62,score 92 coût 1.1%
 2026-12-21 10:26:53,hasard,VENTE,SPEPE,0.001649,103.50,palier +100% PnL +58.07$ coût 1.2%
+2026-12-21 10:29:53,prudente,VENTE,SPEPE,0.001203,2.40,trailing-stop PnL +0.71$ coût 1.0%
+2026-12-21 10:29:53,prudente,ACHAT,SPEPE,0.001215253844,6.82,score 89 coût 1.0%
+2026-12-21 10:29:53,actuelle,VENTE,SPEPE,0.001203,115.00,trailing-stop PnL +45.58$ coût 1.3%
+2026-12-21 10:29:53,actuelle,ACHAT,SPEPE,0.001221959318,211.09,score 89 coût 1.6%
+2026-12-21 10:29:53,hasard,VENTE,SPEPE,0.001203,75.53,trailing-stop PnL +30.10$ coût 1.2%
+2026-12-21 10:29:53,hasard,ACHAT,SPEPE,0.001219531288,137.12,score 89 coût 1.4%
