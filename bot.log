@@ -6169,3 +6169,70 @@ agressive     1080.90$    +8.1%   +104.31$17481572.00$  229/655     5
 hasard        7169.19$  +616.9%  +6175.99$12427630.52$  558/950     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 241 — 2026-12-21 22:48:56 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 67 ; rejets : liquidité faible ×43, volume faible ×26, trop récent ×20, trop ancien ×15, RugCheck: liquidité non verrouillée ×2, RugCheck: Large Amount of LP Unlocked ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       680.02$   -32.0%   -319.04$  105.65$  542/428     1
+actuelle     10354.53$  +935.5%  +9406.27$12592926.59$  484/796     3
+agressive     1077.52$    +7.8%   +104.31$17481572.00$  229/655     5
+hasard        7164.63$  +616.5%  +6175.99$12427630.52$  558/950     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 242 — 2026-12-21 22:49:56 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 85 ; rejets : liquidité faible ×62, volume faible ×44, trop récent ×38, trop ancien ×15, RugCheck: liquidité non verrouillée ×2, RugCheck: Large Amount of LP Unlocked ×1, FDV/liquidité trop élevé ×1
+  [prudente] VENTE CC @ 0.0004861$ — 5.09$ stop-loss (-24%) PnL -1.72$ coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.24$   -32.1%   -320.76$  105.70$  542/429     0
+actuelle     10345.52$  +934.6%  +9406.27$12592926.59$  484/796     3
+agressive     1078.64$    +7.9%   +104.31$17481572.00$  229/655     5
+hasard        7173.06$  +617.3%  +6175.99$12427630.52$  558/950     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 243 — 2026-12-21 22:50:56 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 86 ; rejets : liquidité faible ×62, volume faible ×45, trop récent ×39, trop ancien ×15, RugCheck: liquidité non verrouillée ×2, RugCheck: Large Amount of LP Unlocked ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.24$   -32.1%   -320.76$  105.70$  542/429     0
+actuelle     10337.95$  +933.8%  +9406.27$12592926.59$  484/796     3
+agressive     1077.98$    +7.8%   +104.31$17481572.00$  229/655     5
+hasard        7169.38$  +616.9%  +6175.99$12427630.52$  558/950     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 244 — 2026-12-21 22:51:56 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  8 retenus / 83 ; rejets : liquidité faible ×59, volume faible ×42, trop récent ×36, trop ancien ×15, RugCheck: liquidité non verrouillée ×2, RugCheck: Large Amount of LP Unlocked ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.24$   -32.1%   -320.76$  105.70$  542/429     0
+actuelle     10340.50$  +934.1%  +9406.27$12592926.59$  484/796     3
+agressive     1078.55$    +7.9%   +104.31$17481572.00$  229/655     5
+hasard        7171.95$  +617.2%  +6175.99$12427630.52$  558/950     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 245 — 2026-12-21 22:52:56 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  8 retenus / 73 ; rejets : liquidité faible ×50, volume faible ×30, trop récent ×25, trop ancien ×15, RugCheck: liquidité non verrouillée ×2, RugCheck: Large Amount of LP Unlocked ×1, FDV/liquidité trop élevé ×1
+  [actuelle] ACHAT ODALL @ 0.00078990808$ — 206.90$ score 61 coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       679.24$   -32.1%   -320.76$  105.70$  542/429     0
+actuelle     10338.17$  +933.8%  +9406.27$12592930.03$  484/796     4
+agressive     1078.13$    +7.8%   +104.31$17481572.00$  229/655     5
+hasard        7173.45$  +617.3%  +6175.99$12427630.52$  558/950     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
