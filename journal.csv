@@ -9142,37 +9142,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 01:16:51,hasard,VENTE,Cheese,0.0003462,85.02,palier +100% PnL +42.00$ coût 1.4%
 2026-12-21 01:20:51,agressive,VENTE,ODALL,0.0007529,27.92,durée max 24h PnL -5.65$ coût 1.1%
 2026-12-21 01:24:51,agressive,VENTE,Cheese,0.000412,19.72,palier +100% PnL +9.82$ coût 1.1%
-2026-12-21 01:30:52,prudente,ACHAT,SCLAUDE,0.0003904912548,6.74,score 74 coût 1.0%
-2026-12-21 01:30:52,actuelle,ACHAT,SCLAUDE,0.0003941814947,203.79,score 74 coût 2.0%
-2026-12-21 01:30:52,agressive,ACHAT,SCLAUDE,0.0003909376183,30.58,score 74 coût 1.1%
-2026-12-21 01:30:52,hasard,ACHAT,SCLAUDE,0.0003928109964,130.61,score 74 coût 1.6%
-2026-12-21 01:33:52,hasard,VENTE,Cheese,0.0003053,75.00,trailing-stop PnL +31.98$ coût 1.4%
-2026-12-21 01:34:52,prudente,VENTE,SCLAUDE,0.0005449,4.66,palier +30% PnL +1.28$ coût 1.0%
-2026-12-21 01:35:52,prudente,VENTE,SCLAUDE,0.0004284,3.66,trailing-stop PnL +0.29$ coût 1.0%
-2026-12-21 01:35:52,prudente,ACHAT,SCLAUDE,0.0004328164877,6.76,score 73 coût 1.0%
-2026-12-21 01:35:52,hasard,ACHAT,Cheese,0.000321509225,130.58,score 57 coût 1.7%
-2026-12-21 01:41:53,prudente,ACHAT,Dariowa,0.0002775546232,6.76,score 76 coût 1.0%
-2026-12-21 01:41:53,actuelle,ACHAT,Dariowa,0.0002806975786,204.06,score 76 coût 2.2%
-2026-12-21 01:41:53,agressive,ACHAT,Dariowa,0.0002779350511,30.64,score 76 coût 1.2%
-2026-12-21 01:41:53,hasard,ACHAT,Dariowa,0.0002795293506,130.72,score 76 coût 1.8%
-2026-12-21 01:42:53,prudente,ACHAT,Cheese,0.0003601875224,6.75,score 71 coût 1.0%
-2026-12-21 01:42:53,actuelle,ACHAT,Cheese,0.0003637588335,203.41,score 71 coût 2.0%
-2026-12-21 01:46:53,prudente,VENTE,Dariowa,0.0003943,4.75,palier +30% PnL +1.37$ coût 1.0%
-2026-12-21 01:47:53,prudente,VENTE,Dariowa,0.0003297,3.97,trailing-stop PnL +0.59$ coût 1.0%
-2026-12-21 01:47:53,prudente,ACHAT,Dariowa,0.0003331145101,6.76,score 76 coût 1.0%
-2026-12-21 01:52:52,prudente,VENTE,Cheese,0.0002637,4.89,stop-loss (-27%) PnL -1.86$ coût 1.0%
-2026-12-21 01:52:52,agressive,VENTE,Cheese,0.0002637,25.61,trailing-stop PnL +5.51$ coût 1.2%
-2026-12-21 01:56:52,prudente,VENTE,SCLAUDE,0.0005722,4.42,palier +30% PnL +1.04$ coût 1.0%
-2026-12-21 01:57:51,actuelle,VENTE,SCLAUDE,0.0006197,104.25,palier +50% PnL +37.00$ coût 1.4%
-2026-12-21 01:57:51,hasard,VENTE,SCLAUDE,0.0006197,67.14,palier +50% PnL +24.04$ coût 1.3%
-2026-12-21 02:01:52,prudente,VENTE,SCLAUDE,0.0004994,3.86,trailing-stop PnL +0.48$ coût 1.0%
-2026-12-21 02:01:52,prudente,ACHAT,SCLAUDE,0.0005045360826,6.77,score 74 coût 1.0%
-2026-12-21 02:07:51,prudente,VENTE,Dariowa,0.0002647,5.31,stop-loss (-21%) PnL -1.44$ coût 1.0%
-2026-12-21 02:07:51,actuelle,VENTE,SCLAUDE,0.0004221,143.77,trailing-stop PnL +7.23$ coût 1.7%
-2026-12-21 02:07:51,actuelle,ACHAT,SCLAUDE,0.0004302591974,203.56,score 74 coût 1.9%
-2026-12-21 02:07:51,hasard,VENTE,SCLAUDE,0.0004221,92.69,trailing-stop PnL +5.18$ coût 1.4%
-2026-12-21 02:07:51,hasard,ACHAT,SCLAUDE,0.0004288468597,130.56,score 74 coût 1.6%
-2026-12-21 02:09:51,prudente,VENTE,SCLAUDE,0.000354,4.70,stop-loss (-30%) PnL -2.07$ coût 1.0%
-2026-12-21 02:12:51,actuelle,VENTE,SCLAUDE,0.0001861,86.62,stop-loss (-57%) PnL -116.93$ coût 1.6%
-2026-12-21 02:12:51,agressive,VENTE,SCLAUDE,0.0001861,14.40,stop-loss (-52%) PnL -16.18$ coût 1.1%
-2026-12-21 02:12:51,hasard,VENTE,SCLAUDE,0.0001861,55.87,stop-loss (-57%) PnL -74.69$ coût 1.4%
+2026-12-21 02:25:15,actuelle,ACHAT,SCLAUDE,0.0003123133094,203.79,score 61 coût 2.1%
+2026-12-21 02:25:15,agressive,ACHAT,SCLAUDE,0.0003094627996,30.61,score 61 coût 1.2%
+2026-12-21 02:25:15,hasard,ACHAT,SCLAUDE,0.0003111074427,130.53,score 61 coût 1.7%
+2026-12-21 02:29:15,hasard,ACHAT,SOLC,0.0001408142179,130.51,score 45 coût 2.0%
