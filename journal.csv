@@ -9265,3 +9265,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 21:59:00,agressive,VENTE,SOLC,0.003585,59.44,trailing-stop PnL +48.92$ coût 1.1%
 2026-12-21 21:59:00,agressive,ACHAT,CC,0.0007909087101,32.90,score 59 coût 1.1%
 2026-12-21 22:02:05,prudente,VENTE,CC,0.0006836,4.53,trailing-stop PnL +1.14$ coût 1.0%
+2026-12-21 22:09:05,agressive,VENTE,BANTHROPIC,0.001279,17.98,stop-loss (-41%) PnL -12.63$ coût 1.0%
+2026-12-21 22:09:05,agressive,ACHAT,SOLC,0.003789115244,32.61,score 65 coût 1.0%
