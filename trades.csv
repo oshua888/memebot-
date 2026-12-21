@@ -4169,3 +4169,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 09:58,2026-12-21 19:45,actuelle,BANTHROPIC,boost,stop-loss (-30%),9.77,-31.07,73,95453,21.45,10.7,5.561,0.654,-0.67,171,638,1
 2026-12-21 09:58,2026-12-21 19:45,hasard,BANTHROPIC,boost,stop-loss (-30%),9.77,-30.88,73,95453,21.45,10.7,5.561,0.654,-0.67,171,638,1
 2026-12-21 18:49,2026-12-21 20:40,prudente,Cheese,tendance,stop-loss (-21%),1.85,-22.14,75,77406,15.83,24.7,1.803,0.563,0.45,9.69,43.13,0
+2026-12-21 00:42,2026-12-21 20:48,agressive,Cheese,profil,trailing-stop,20.09,235.91,57,29294,6.89,6.6,3.542,0.543,24.27,628,921,0
