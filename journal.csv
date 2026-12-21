@@ -9151,3 +9151,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-21 01:35:52,prudente,VENTE,SCLAUDE,0.0004284,3.66,trailing-stop PnL +0.29$ coût 1.0%
 2026-12-21 01:35:52,prudente,ACHAT,SCLAUDE,0.0004328164877,6.76,score 73 coût 1.0%
 2026-12-21 01:35:52,hasard,ACHAT,Cheese,0.000321509225,130.58,score 57 coût 1.7%
+2026-12-21 01:41:53,prudente,ACHAT,Dariowa,0.0002775546232,6.76,score 76 coût 1.0%
+2026-12-21 01:41:53,actuelle,ACHAT,Dariowa,0.0002806975786,204.06,score 76 coût 2.2%
+2026-12-21 01:41:53,agressive,ACHAT,Dariowa,0.0002779350511,30.64,score 76 coût 1.2%
+2026-12-21 01:41:53,hasard,ACHAT,Dariowa,0.0002795293506,130.72,score 76 coût 1.8%
+2026-12-21 01:42:53,prudente,ACHAT,Cheese,0.0003601875224,6.75,score 71 coût 1.0%
+2026-12-21 01:42:53,actuelle,ACHAT,Cheese,0.0003637588335,203.41,score 71 coût 2.0%
