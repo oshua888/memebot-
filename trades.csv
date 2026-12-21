@@ -4165,3 +4165,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 03:15,2026-12-21 18:49,hasard,RATTLE,tendance,durée max 12h,15.56,-12.32,48,25053,4.95,49.6,0.376,0.513,12.52,20.05,18.36,0
 2026-12-21 05:32,2026-12-21 19:17,actuelle,Cheese,nouveau,trailing-stop,13.75,75.1,75,57108,12.22,11.4,3.989,0.562,9.33,40.96,2487,0
 2026-12-21 03:09,2026-12-21 19:17,hasard,Cheese,nouveau,trailing-stop,16.13,81.87,47,55282,12.19,9.0,3.341,0.581,26.72,127,6726,0
+2026-12-21 04:13,2026-12-21 19:30,hasard,SOLC,nouveau,trailing-stop,15.28,136.51,31,48868,10.62,3.7,5.257,0.547,29.53,150,1956,0
