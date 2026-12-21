@@ -4144,3 +4144,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-21 05:38,2026-12-21 07:03,prudente,SOLC,nouveau,stop-loss (-21%),1.42,-21.35,72,55117,11.48,5.2,3.79,0.65,-4.68,17.53,2406,0
 2026-12-21 05:38,2026-12-21 07:26,actuelle,SOLC,nouveau,stop-loss (-30%),1.8,-31.35,72,55117,11.48,5.2,3.79,0.65,-4.68,17.53,2406,0
 2026-12-21 07:20,2026-12-21 09:08,prudente,SPEPE,profil,trailing-stop,1.81,63.06,76,38048,9.09,3.7,13.288,0.725,8.23,5.07,282,0
+2026-12-21 09:15,2026-12-21 09:42,prudente,BANTHROPIC,boost,trailing-stop,0.45,56.34,70,75899,17.48,10.0,12.133,0.647,14.97,385,380,1
