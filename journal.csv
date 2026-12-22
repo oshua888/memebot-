@@ -9426,3 +9426,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 21:53:33,hasard,ACHAT,SYRUP,0.0001594021441,131.49,score 60 coût 2.0%
 2026-12-22 22:15:34,hasard,ACHAT,NOTE,0.0001234009456,130.85,score 28 coût 2.0%
 2026-12-22 22:28:33,hasard,VENTE,NOTE,0.0001873,64.63,palier +50% PnL +21.45$ coût 1.4%
+2026-12-22 22:32:33,actuelle,VENTE,SYRUP,9.763e-05,118.35,stop-loss (-39%) PnL -80.05$ coût 2.1%
+2026-12-22 22:32:33,hasard,VENTE,SYRUP,9.763e-05,79.12,stop-loss (-39%) PnL -52.36$ coût 1.8%
+2026-12-22 22:32:33,hasard,VENTE,NOTE,0.0001438,100.43,trailing-stop PnL +12.76$ coût 1.7%
+2026-12-22 22:33:33,agressive,VENTE,Grinch,0.0005726,18.41,stop-loss (-41%) PnL -12.95$ coût 1.1%
+2026-12-22 22:34:33,hasard,ACHAT,NOTE,0.000109282855,130.85,score 43 coût 2.0%
+2026-12-22 22:35:33,agressive,VENTE,SYRUP,9.44e-05,16.87,stop-loss (-40%) PnL -11.74$ coût 1.2%

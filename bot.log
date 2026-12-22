@@ -3918,3 +3918,74 @@ agressive      946.77$    -5.3%    -29.98$17481580.72$  234/667     4
 hasard        6606.06$  +560.6%  +5552.65$12427718.90$  569/967     4
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 71 — 2026-12-22 22:31:25 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  9 retenus / 77 ; rejets : liquidité faible ×51, volume faible ×31, trop récent ×31, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.42$   -33.0%   -329.58$  107.40$  550/438     0
+actuelle      9892.05$  +889.2%  +8947.21$12593050.69$  497/810     2
+agressive      945.65$    -5.4%    -29.98$17481580.72$  234/667     4
+hasard        6594.90$  +559.5%  +5552.65$12427718.90$  569/967     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 72 — 2026-12-22 22:32:25 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  9 retenus / 82 ; rejets : liquidité faible ×54, trop récent ×36, volume faible ×35, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×1
+  [actuelle] VENTE SYRUP @ 9.763e-05$ — 118.35$ stop-loss (-39%) PnL -80.05$ coût 2.1%
+  [hasard] VENTE SYRUP @ 9.763e-05$ — 79.12$ stop-loss (-39%) PnL -52.36$ coût 1.8%
+  [hasard] VENTE NOTE @ 0.0001438$ — 100.43$ trailing-stop PnL +12.76$ coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.42$   -33.0%   -329.58$  107.40$  550/438     0
+actuelle      9852.19$  +885.2%  +8867.16$12593053.26$  497/811     1
+agressive      940.29$    -6.0%    -29.98$17481580.72$  234/667     4
+hasard        6547.13$  +554.7%  +5513.05$12427722.04$  570/968     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 73 — 2026-12-22 22:33:25 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  8 retenus / 77 ; rejets : liquidité faible ×52, volume faible ×31, trop récent ×31, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×1
+  [agressive] VENTE Grinch @ 0.0005726$ — 18.41$ stop-loss (-41%) PnL -12.95$ coût 1.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.42$   -33.0%   -329.58$  107.40$  550/438     0
+actuelle      9845.15$  +884.5%  +8867.16$12593053.26$  497/811     1
+agressive      937.93$    -6.2%    -42.93$17481580.92$  234/668     3
+hasard        6547.68$  +554.8%  +5513.05$12427722.04$  570/968     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 74 — 2026-12-22 22:34:25 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  8 retenus / 72 ; rejets : liquidité faible ×47, volume faible ×26, trop récent ×26, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×1
+  [hasard] ACHAT NOTE @ 0.00010928286$ — 130.85$ score 43 coût 2.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.42$   -33.0%   -329.58$  107.40$  550/438     0
+actuelle      9841.18$  +884.1%  +8867.16$12593053.26$  497/811     1
+agressive      937.50$    -6.2%    -42.93$17481580.92$  234/668     3
+hasard        6537.40$  +553.7%  +5513.05$12427724.65$  570/968     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 75 — 2026-12-22 22:35:25 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  8 retenus / 81 ; rejets : liquidité faible ×56, volume faible ×35, trop récent ×35, trop ancien ×15, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×1
+  [agressive] VENTE SYRUP @ 9.44e-05$ — 16.87$ stop-loss (-40%) PnL -11.74$ coût 1.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.42$   -33.0%   -329.58$  107.40$  550/438     0
+actuelle      9835.67$  +883.6%  +8867.16$12593053.26$  497/811     1
+agressive      936.55$    -6.3%    -54.66$17481581.12$  234/669     2
+hasard        6540.94$  +554.1%  +5513.05$12427724.65$  570/968     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
