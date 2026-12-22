@@ -9404,3 +9404,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 19:24:29,hasard,ACHAT,SWEENY,0.0007593929546,138.26,score 74 coût 1.5%
 2026-12-22 19:29:29,actuelle,VENTE,Grinch,0.0007054,138.65,stop-loss (-31%) PnL -66.33$ coût 1.5%
 2026-12-22 19:45:29,actuelle,ACHAT,BANTHROPIC,0.0008787982768,204.34,score 60 coût 1.6%
+2026-12-22 19:59:29,prudente,VENTE,CLANKER,0.0007754,5.07,stop-loss (-24%) PnL -1.66$ coût 1.0%
+2026-12-22 20:00:30,actuelle,VENTE,CLANKER,0.0002133,46.15,stop-loss (-77%) PnL -157.42$ coût 1.2%
+2026-12-22 20:00:30,agressive,VENTE,CLANKER,0.0002133,10.14,stop-loss (-68%) PnL -21.86$ coût 1.0%
+2026-12-22 20:00:30,agressive,ACHAT,OBLIT,0.0003787467512,30.57,score 59 coût 1.1%
+2026-12-22 20:00:30,hasard,VENTE,CLANKER,0.0002133,31.18,stop-loss (-77%) PnL -106.02$ coût 1.1%
+2026-12-22 20:00:30,hasard,ACHAT,BANTHROPIC,0.0006389318738,135.89,score 50 coût 1.5%
