@@ -4231,3 +4231,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-22 10:48,2026-12-22 17:51,actuelle,SOLC,tendance,trailing-stop,7.05,32.42,60,108380,15.98,34.3,0.731,0.531,3.34,12.24,28.63,0
 2026-12-22 16:45,2026-12-22 17:52,prudente,SOLC,tendance,stop-loss (-21%),1.12,-21.32,77,138931,19.57,40.3,2.839,0.517,-8.87,12.89,58.63,0
 2026-12-22 08:01,2026-12-22 19:03,agressive,OBLIT,tendance,trailing-stop,11.03,78.1,53,30224,5.98,9.4,1.012,0.564,2.71,0.87,17.58,0
+2026-12-22 18:35,2026-12-22 19:05,prudente,Grinch,tendance,stop-loss (-21%),0.5,-21.74,76,78374,14.45,6.5,2.094,0.549,19.59,13.23,634,0

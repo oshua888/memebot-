@@ -9395,3 +9395,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 18:46:32,hasard,ACHAT,KESTREL,0.0001767802606,137.13,score 35 coût 2.1%
 2026-12-22 19:03:30,agressive,VENTE,OBLIT,0.0003024,34.56,trailing-stop PnL +13.40$ coût 1.2%
 2026-12-22 19:03:30,agressive,ACHAT,Grinch,0.000964875603,31.36,score 76 coût 1.1%
+2026-12-22 19:05:30,prudente,VENTE,Grinch,0.0009041,5.27,stop-loss (-21%) PnL -1.46$ coût 1.0%
