@@ -9332,3 +9332,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 10:23:26,actuelle,ACHAT,SPILLY,0.001708850591,204.84,score 91 coût 1.5%
 2026-12-22 10:23:26,hasard,VENTE,SPILLY,0.001684,128.29,trailing-stop PnL +33.75$ coût 1.3%
 2026-12-22 10:23:26,hasard,ACHAT,SPILLY,0.001706367478,141.35,score 91 coût 1.3%
+2026-12-22 10:29:26,actuelle,VENTE,SPILLY,0.00112,132.40,stop-loss (-34%) PnL -72.44$ coût 1.4%
+2026-12-22 10:29:26,hasard,VENTE,SPILLY,0.00112,91.60,stop-loss (-34%) PnL -49.74$ coût 1.3%
