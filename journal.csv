@@ -9323,3 +9323,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 09:59:26,actuelle,VENTE,OBLIT,0.0001368,136.81,stop-loss (-31%) PnL -67.09$ coût 2.1%
 2026-12-22 10:06:45,prudente,VENTE,Pilly,0.0007804,5.16,stop-loss (-23%) PnL -1.63$ coût 1.0%
 2026-12-22 10:07:26,hasard,VENTE,Pilly,0.0007021,95.94,stop-loss (-31%) PnL -45.01$ coût 1.2%
+2026-12-22 10:13:27,prudente,ACHAT,SANTADOGE,0.0003640305839,6.76,score 70 coût 1.0%
+2026-12-22 10:13:27,actuelle,ACHAT,SANTADOGE,0.000367745776,203.66,score 70 coût 2.1%
+2026-12-22 10:13:27,hasard,ACHAT,SANTADOGE,0.0003665546909,140.53,score 70 coût 1.7%
