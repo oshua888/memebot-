@@ -9287,3 +9287,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 04:47:51,hasard,ACHAT,ODALL,0.0006100123578,141.17,score 17 coût 1.5%
 2026-12-22 05:00:52,agressive,VENTE,Cheese,0.0005749,19.53,stop-loss (-41%) PnL -13.69$ coût 1.1%
 2026-12-22 05:01:51,agressive,VENTE,Pilly,0.00129,21.27,palier +100% PnL +10.64$ coût 1.0%
+2026-12-22 05:39:51,agressive,ACHAT,SOLCASH,0.0007974518169,32.74,score 57 coût 1.1%
+2026-12-22 05:40:51,agressive,VENTE,SOLCASH,3.56e-06,0.14,stop-loss (-100%) PnL -32.60$ coût 1.0%
