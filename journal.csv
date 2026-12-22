@@ -9396,3 +9396,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 19:03:30,agressive,VENTE,OBLIT,0.0003024,34.56,trailing-stop PnL +13.40$ coût 1.2%
 2026-12-22 19:03:30,agressive,ACHAT,Grinch,0.000964875603,31.36,score 76 coût 1.1%
 2026-12-22 19:05:30,prudente,VENTE,Grinch,0.0009041,5.27,stop-loss (-21%) PnL -1.46$ coût 1.0%
+2026-12-22 19:17:30,actuelle,VENTE,SWEENY,0.0008523,107.64,palier +50% PnL +40.45$ coût 1.4%
+2026-12-22 19:17:30,hasard,VENTE,SWEENY,0.0008523,72.69,palier +50% PnL +27.50$ coût 1.2%
