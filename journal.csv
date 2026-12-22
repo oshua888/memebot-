@@ -9383,3 +9383,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 17:11:22,agressive,VENTE,OBLIT,0.000385,21.69,palier +100% PnL +11.27$ coût 1.1%
 2026-12-22 17:20:23,hasard,ACHAT,MEOWCIA,0.0007610255271,136.11,score 41 coût 1.5%
 2026-12-22 17:29:21,prudente,VENTE,OBLIT,0.0003457,4.12,trailing-stop PnL +0.75$ coût 1.0%
+2026-12-22 17:35:29,actuelle,VENTE,Grinch,0.001012,170.59,trailing-stop PnL +33.87$ coût 1.5%
+2026-12-22 17:35:29,actuelle,ACHAT,Grinch,0.001027752418,204.98,score 61 coût 1.6%
