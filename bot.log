@@ -3913,3 +3913,85 @@ agressive     1010.34$    +1.0%     +6.72$17481577.70$  232/663     4
 hasard        6840.90$  +584.1%  +5826.43$12427687.23$  565/962     2
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 61 — 2026-12-22 16:44:18 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  44 tokens trouvés, analyse en cours…
+  5 retenus / 42 ; rejets : liquidité faible ×33, volume faible ×18, trop récent ×10, trop ancien ×6
+  [prudente] ACHAT SWEENY @ 0.0005204007$ — 6.74$ score 73 coût 1.0%
+  [actuelle] ACHAT SWEENY @ 0.00052477535$ — 203.61$ score 73 coût 1.9%
+  [agressive] ACHAT SWEENY @ 0.00052092733$ — 30.44$ score 73 coût 1.1%
+  [hasard] ACHAT SWEENY @ 0.00052329379$ — 136.93$ score 73 coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       673.55$   -32.6%   -325.38$  106.62$  546/433     2
+actuelle     10172.96$  +917.3%  +9108.28$12593009.22$  492/806     2
+agressive     1013.88$    +1.4%     +6.72$17481578.04$  232/663     5
+hasard        6842.44$  +584.2%  +5826.43$12427689.38$  565/962     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 62 — 2026-12-22 16:45:18 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  61 tokens trouvés, analyse en cours…
+  12 retenus / 59 ; rejets : liquidité faible ×35, volume faible ×18, trop ancien ×15, trop récent ×10, FDV/liquidité trop élevé ×1
+  [prudente] ACHAT SOLC @ 0.0027464535$ — 6.73$ score 77 coût 1.0%
+  [prudente] ACHAT OBLIT @ 0.00025188506$ — 6.73$ score 73 coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       672.84$   -32.7%   -325.38$  106.76$  546/433     4
+actuelle     10164.24$  +916.4%  +9108.28$12593009.22$  492/806     2
+agressive     1011.38$    +1.1%     +6.72$17481578.04$  232/663     5
+hasard        6838.97$  +583.9%  +5826.43$12427689.38$  565/962     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 63 — 2026-12-22 16:46:18 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  44 tokens trouvés, analyse en cours…
+  5 retenus / 42 ; rejets : liquidité faible ×33, volume faible ×18, trop récent ×10, trop ancien ×6
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       673.84$   -32.6%   -325.38$  106.76$  546/433     4
+actuelle     10176.46$  +917.6%  +9108.28$12593009.22$  492/806     2
+agressive     1016.86$    +1.7%     +6.72$17481578.04$  232/663     5
+hasard        6847.77$  +584.8%  +5826.43$12427689.38$  565/962     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 64 — 2026-12-22 16:47:18 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  44 tokens trouvés, analyse en cours…
+  5 retenus / 42 ; rejets : liquidité faible ×33, volume faible ×18, trop récent ×10, trop ancien ×6
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       674.62$   -32.5%   -325.38$  106.76$  546/433     4
+actuelle     10172.28$  +917.2%  +9108.28$12593009.22$  492/806     2
+agressive     1022.22$    +2.2%     +6.72$17481578.04$  232/663     5
+hasard        6842.55$  +584.3%  +5826.43$12427689.38$  565/962     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 65 — 2026-12-22 16:48:18 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  44 tokens trouvés, analyse en cours…
+  5 retenus / 42 ; rejets : liquidité faible ×33, volume faible ×18, trop récent ×10, trop ancien ×6
+  [prudente] VENTE OBLIT @ 0.0003293$ — 4.35$ palier +30% PnL +0.99$ coût 1.0%
+  [hasard] VENTE ODALL @ 0.0006461$ — 147.21$ durée max 12h PnL +6.04$ coût 1.5%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       675.27$   -32.5%   -324.40$  106.80$  547/433     4
+actuelle     10174.29$  +917.4%  +9108.28$12593009.22$  492/806     2
+agressive     1024.56$    +2.5%     +6.72$17481578.04$  232/663     5
+hasard        6843.41$  +584.3%  +5832.47$12427691.69$  566/962     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)

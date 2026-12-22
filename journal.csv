@@ -9365,3 +9365,11 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 16:06:22,agressive,VENTE,Pilly,0.0005567,18.29,stop-loss (-42%) PnL -13.36$ coût 1.0%
 2026-12-22 16:15:23,actuelle,VENTE,SOLC,0.002644,99.27,palier +50% PnL +32.62$ coût 1.1%
 2026-12-22 16:23:22,hasard,VENTE,Grinch,0.0005803,92.54,stop-loss (-32%) PnL -45.41$ coût 1.3%
+2026-12-22 16:44:24,prudente,ACHAT,SWEENY,0.0005204006997,6.74,score 73 coût 1.0%
+2026-12-22 16:44:24,actuelle,ACHAT,SWEENY,0.0005247753549,203.61,score 73 coût 1.9%
+2026-12-22 16:44:24,agressive,ACHAT,SWEENY,0.0005209273342,30.44,score 73 coût 1.1%
+2026-12-22 16:44:24,hasard,ACHAT,SWEENY,0.0005232937927,136.93,score 73 coût 1.6%
+2026-12-22 16:45:31,prudente,ACHAT,SOLC,0.002746453468,6.73,score 77 coût 1.0%
+2026-12-22 16:45:31,prudente,ACHAT,OBLIT,0.0002518850555,6.73,score 73 coût 1.0%
+2026-12-22 16:48:23,prudente,VENTE,OBLIT,0.0003293,4.35,palier +30% PnL +0.99$ coût 1.0%
+2026-12-22 16:48:23,hasard,VENTE,ODALL,0.0006461,147.21,durée max 12h PnL +6.04$ coût 1.5%
