@@ -9341,3 +9341,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 10:53:25,actuelle,VENTE,ODALL,0.0006691,172.40,durée max 12h PnL -34.50$ coût 1.6%
 2026-12-22 10:58:25,agressive,VENTE,SPILLY,0.0007323,17.24,stop-loss (-44%) PnL -14.05$ coût 1.1%
 2026-12-22 11:42:28,prudente,ACHAT,SOLC,0.001830340276,6.75,score 70 coût 1.0%
+2026-12-22 12:10:25,actuelle,ACHAT,fomo,0.0002887541146,201.77,score 66 coût 2.2%
+2026-12-22 12:10:25,agressive,ACHAT,fomo,0.0002858444668,30.57,score 66 coût 1.2%
+2026-12-22 12:10:25,hasard,ACHAT,fomo,0.0002876840965,138.81,score 66 coût 1.8%
