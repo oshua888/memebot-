@@ -9292,3 +9292,9 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 05:43:51,agressive,VENTE,Pilly,0.0009432,31.56,trailing-stop PnL +9.99$ coût 1.1%
 2026-12-22 05:43:51,agressive,ACHAT,Pilly,0.0009532363186,31.65,score 59 coût 1.1%
 2026-12-22 05:49:52,agressive,VENTE,RATTLE,0.000182,39.34,durée max 24h PnL +7.98$ coût 1.3%
+2026-12-22 07:53:25,prudente,ACHAT,Pilly,0.001016193354,6.79,score 74 coût 1.0%
+2026-12-22 07:53:25,hasard,VENTE,BUBU,0.0001585,120.10,durée max 12h PnL -20.46$ coût 1.8%
+2026-12-22 07:53:25,hasard,VENTE,ZOGE,0.000878,173.09,durée max 12h PnL +32.64$ coût 1.6%
+2026-12-22 07:53:25,hasard,VENTE,CLANKER,0.0007897,95.57,stop-loss (-31%) PnL -44.49$ coût 1.3%
+2026-12-22 07:53:25,hasard,ACHAT,Pilly,0.001018827125,140.94,score 74 coût 1.3%
+2026-12-22 07:54:25,hasard,ACHAT,OBLIT,0.0001869320679,140.91,score 46 coût 1.9%
