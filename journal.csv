@@ -9359,3 +9359,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 15:45:23,agressive,ACHAT,RYOSHI ,0.0001487035545,30.01,score 58 coût 1.2%
 2026-12-22 15:46:30,hasard,ACHAT,Grinch,0.0008534428524,137.96,score 49 coût 1.4%
 2026-12-22 15:47:22,prudente,VENTE,SOLC,0.002395,4.37,palier +30% PnL +1.00$ coût 1.0%
+2026-12-22 15:57:22,hasard,VENTE,INSTAR,0.0001919,95.87,stop-loss (-31%) PnL -44.85$ coût 1.6%
