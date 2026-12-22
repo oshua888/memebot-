@@ -9375,3 +9375,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 16:48:23,hasard,VENTE,ODALL,0.0006461,147.21,durée max 12h PnL +6.04$ coût 1.5%
 2026-12-22 16:51:23,prudente,VENTE,OBLIT,0.0002791,3.69,trailing-stop PnL +0.33$ coût 1.0%
 2026-12-22 16:53:24,prudente,VENTE,BANTHROPIC,0.001039,5.32,stop-loss (-20%) PnL -1.43$ coût 1.0%
+2026-12-22 16:54:30,prudente,ACHAT,OBLIT,0.0002802711781,6.75,score 72 coût 1.0%
+2026-12-22 16:54:30,actuelle,ACHAT,Grinch,0.0007991735734,204.07,score 62 coût 1.6%
