@@ -4234,3 +4234,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-22 18:35,2026-12-22 19:05,prudente,Grinch,tendance,stop-loss (-21%),0.5,-21.74,76,78374,14.45,6.5,2.094,0.549,19.59,13.23,634,0
 2026-12-22 16:44,2026-12-22 19:24,actuelle,SWEENY,boost,trailing-stop,2.67,46.8,73,46362,11.11,13.9,13.149,0.934,-7.17,143,141,1
 2026-12-22 16:44,2026-12-22 19:24,hasard,SWEENY,boost,trailing-stop,2.67,47.49,73,46362,11.11,13.9,13.149,0.934,-7.17,143,141,1
+2026-12-22 17:35,2026-12-22 19:29,actuelle,Grinch,tendance,stop-loss (-31%),1.9,-32.36,61,73661,13.74,5.5,6.607,0.53,-7.13,42.21,4201,0
