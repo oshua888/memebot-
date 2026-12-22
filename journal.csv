@@ -9291,3 +9291,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 05:40:51,agressive,VENTE,SOLCASH,3.56e-06,0.14,stop-loss (-100%) PnL -32.60$ coût 1.0%
 2026-12-22 05:43:51,agressive,VENTE,Pilly,0.0009432,31.56,trailing-stop PnL +9.99$ coût 1.1%
 2026-12-22 05:43:51,agressive,ACHAT,Pilly,0.0009532363186,31.65,score 59 coût 1.1%
+2026-12-22 05:49:52,agressive,VENTE,RATTLE,0.000182,39.34,durée max 24h PnL +7.98$ coût 1.3%
