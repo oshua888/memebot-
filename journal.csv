@@ -9436,3 +9436,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 22:42:33,agressive,ACHAT,zANT,0.0001447093584,28.06,score 64 coût 1.1%
 2026-12-22 22:42:33,hasard,ACHAT,zANT,0.0001453608071,130.53,score 64 coût 1.6%
 2026-12-22 22:53:32,hasard,VENTE,NOTE,7.564e-05,88.90,stop-loss (-31%) PnL -41.96$ coût 1.8%
+2026-12-22 22:56:32,actuelle,VENTE,zANT,0.0002211,97.11,palier +50% PnL +32.19$ coût 1.4%
+2026-12-22 22:56:32,hasard,VENTE,zANT,0.0002211,64.70,palier +50% PnL +21.63$ coût 1.2%
+2026-12-22 22:58:32,actuelle,VENTE,zANT,0.0001619,144.03,trailing-stop PnL +12.21$ coût 1.6%
+2026-12-22 22:58:32,hasard,VENTE,zANT,0.0001619,96.04,trailing-stop PnL +8.58$ coût 1.4%
