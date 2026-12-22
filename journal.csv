@@ -9321,3 +9321,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-22 09:49:26,hasard,VENTE,INSTAR,0.0002727,143.22,durée max 12h PnL +0.24$ coût 1.7%
 2026-12-22 09:49:26,hasard,ACHAT,INSTAR,0.0002772798176,140.72,score 47 coût 1.7%
 2026-12-22 09:59:26,actuelle,VENTE,OBLIT,0.0001368,136.81,stop-loss (-31%) PnL -67.09$ coût 2.1%
+2026-12-22 10:06:45,prudente,VENTE,Pilly,0.0007804,5.16,stop-loss (-23%) PnL -1.63$ coût 1.0%
+2026-12-22 10:07:26,hasard,VENTE,Pilly,0.0007021,95.94,stop-loss (-31%) PnL -45.01$ coût 1.2%
