@@ -9580,3 +9580,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 21:13:49,hasard,VENTE,DOUGH,0.0001819,106.11,trailing-stop PnL +22.49$ coût 1.7%
 2026-12-23 21:13:49,hasard,ACHAT,DOUGH,0.0001852275305,121.53,score 53 coût 1.8%
 2026-12-23 21:19:49,prudente,VENTE,DOUGH,0.0001542,5.11,stop-loss (-21%) PnL -1.46$ coût 1.0%
+2026-12-23 21:26:48,agressive,VENTE,TWO,0.001998,30.26,durée max 24h PnL +1.42$ coût 1.0%
+2026-12-23 21:26:48,agressive,ACHAT,DOUGH,0.0001561771826,29.11,score 54 coût 1.2%
