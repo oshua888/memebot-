@@ -9575,3 +9575,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 20:21:49,hasard,VENTE,DOUGH,0.0002117,61.04,palier +50% PnL +19.85$ coût 1.4%
 2026-12-23 20:25:48,actuelle,VENTE,Pilly,0.0004576,129.95,stop-loss (-30%) PnL -59.34$ coût 1.3%
 2026-12-23 20:35:48,prudente,ACHAT,DOUGH,0.0001962258848,6.57,score 70 coût 1.0%
+2026-12-23 20:58:48,hasard,VENTE,CLANKER,0.0001804,84.87,stop-loss (-31%) PnL -39.47$ coût 1.5%
