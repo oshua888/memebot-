@@ -1,65 +1,12 @@
 {
  "prudente": {
-  "cash": 663.716116477386,
-  "positions": {
-   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
-    "symbol": "Qavvi",
-    "entry": 0.00014268590963460525,
-    "qty": 46985.74101612146,
-    "cost": 6.704203196741272,
-    "cost0": 6.704203196741272,
-    "proceeds": 0.0,
-    "high": 0.000146,
-    "last": 0.0001269,
-    "liq": 24299.01,
-    "tp_idx": 0,
-    "opened": 1797988113.1643867,
-    "missing": 0,
-    "sources": [
-     "tendance"
-    ],
-    "features": {
-     "score": 75,
-     "liq": 25616,
-     "fdv_liq": 5.51,
-     "age_h": 7.3,
-     "turnover": 2.398,
-     "buy_ratio": 0.578,
-     "m5": 22.29,
-     "h1": 49.13,
-     "h6": 71.31,
-     "boost": 0,
-     "lp_locked": 100,
-     "top10": 21.10741444207001,
-     "rug_score": 1
-    }
-   }
-  },
-  "realized": -329.5796803258764,
-  "fees": 107.47304780810391,
+  "cash": 668.7747177179007,
+  "positions": {},
+  "realized": -331.22528228210297,
+  "fees": 107.52649519014325,
   "wins": 550,
-  "losses": 438,
+  "losses": 439,
   "history": [
-   [
-    1797743000,
-    684.74
-   ],
-   [
-    1797743060,
-    684.79
-   ],
-   [
-    1797743120,
-    684.74
-   ],
-   [
-    1797743180,
-    684.73
-   ],
-   [
-    1797743240,
-    684.73
-   ],
    [
     1797743300,
     684.7
@@ -12039,6 +11986,26 @@
    [
     1797988839,
     669.62
+   ],
+   [
+    1797988892,
+    669.47
+   ],
+   [
+    1797988953,
+    669.53
+   ],
+   [
+    1797989012,
+    669.46
+   ],
+   [
+    1797989072,
+    669.22
+   ],
+   [
+    1797989132,
+    668.77
    ]
   ],
   "cooldown": {
@@ -12067,11 +12034,12 @@
    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": 1798045644.4569132,
    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798048351.7440493,
    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798052730.0409822,
-   "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1798055969.021354
+   "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1798055969.021354,
+   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798075532.4622533
   }
  },
  "actuelle": {
-  "cash": 9311.88083477355,
+  "cash": 9445.737941344792,
   "positions": {
    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
     "symbol": "SOLC",
@@ -12081,8 +12049,8 @@
     "cost0": 204.89080131140017,
     "proceeds": 0.0,
     "high": 0.002784,
-    "last": 0.001676,
-    "liq": 112366.41,
+    "last": 0.001702,
+    "liq": 113418.58,
     "tp_idx": 0,
     "opened": 1797961890.7583687,
     "missing": 0,
@@ -12105,38 +12073,6 @@
      "rug_score": 1
     }
    },
-   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
-    "symbol": "ZSHIB",
-    "entry": 0.00022299114633793815,
-    "qty": 886674.5924348693,
-    "cost": 197.7205837957756,
-    "cost0": 197.7205837957756,
-    "proceeds": 0.0,
-    "high": 0.0002433,
-    "last": 0.0001829,
-    "liq": 28884.99,
-    "tp_idx": 0,
-    "opened": 1797984456.5174692,
-    "missing": 0,
-    "sources": [
-     "boost"
-    ],
-    "features": {
-     "score": 62,
-     "liq": 31823,
-     "fdv_liq": 6.86,
-     "age_h": 2.0,
-     "turnover": 4.404,
-     "buy_ratio": 0.57,
-     "m5": 4.43,
-     "h1": 17,
-     "h6": 720,
-     "boost": 1,
-     "lp_locked": 100,
-     "top10": 12.1257171300771,
-     "rug_score": 1
-    }
-   },
    "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
     "symbol": "Qavvi",
     "entry": 0.00014478465323361693,
@@ -12145,8 +12081,8 @@
     "cost0": 197.0772664756892,
     "proceeds": 0.0,
     "high": 0.000146,
-    "last": 0.0001269,
-    "liq": 24299.01,
+    "last": 0.0001088,
+    "liq": 22461.72,
     "tp_idx": 0,
     "opened": 1797988113.1713076,
     "missing": 0,
@@ -12170,31 +12106,11 @@
     }
    }
   },
-  "realized": 8911.56948635695,
-  "fees": 12593069.80443495,
+  "realized": 8847.706009132417,
+  "fees": 12593072.583883073,
   "wins": 499,
-  "losses": 811,
+  "losses": 812,
   "history": [
-   [
-    1797743000,
-    10513.1
-   ],
-   [
-    1797743060,
-    10534.62
-   ],
-   [
-    1797743120,
-    10519.87
-   ],
-   [
-    1797743180,
-    10517.71
-   ],
-   [
-    1797743240,
-    10515.26
-   ],
    [
     1797743300,
     10515.29
@@ -24174,6 +24090,26 @@
    [
     1797988839,
     9790.63
+   ],
+   [
+    1797988892,
+    9784.06
+   ],
+   [
+    1797988953,
+    9783.81
+   ],
+   [
+    1797989012,
+    9760.31
+   ],
+   [
+    1797989072,
+    9757.43
+   ],
+   [
+    1797989132,
+    9744.21
    ]
   ],
   "cooldown": {
@@ -24247,7 +24183,8 @@
    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1798056030.1195822,
    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": 1798058489.2159362,
    "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1798059089.0292609,
-   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1798065153.7706087
+   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1798065153.7706087,
+   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798075412.4600935
   }
  },
  "agressive": {
@@ -24261,8 +24198,8 @@
     "cost0": 30.012408780297406,
     "proceeds": 0.0,
     "high": 0.0001858,
-    "last": 0.0001186,
-    "liq": 24225.81,
+    "last": 0.0001133,
+    "liq": 23683.53,
     "tp_idx": 0,
     "opened": 1797954323.3060675,
     "missing": 0,
@@ -24293,8 +24230,8 @@
     "cost0": 28.838508088127583,
     "proceeds": 0.0,
     "high": 0.001963,
-    "last": 0.001872,
-    "liq": 133613.6,
+    "last": 0.001869,
+    "liq": 133706.91,
     "tp_idx": 0,
     "opened": 1797974792.4754272,
     "missing": 0,
@@ -24325,8 +24262,8 @@
     "cost0": 28.056733777549145,
     "proceeds": 0.0,
     "high": 0.0002294,
-    "last": 0.0001289,
-    "liq": 44872.94,
+    "last": 0.000147,
+    "liq": 46673.06,
     "tp_idx": 0,
     "opened": 1797979353.720562,
     "missing": 0,
@@ -24357,8 +24294,8 @@
     "cost0": 28.08221835542382,
     "proceeds": 0.0,
     "high": 0.002174,
-    "last": 0.001676,
-    "liq": 112366.41,
+    "last": 0.001702,
+    "liq": 113418.58,
     "tp_idx": 0,
     "opened": 1797982773.116972,
     "missing": 0,
@@ -24389,8 +24326,8 @@
     "cost0": 28.57115869916448,
     "proceeds": 0.0,
     "high": 0.0002433,
-    "last": 0.0001829,
-    "liq": 28884.99,
+    "last": 0.0001811,
+    "liq": 28681.11,
     "tp_idx": 0,
     "opened": 1797984397.742954,
     "missing": 0,
@@ -24419,26 +24356,6 @@
   "wins": 234,
   "losses": 669,
   "history": [
-   [
-    1797743000,
-    1124.53
-   ],
-   [
-    1797743060,
-    1125.66
-   ],
-   [
-    1797743120,
-    1125.2
-   ],
-   [
-    1797743180,
-    1125.32
-   ],
-   [
-    1797743240,
-    1125.25
-   ],
    [
     1797743300,
     1123.14
@@ -36418,6 +36335,26 @@
    [
     1797988839,
     929.85
+   ],
+   [
+    1797988892,
+    928.5
+   ],
+   [
+    1797988953,
+    930.0
+   ],
+   [
+    1797989012,
+    925.02
+   ],
+   [
+    1797989072,
+    931.48
+   ],
+   [
+    1797989132,
+    932.26
    ]
   ],
   "cooldown": {
@@ -36498,7 +36435,6 @@
    "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1829022587.2788274,
    "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": 1829047670.6156073,
    "6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump": 1829298231.5744958,
-   "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797989091.8880935,
    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798002052.0320861,
    "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump": 1829454051.26156,
    "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": 1798017325.4138758,
@@ -36514,7 +36450,7 @@
   }
  },
  "hasard": {
-  "cash": 6037.3937532505715,
+  "cash": 6126.270387821679,
   "positions": {
    "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump": {
     "symbol": "MEOWCIA",
@@ -36524,8 +36460,8 @@
     "cost0": 136.11136396995042,
     "proceeds": 67.18296110184782,
     "high": 0.001152,
-    "last": 0.001135,
-    "liq": 70735.3,
+    "last": 0.001102,
+    "liq": 69806.64,
     "tp_idx": 1,
     "opened": 1797960023.432121,
     "missing": 0,
@@ -36556,8 +36492,8 @@
     "cost0": 134.517027601201,
     "proceeds": 0.0,
     "high": 0.0001912,
-    "last": 0.0001392,
-    "liq": 27119.68,
+    "last": 0.0001454,
+    "liq": 27784.67,
     "tp_idx": 0,
     "opened": 1797971370.0025446,
     "missing": 0,
@@ -36580,38 +36516,6 @@
      "rug_score": 1
     }
    },
-   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
-    "symbol": "ZSHIB",
-    "entry": 0.00022206660693613718,
-    "qty": 586626.5972852611,
-    "cost": 130.27017799762973,
-    "cost0": 130.27017799762973,
-    "proceeds": 0.0,
-    "high": 0.0002433,
-    "last": 0.0001829,
-    "liq": 28884.99,
-    "tp_idx": 0,
-    "opened": 1797984456.5187705,
-    "missing": 0,
-    "sources": [
-     "boost"
-    ],
-    "features": {
-     "score": 62,
-     "liq": 31823,
-     "fdv_liq": 6.86,
-     "age_h": 2.0,
-     "turnover": 4.404,
-     "buy_ratio": 0.57,
-     "m5": 4.43,
-     "h1": 17,
-     "h6": 720,
-     "boost": 1,
-     "lp_locked": 100,
-     "top10": 12.1257171300771,
-     "rug_score": 1
-    }
-   },
    "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
     "symbol": "Qavvi",
     "entry": 0.00013560780076875463,
@@ -36620,8 +36524,8 @@
     "cost0": 130.18944987872513,
     "proceeds": 0.0,
     "high": 0.000146,
-    "last": 0.0001269,
-    "liq": 24299.01,
+    "last": 0.0001088,
+    "liq": 22461.72,
     "tp_idx": 0,
     "opened": 1797985113.8297794,
     "missing": 0,
@@ -36645,31 +36549,11 @@
     }
    }
   },
-  "realized": 5523.565022587893,
-  "fees": 12427736.280499246,
+  "realized": 5482.1714791613695,
+  "fees": 12427737.803023316,
   "wins": 573,
-  "losses": 969,
+  "losses": 970,
   "history": [
-   [
-    1797743000,
-    6584.65
-   ],
-   [
-    1797743060,
-    6582.04
-   ],
-   [
-    1797743120,
-    6590.17
-   ],
-   [
-    1797743180,
-    6586.97
-   ],
-   [
-    1797743240,
-    6593.38
-   ],
    [
     1797743300,
     6577.52
@@ -48649,6 +48533,26 @@
    [
     1797988839,
     6506.31
+   ],
+   [
+    1797988892,
+    6500.96
+   ],
+   [
+    1797988953,
+    6502.3
+   ],
+   [
+    1797989012,
+    6484.98
+   ],
+   [
+    1797989072,
+    6477.56
+   ],
+   [
+    1797989132,
+    6473.8
    ]
   ],
   "cooldown": {
@@ -48727,7 +48631,8 @@
    "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1829508868.1949737,
    "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798061672.330324,
    "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1798065153.7720785,
-   "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": 1798066412.3274035
+   "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": 1798066412.3274035,
+   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798075412.4614923
   }
  },
  "apprentie": {
@@ -48738,26 +48643,6 @@
   "wins": 220,
   "losses": 250,
   "history": [
-   [
-    1797743000,
-    789.34
-   ],
-   [
-    1797743060,
-    789.34
-   ],
-   [
-    1797743120,
-    789.34
-   ],
-   [
-    1797743180,
-    789.34
-   ],
-   [
-    1797743240,
-    789.34
-   ],
    [
     1797743300,
     789.34
@@ -60736,6 +60621,26 @@
    ],
    [
     1797988839,
+    789.34
+   ],
+   [
+    1797988892,
+    789.34
+   ],
+   [
+    1797988953,
+    789.34
+   ],
+   [
+    1797989012,
+    789.34
+   ],
+   [
+    1797989072,
+    789.34
+   ],
+   [
+    1797989132,
     789.34
    ]
   ],
