@@ -9587,3 +9587,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 21:51:38,prudente,VENTE,SOLC,0.002541,3.89,trailing-stop PnL +0.59$ coût 1.0%
 2026-12-23 21:51:38,prudente,ACHAT,SOLC,0.00256664697,6.58,score 76 coût 1.0%
 2026-12-23 22:03:38,hasard,VENTE,SKYNET,0.003263,79.91,stop-loss (-33%) PnL -41.05$ coût 1.1%
+2026-12-23 22:20:39,agressive,VENTE,NOCLAUDE,0.0001444,15.27,stop-loss (-48%) PnL -14.34$ coût 1.1%
