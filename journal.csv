@@ -9520,3 +9520,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 10:32:36,prudente,VENTE,20267,0.000369,5.23,stop-loss (-20%) PnL -1.42$ coût 1.0%
 2026-12-23 10:38:36,actuelle,VENTE,Monkey,0.0003754,96.46,palier +50% PnL +32.17$ coût 1.5%
 2026-12-23 10:40:36,prudente,ACHAT,Monkey,0.0003390649488,6.63,score 70 coût 1.0%
+2026-12-23 10:59:36,actuelle,VENTE,Monkey,0.0002819,146.54,trailing-stop PnL +16.02$ coût 1.8%
+2026-12-23 10:59:36,actuelle,ACHAT,Monkey,0.0002876613333,194.30,score 72 coût 2.0%
