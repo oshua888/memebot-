@@ -9522,3 +9522,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 10:40:36,prudente,ACHAT,Monkey,0.0003390649488,6.63,score 70 coût 1.0%
 2026-12-23 10:59:36,actuelle,VENTE,Monkey,0.0002819,146.54,trailing-stop PnL +16.02$ coût 1.8%
 2026-12-23 10:59:36,actuelle,ACHAT,Monkey,0.0002876613333,194.30,score 72 coût 2.0%
+2026-12-23 11:45:36,agressive,VENTE,Qavvi,0.0002595,33.74,trailing-stop PnL +15.51$ coût 1.2%
+2026-12-23 11:45:36,agressive,ACHAT,Qavvi,0.0002625151664,29.27,score 57 coût 1.2%
