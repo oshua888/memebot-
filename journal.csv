@@ -9529,3 +9529,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 12:11:34,hasard,VENTE,PRECIOUS,0.001986,63.71,palier +50% PnL +20.86$ coût 1.1%
 2026-12-23 12:33:35,actuelle,ACHAT,GRINCH,0.0001824646029,195.93,score 60 coût 2.3%
 2026-12-23 12:53:34,agressive,VENTE,Qavvi,0.0005955,21.67,palier +100% PnL +12.02$ coût 1.1%
+2026-12-23 13:07:35,actuelle,VENTE,GRINCH,0.0001272,133.77,stop-loss (-30%) PnL -62.16$ coût 2.1%
