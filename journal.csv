@@ -9512,3 +9512,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 10:02:36,agressive,VENTE,Qavvi,0.0002859,18.33,palier +100% PnL +9.35$ coût 1.1%
 2026-12-23 10:03:36,actuelle,ACHAT,Monkey,0.0002465568129,194.80,score 62 coût 2.1%
 2026-12-23 10:09:36,actuelle,VENTE,BTCC,0.0002301,134.35,stop-loss (-30%) PnL -61.34$ coût 1.9%
+2026-12-23 10:19:37,actuelle,VENTE,20267,0.0003745,133.90,stop-loss (-30%) PnL -61.26$ coût 1.6%
+2026-12-23 10:19:37,hasard,VENTE,20267,0.0003745,89.49,stop-loss (-30%) PnL -40.34$ coût 1.4%
+2026-12-23 10:19:37,hasard,ACHAT,Pilly,0.0003057478632,128.99,score 40 coût 1.4%
