@@ -9487,3 +9487,13 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 07:29:02,hasard,ACHAT,PRECIOUS,0.001047329346,130.18,score 47 coût 1.4%
 2026-12-23 07:49:01,actuelle,VENTE,PRECIOUS,0.001478,99.61,palier +50% PnL +35.49$ coût 1.2%
 2026-12-23 07:51:01,hasard,VENTE,PRECIOUS,0.001609,65.23,palier +50% PnL +22.28$ coût 1.2%
+2026-12-23 07:57:01,prudente,ACHAT,PRECIOUS,0.001887963336,6.67,score 70 coût 1.0%
+2026-12-23 07:57:01,agressive,VENTE,PRECIOUS,0.001869,18.76,palier +100% PnL +9.78$ coût 1.0%
+2026-12-23 08:00:00,prudente,VENTE,PRECIOUS,0.001303,4.56,stop-loss (-31%) PnL -2.11$ coût 1.0%
+2026-12-23 08:00:00,actuelle,VENTE,PRECIOUS,0.001303,177.89,trailing-stop PnL +47.70$ coût 1.5%
+2026-12-23 08:00:00,actuelle,ACHAT,PRECIOUS,0.001322697715,194.60,score 64 coût 1.5%
+2026-12-23 08:00:00,hasard,VENTE,zSDOGE,0.0001216,84.40,stop-loss (-34%) PnL -44.93$ coût 1.7%
+2026-12-23 08:00:00,hasard,VENTE,PRECIOUS,0.001303,107.12,trailing-stop PnL +19.90$ coût 1.3%
+2026-12-23 08:00:00,hasard,ACHAT,PRECIOUS,0.001320478353,129.83,score 64 coût 1.3%
+2026-12-23 08:01:01,agressive,VENTE,PRECIOUS,0.001115,22.72,trailing-stop PnL +4.48$ coût 1.1%
+2026-12-23 08:01:01,agressive,ACHAT,PRECIOUS,0.001127030369,27.75,score 57 coût 1.1%
