@@ -3276,3 +3276,71 @@ agressive      991.30$    -0.9%    -23.70$17481586.37$  241/673     5
 hasard        6254.19$  +525.4%  +5323.76$12427797.55$  584/980     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 21 — 2026-12-23 16:47:39 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  8 retenus / 74 ; rejets : liquidité faible ×51, trop récent ×33, volume faible ×31, trop ancien ×13, FDV/liquidité trop élevé ×1, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       659.07$   -34.1%   -339.78$  108.46$  552/445     1
+actuelle      9544.79$  +854.5%  +8588.70$12593148.65$  507/821     1
+agressive      989.80$    -1.0%    -23.70$17481586.37$  241/673     5
+hasard        6238.74$  +523.9%  +5323.76$12427797.55$  584/980     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 22 — 2026-12-23 16:48:39 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  8 retenus / 78 ; rejets : liquidité faible ×53, trop récent ×37, volume faible ×35, trop ancien ×13, FDV/liquidité trop élevé ×1, RugCheck: top 10 détient 36% ×1, RugCheck: liquidité non verrouillée ×1
+  [hasard] VENTE SOLC @ 0.001775$ — 117.48$ durée max 12h PnL -12.10$ coût 1.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       658.92$   -34.1%   -339.78$  108.46$  552/445     1
+actuelle      9542.75$  +854.3%  +8588.70$12593148.65$  507/821     1
+agressive      987.79$    -1.2%    -23.70$17481586.37$  241/673     5
+hasard        6234.34$  +523.4%  +5311.66$12427798.99$  584/981     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 23 — 2026-12-23 16:49:39 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  78 tokens trouvés, analyse en cours…
+  9 retenus / 72 ; rejets : liquidité faible ×47, trop récent ×31, volume faible ×28, trop ancien ×13, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 36% ×1, RugCheck: liquidité non verrouillée ×1
+  [hasard] ACHAT DOUGH @ 0.00014085403$ — 124.80$ score 57 coût 2.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       659.20$   -34.1%   -339.78$  108.46$  552/445     1
+actuelle      9543.03$  +854.3%  +8588.70$12593148.65$  507/821     1
+agressive      990.77$    -0.9%    -23.70$17481586.37$  241/673     5
+hasard        6235.15$  +523.5%  +5311.66$12427801.43$  584/981     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 24 — 2026-12-23 16:50:39 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  8 retenus / 77 ; rejets : liquidité faible ×54, trop récent ×36, volume faible ×33, trop ancien ×14, FDV/liquidité trop élevé ×1, RugCheck: liquidité non verrouillée ×1
+  [actuelle] VENTE NOCLAUDE @ 0.0002323$ — 128.63$ stop-loss (-32%) PnL -63.14$ coût 1.8%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       659.24$   -34.1%   -339.78$  108.46$  552/445     1
+actuelle      9525.56$  +852.6%  +8525.56$12593151.07$  507/822     0
+agressive      992.56$    -0.7%    -23.70$17481586.37$  241/673     5
+hasard        6209.55$  +521.0%  +5311.66$12427801.43$  584/981     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 25 — 2026-12-23 16:51:39 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  9 retenus / 74 ; rejets : liquidité faible ×50, trop récent ×34, volume faible ×31, trop ancien ×13, FDV/liquidité trop élevé ×1, RugCheck: liquidité non verrouillée ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       659.30$   -34.1%   -339.78$  108.46$  552/445     1
+actuelle      9525.56$  +852.6%  +8525.56$12593151.07$  507/822     0
+agressive      992.00$    -0.8%    -23.70$17481586.37$  241/673     5
+hasard        6218.20$  +521.8%  +5311.66$12427801.43$  584/981     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)

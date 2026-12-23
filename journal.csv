@@ -9550,3 +9550,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 16:36:47,prudente,VENTE,NOCLAUDE,0.0002659,5.17,stop-loss (-21%) PnL -1.44$ coût 1.0%
 2026-12-23 16:43:48,hasard,VENTE,Pilly,0.0002123,88.34,stop-loss (-31%) PnL -40.65$ coût 1.4%
 2026-12-23 16:43:48,hasard,ACHAT,NOCLAUDE,0.0002792704259,125.12,score 72 coût 1.7%
+2026-12-23 16:48:48,hasard,VENTE,SOLC,0.001775,117.48,durée max 12h PnL -12.10$ coût 1.2%
+2026-12-23 16:49:49,hasard,ACHAT,DOUGH,0.0001408540285,124.80,score 57 coût 2.0%
+2026-12-23 16:50:48,actuelle,VENTE,NOCLAUDE,0.0002323,128.63,stop-loss (-32%) PnL -63.14$ coût 1.8%
