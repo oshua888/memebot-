@@ -9582,3 +9582,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 21:19:49,prudente,VENTE,DOUGH,0.0001542,5.11,stop-loss (-21%) PnL -1.46$ coût 1.0%
 2026-12-23 21:26:48,agressive,VENTE,TWO,0.001998,30.26,durée max 24h PnL +1.42$ coût 1.0%
 2026-12-23 21:26:48,agressive,ACHAT,DOUGH,0.0001561771826,29.11,score 54 coût 1.2%
+2026-12-23 21:37:49,hasard,ACHAT,ODALL,0.0009885146923,121.05,score 49 coût 1.4%
+2026-12-23 21:38:51,hasard,ACHAT,SKYNET,0.00464522261,121.07,score 34 coût 1.1%
