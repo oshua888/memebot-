@@ -9593,3 +9593,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 22:59:39,prudente,VENTE,SOLC,0.002986,3.79,trailing-stop PnL +0.50$ coût 1.0%
 2026-12-23 22:59:39,prudente,ACHAT,SOLC,0.003016116164,6.59,score 73 coût 1.0%
 2026-12-23 23:09:39,hasard,ACHAT,RYOSHI ,0.0001237848282,120.70,score 41 coût 2.0%
+2026-12-23 23:23:38,hasard,VENTE,ODALL,0.0006567,82.91,stop-loss (-31%) PnL -38.05$ coût 1.3%
