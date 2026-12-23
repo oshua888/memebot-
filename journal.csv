@@ -9459,3 +9459,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-23 02:47:59,prudente,VENTE,SYRUP,0.0002248,4.84,stop-loss (-27%) PnL -1.84$ coût 1.0%
 2026-12-23 03:10:00,actuelle,ACHAT,zANT,0.0001682923702,194.74,score 62 coût 1.8%
 2026-12-23 03:10:00,hasard,ACHAT,zANT,0.0001678411932,129.14,score 62 coût 1.5%
+2026-12-23 03:19:00,hasard,VENTE,MEOWCIA,0.0009549,112.88,trailing-stop PnL +21.68$ coût 1.4%
