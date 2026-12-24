@@ -9713,3 +9713,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 17:39:00,hasard,ACHAT,MOOVEON,0.000901318518,117.08,score 42 coût 1.4%
 2026-12-24 17:43:05,prudente,ACHAT,SantaHat,0.0002075403873,6.71,score 70 coût 1.0%
 2026-12-24 17:43:05,actuelle,ACHAT,SantaHat,0.0002098377365,185.09,score 70 coût 2.2%
+2026-12-24 17:45:00,agressive,VENTE,ZECT,0.0002603,19.26,palier +100% PnL +9.83$ coût 1.1%
+2026-12-24 17:48:00,prudente,VENTE,ZECT,0.0002809,4.41,palier +30% PnL +1.06$ coût 1.0%
