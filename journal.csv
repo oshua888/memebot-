@@ -9696,3 +9696,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 12:32:01,actuelle,VENTE,ZECT,8.691e-05,125.73,stop-loss (-32%) PnL -63.35$ coût 2.0%
 2026-12-24 12:46:01,actuelle,VENTE,PAIR,0.0001522,97.17,stop-loss (-47%) PnL -89.40$ coût 1.7%
 2026-12-24 12:46:01,hasard,VENTE,PAIR,0.0001522,61.80,stop-loss (-47%) PnL -56.10$ coût 1.5%
+2026-12-24 13:55:00,actuelle,ACHAT,GIRK,0.0002657800897,184.05,score 63 coût 2.1%
+2026-12-24 13:55:00,hasard,ACHAT,GIRK,0.0002647270783,116.69,score 63 coût 1.7%
+2026-12-24 13:58:00,actuelle,ACHAT,Grinch,0.0001830740849,184.99,score 66 coût 2.0%
