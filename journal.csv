@@ -9668,3 +9668,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 10:41:00,prudente,ACHAT,SPC,0.000108222407,6.72,score 76 coût 1.0%
 2026-12-24 10:41:00,hasard,ACHAT,GOAT,0.0001500803888,119.91,score 28 coût 2.0%
 2026-12-24 10:45:00,prudente,VENTE,Ladder,0.0003117,2.69,palier +60% PnL +1.02$ coût 1.0%
+2026-12-24 10:49:59,prudente,VENTE,SPC,8.597e-05,5.29,stop-loss (-21%) PnL -1.44$ coût 1.0%
+2026-12-24 10:49:59,actuelle,VENTE,SPC,8.597e-05,116.47,stop-loss (-38%) PnL -74.58$ coût 2.0%
+2026-12-24 10:49:59,hasard,VENTE,SPC,8.597e-05,76.99,stop-loss (-35%) PnL -44.11$ coût 1.6%
