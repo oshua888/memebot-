@@ -9733,3 +9733,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 19:54:59,actuelle,VENTE,Ultron,0.0002955,89.54,palier +50% PnL +29.16$ coût 1.5%
 2026-12-24 19:54:59,actuelle,ACHAT,RUDOLPH,0.0001540065084,184.91,score 60 coût 2.5%
 2026-12-24 19:56:58,hasard,VENTE,Ultron,0.0003472,76.42,palier +100% PnL +37.79$ coût 1.4%
+2026-12-24 20:07:02,actuelle,VENTE,Ultron,0.0002339,143.32,trailing-stop PnL +20.73$ coût 1.9%
+2026-12-24 20:07:02,actuelle,ACHAT,Ultron,0.0002388579563,184.12,score 63 coût 2.1%
+2026-12-24 20:07:02,hasard,VENTE,Ultron,0.0002339,51.52,trailing-stop PnL +12.89$ coût 1.3%
+2026-12-24 20:07:02,hasard,ACHAT,Ultron,0.0002378982272,116.65,score 63 coût 1.7%
