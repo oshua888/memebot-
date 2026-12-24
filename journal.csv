@@ -9641,3 +9641,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 07:23:09,hasard,VENTE,QSOLC,0.0004726,91.09,trailing-stop PnL +12.24$ coût 1.4%
 2026-12-24 07:24:09,hasard,ACHAT,QSOLC,0.0004634639791,117.79,score 59 coût 1.5%
 2026-12-24 07:25:08,actuelle,ACHAT,QSOLC,0.0004608820884,185.23,score 66 coût 1.8%
+2026-12-24 07:37:09,prudente,VENTE,KolMas,0.0007161,4.58,palier +30% PnL +1.26$ coût 1.0%
