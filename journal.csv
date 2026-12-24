@@ -9633,3 +9633,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 06:52:08,prudente,ACHAT,KolMas,0.0005143260262,6.65,score 71 coût 1.0%
 2026-12-24 07:00:08,prudente,VENTE,SOLC,0.00297,6.42,durée max 8h PnL -0.17$ coût 1.0%
 2026-12-24 07:06:09,hasard,VENTE,CLARUS,0.0001517,124.38,durée max 12h PnL +0.85$ coût 2.0%
+2026-12-24 07:10:09,actuelle,VENTE,Ladder,0.0001003,126.90,stop-loss (-30%) PnL -59.23$ coût 2.2%
+2026-12-24 07:11:08,hasard,VENTE,Ladder,9.991e-05,80.84,stop-loss (-30%) PnL -37.04$ coût 1.8%
