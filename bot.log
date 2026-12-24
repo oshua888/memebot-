@@ -5504,3 +5504,73 @@ agressive      966.64$    -3.3%    -29.79$17481592.53$  247/679     5
 hasard        5955.37$  +495.5%  +4955.18$12427868.53$  596/996     1
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 191 — 2026-12-24 11:48:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  10 retenus / 76 ; rejets : liquidité faible ×53, volume faible ×37, trop récent ×26, trop ancien ×12, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 36% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       669.72$   -33.0%   -330.28$  110.52$  571/452     0
+actuelle      9416.79$  +841.7%  +8454.41$12593223.59$  516/828     2
+agressive      964.99$    -3.5%    -29.79$17481592.53$  247/679     5
+hasard        5955.08$  +495.5%  +4955.18$12427868.53$  596/996     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 192 — 2026-12-24 11:49:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  78 tokens trouvés, analyse en cours…
+  10 retenus / 64 ; rejets : liquidité faible ×42, volume faible ×26, trop récent ×15, trop ancien ×12, RugCheck: top 10 détient 36% ×1, FDV/liquidité trop élevé ×1
+  [hasard] ACHAT PLAY @ 0.00026684059$ — 119.00$ score 40 coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       669.72$   -33.0%   -330.28$  110.52$  571/452     0
+actuelle      9412.75$  +841.3%  +8454.41$12593223.59$  516/828     2
+agressive      963.35$    -3.7%    -29.79$17481592.53$  247/679     5
+hasard        5946.15$  +494.6%  +4955.18$12427870.47$  596/996     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 193 — 2026-12-24 11:50:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  74 tokens trouvés, analyse en cours…
+  10 retenus / 61 ; rejets : liquidité faible ×37, volume faible ×22, trop ancien ×12, trop récent ×11, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 36% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       669.72$   -33.0%   -330.28$  110.52$  571/452     0
+actuelle      9432.05$  +843.2%  +8454.41$12593223.59$  516/828     2
+agressive      965.86$    -3.4%    -29.79$17481592.53$  247/679     5
+hasard        5960.25$  +496.0%  +4955.18$12427870.47$  596/996     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 194 — 2026-12-24 11:51:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  76 tokens trouvés, analyse en cours…
+  10 retenus / 75 ; rejets : liquidité faible ×51, volume faible ×36, trop récent ×25, trop ancien ×12, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 36% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       669.72$   -33.0%   -330.28$  110.52$  571/452     0
+actuelle      9414.68$  +841.5%  +8454.41$12593223.59$  516/828     2
+agressive      962.37$    -3.8%    -29.79$17481592.53$  247/679     5
+hasard        5949.50$  +495.0%  +4955.18$12427870.47$  596/996     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 195 — 2026-12-24 11:52:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  78 tokens trouvés, analyse en cours…
+  9 retenus / 77 ; rejets : liquidité faible ×54, volume faible ×38, trop récent ×27, trop ancien ×12, FDV/liquidité trop élevé ×3, RugCheck: top 10 détient 36% ×1
+  [actuelle] VENTE GOAT @ 9.741e-05$ — 90.85$ stop-loss (-51%) PnL -99.12$ coût 1.9%
+  [agressive] VENTE GOAT @ 9.741e-05$ — 16.78$ stop-loss (-42%) PnL -12.26$ coût 1.2%
+  [agressive] ACHAT ZECT @ 0.00012597468$ — 28.55$ score 60 coût 1.2%
+  [hasard] VENTE GOAT @ 9.741e-05$ — 71.01$ stop-loss (-39%) PnL -48.11$ coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       669.72$   -33.0%   -330.28$  110.52$  571/452     0
+actuelle      9345.98$  +834.6%  +8355.29$12593225.36$  516/829     1
+agressive      950.92$    -4.9%    -42.05$17481593.06$  247/680     5
+hasard        5906.19$  +490.6%  +4907.07$12427871.70$  596/997     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
