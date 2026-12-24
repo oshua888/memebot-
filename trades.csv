@@ -4344,3 +4344,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-24 07:45,2026-12-24 07:52,prudente,KolMas,profil,trailing-stop,0.12,32.61,71,58131,11.2,6.4,3.112,0.514,-10.81,12.25,1391,0
 2026-12-24 05:04,2026-12-24 08:40,actuelle,JUNE,profil,trailing-stop,3.61,23.56,71,73000,16.37,2.0,1.567,0.675,0.61,22.04,1933,0
 2026-12-24 05:04,2026-12-24 08:40,hasard,JUNE,profil,trailing-stop,3.61,23.92,71,73000,16.37,2.0,1.567,0.675,0.61,22.04,1933,0
+2026-12-24 06:00,2026-12-24 09:27,actuelle,Grinch,tendance,trailing-stop,3.46,26.45,61,31272,4.67,41.9,0.815,0.586,2.7,5.06,3.63,0
