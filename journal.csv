@@ -9626,3 +9626,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 06:23:07,prudente,ACHAT,KolMas,0.0004970529792,6.63,score 70 coût 1.0%
 2026-12-24 06:25:08,prudente,VENTE,KolMas,0.000656,4.33,palier +30% PnL +1.02$ coût 1.0%
 2026-12-24 06:27:09,prudente,VENTE,KolMas,0.000974,3.21,palier +60% PnL +1.56$ coût 1.0%
+2026-12-24 06:34:08,prudente,VENTE,QSOLC,0.0003067,4.99,stop-loss (-24%) PnL -1.61$ coût 1.0%
+2026-12-24 06:34:08,prudente,VENTE,KolMas,0.0009356,3.09,trailing-stop PnL +1.43$ coût 1.0%
