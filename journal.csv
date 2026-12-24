@@ -9680,3 +9680,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 11:10:00,agressive,ACHAT,Ladder,0.0002305745822,29.16,score 69 coût 1.2%
 2026-12-24 11:17:00,actuelle,ACHAT,GOAT,0.000199796717,189.97,score 62 coût 2.3%
 2026-12-24 11:21:01,hasard,VENTE,ZECT,9.309e-05,76.59,stop-loss (-35%) PnL -44.01$ coût 1.6%
+2026-12-24 11:24:00,agressive,VENTE,Qavvi,0.000381,17.36,stop-loss (-40%) PnL -11.96$ coût 1.1%
+2026-12-24 11:27:00,hasard,VENTE,GOAT,0.000173,91.05,trailing-stop PnL +10.72$ coût 1.7%
+2026-12-24 11:28:00,hasard,ACHAT,GOAT,0.0001606141653,119.12,score 47 coût 1.9%
