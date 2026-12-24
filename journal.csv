@@ -9606,3 +9606,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 04:06:07,actuelle,VENTE,SKYNET,0.002682,95.59,stop-loss (-49%) PnL -92.51$ coût 1.1%
 2026-12-24 04:12:06,agressive,ACHAT,SKYNET,0.005651539768,28.01,score 57 coût 1.0%
 2026-12-24 04:57:08,hasard,ACHAT,KolMas,0.0002947895666,118.08,score 51 coût 1.7%
+2026-12-24 05:04:09,prudente,ACHAT,JUNE,0.0012071658,6.59,score 71 coût 1.0%
+2026-12-24 05:04:09,actuelle,ACHAT,JUNE,0.001213047703,186.25,score 71 coût 1.5%
+2026-12-24 05:04:09,actuelle,ACHAT,Ladder,0.000143864933,186.14,score 63 coût 2.5%
+2026-12-24 05:04:09,hasard,ACHAT,Ladder,0.0001431091571,117.88,score 63 coût 1.9%
+2026-12-24 05:04:09,hasard,ACHAT,JUNE,0.00121080638,117.79,score 71 coût 1.3%
