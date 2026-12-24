@@ -4371,3 +4371,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-24 17:09,2026-12-24 18:00,prudente,ZECT,boost,trailing-stop,0.85,29.35,70,41733,4.97,8.1,1.53,0.575,-7.16,24.43,29.97,1
 2026-12-24 17:43,2026-12-24 18:07,actuelle,SantaHat,profil,stop-loss (-99%),0.41,-44.96,70,31898,6.44,2.2,20.297,0.648,0.46,54.94,700,0
 2026-12-24 18:45,2026-12-24 18:54,prudente,JUNE,tendance,trailing-stop,0.15,31.07,77,27538,5.72,15.7,4.655,0.816,-9.91,32.91,-87.47,0
+2026-12-24 18:53,2026-12-24 19:16,hasard,KEKIUS,boost,stop-loss (-31%),0.38,-31.77,38,27426,6.12,2.0,1.209,0.58,0.79,-7.47,435,1

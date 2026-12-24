@@ -9727,3 +9727,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 18:53:59,hasard,ACHAT,KEKIUS,0.0001710042982,116.41,score 38 coût 1.8%
 2026-12-24 18:54:59,prudente,VENTE,JUNE,0.0001929,4.02,trailing-stop PnL +0.67$ coût 1.0%
 2026-12-24 19:12:58,actuelle,ACHAT,Ultron,0.0001962915928,182.97,score 62 coût 2.2%
+2026-12-24 19:16:58,hasard,VENTE,KEKIUS,0.0001187,79.43,stop-loss (-31%) PnL -36.98$ coût 1.7%
+2026-12-24 19:16:58,hasard,ACHAT,Ultron,0.000173086777,115.32,score 48 coût 1.8%
