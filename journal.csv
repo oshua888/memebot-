@@ -9679,3 +9679,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 11:10:00,agressive,VENTE,QSOLC,0.0008982,21.28,trailing-stop PnL +11.85$ coût 1.1%
 2026-12-24 11:10:00,agressive,ACHAT,Ladder,0.0002305745822,29.16,score 69 coût 1.2%
 2026-12-24 11:17:00,actuelle,ACHAT,GOAT,0.000199796717,189.97,score 62 coût 2.3%
+2026-12-24 11:21:01,hasard,VENTE,ZECT,9.309e-05,76.59,stop-loss (-35%) PnL -44.01$ coût 1.6%

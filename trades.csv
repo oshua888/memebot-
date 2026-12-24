@@ -4352,3 +4352,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-24 09:44,2026-12-24 10:49,hasard,SPC,nouveau,stop-loss (-35%),1.08,-36.42,46,31264,4.18,14.9,1.462,0.651,240,175,393,0
 2026-12-24 09:09,2026-12-24 10:55,prudente,Ladder,tendance,trailing-stop,1.77,43.1,70,30200,6.26,13.2,1.842,0.543,-2.27,45.82,69.95,0
 2026-12-24 06:41,2026-12-24 11:10,agressive,QSOLC,profil,trailing-stop,4.48,141.49,76,40875,9.52,2.6,15.733,0.695,8.78,41.4,376,0
+2026-12-24 11:07,2026-12-24 11:21,hasard,ZECT,boost+profil,stop-loss (-35%),0.23,-36.49,30,33005,4.27,2.0,2.279,0.546,29.69,74.37,198,1
