@@ -9749,3 +9749,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 22:05:21,actuelle,VENTE,Grinch,0.0001618,122.97,stop-loss (-32%) PnL -62.33$ coût 1.7%
 2026-12-24 22:29:19,hasard,VENTE,PLAY,0.0004166,60.52,palier +50% PnL +21.25$ coût 1.3%
 2026-12-24 22:39:19,actuelle,ACHAT,QSOLC,0.0002643745456,180.39,score 73 coût 1.9%
+2026-12-24 23:03:21,agressive,VENTE,Ladder,0.0001261,15.77,stop-loss (-45%) PnL -13.39$ coût 1.1%
+2026-12-24 23:03:21,agressive,ACHAT,QSOLC,0.0002904892971,30.09,score 78 coût 1.1%
