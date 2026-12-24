@@ -9615,3 +9615,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 05:24:08,actuelle,ACHAT,KolMas,0.000314233342,187.57,score 68 coût 2.0%
 2026-12-24 05:32:09,actuelle,VENTE,KolMas,0.0002002,117.37,stop-loss (-36%) PnL -70.19$ coût 1.8%
 2026-12-24 05:32:09,hasard,VENTE,KolMas,0.0002002,78.97,stop-loss (-32%) PnL -39.11$ coût 1.5%
+2026-12-24 05:50:10,prudente,VENTE,JUNE,0.001398,3.78,trailing-stop PnL +0.48$ coût 1.0%
