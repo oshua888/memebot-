@@ -9715,3 +9715,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 17:43:05,actuelle,ACHAT,SantaHat,0.0002098377365,185.09,score 70 coût 2.2%
 2026-12-24 17:45:00,agressive,VENTE,ZECT,0.0002603,19.26,palier +100% PnL +9.83$ coût 1.1%
 2026-12-24 17:48:00,prudente,VENTE,ZECT,0.0002809,4.41,palier +30% PnL +1.06$ coût 1.0%
+2026-12-24 17:55:00,prudente,VENTE,SantaHat,0.0001591,5.09,stop-loss (-23%) PnL -1.62$ coût 1.0%
+2026-12-24 17:57:58,hasard,VENTE,SantaHat,0.0001561,79.27,stop-loss (-31%) PnL -37.91$ coût 1.6%

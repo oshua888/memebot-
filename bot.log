@@ -4252,3 +4252,70 @@ agressive     1024.12$    +2.4%    -22.44$17481593.47$  249/680     5
 hasard        5860.37$  +486.0%  +4812.28$12427883.95$  596/999     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 96 — 2026-12-24 17:53:48 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  10 retenus / 73 ; rejets : liquidité faible ×46, volume faible ×34, trop récent ×27, trop ancien ×14, FDV/liquidité trop élevé ×3, RugCheck: liquidité non verrouillée ×2, RugCheck: top 10 détient 37% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.84$   -32.9%   -329.22$  110.71$  572/452     2
+actuelle      9219.05$  +821.9%  +8190.91$12593256.72$  518/832     3
+agressive     1024.00$    +2.4%    -22.44$17481593.47$  249/680     5
+hasard        5856.36$  +485.6%  +4812.28$12427883.95$  596/999     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 97 — 2026-12-24 17:54:48 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  10 retenus / 81 ; rejets : liquidité faible ×54, volume faible ×42, trop récent ×35, trop ancien ×14, RugCheck: liquidité non verrouillée ×2, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 37% ×1
+  [prudente] VENTE SantaHat @ 0.0001591$ — 5.09$ stop-loss (-23%) PnL -1.62$ coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.35$   -33.0%   -330.84$  110.76$  572/453     1
+actuelle      9201.94$  +820.2%  +8190.91$12593256.72$  518/832     3
+agressive     1021.12$    +2.1%    -22.44$17481593.47$  249/680     5
+hasard        5848.79$  +484.9%  +4812.28$12427883.95$  596/999     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 98 — 2026-12-24 17:55:48 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  10 retenus / 80 ; rejets : liquidité faible ×53, volume faible ×41, trop récent ×34, trop ancien ×14, RugCheck: liquidité non verrouillée ×2, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 37% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.61$   -32.9%   -330.84$  110.76$  572/453     1
+actuelle      9213.92$  +821.4%  +8190.91$12593256.72$  518/832     3
+agressive     1022.23$    +2.2%    -22.44$17481593.47$  249/680     5
+hasard        5846.13$  +484.6%  +4812.28$12427883.95$  596/999     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 99 — 2026-12-24 17:56:48 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  83 tokens trouvés, analyse en cours…
+  10 retenus / 82 ; rejets : liquidité faible ×55, volume faible ×43, trop récent ×36, trop ancien ×14, RugCheck: liquidité non verrouillée ×2, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 37% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.98$   -32.9%   -330.84$  110.76$  572/453     1
+actuelle      9222.13$  +822.2%  +8190.91$12593256.72$  518/832     3
+agressive     1026.73$    +2.7%    -22.44$17481593.47$  249/680     5
+hasard        5849.29$  +484.9%  +4812.28$12427883.95$  596/999     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 100 — 2026-12-24 17:57:48 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  83 tokens trouvés, analyse en cours…
+  9 retenus / 81 ; rejets : liquidité faible ×55, volume faible ×43, trop récent ×38, trop ancien ×14, FDV/liquidité trop élevé ×2, RugCheck: top 10 détient 37% ×1, RugCheck: liquidité non verrouillée ×1
+  [hasard] VENTE SantaHat @ 0.0001561$ — 79.27$ stop-loss (-31%) PnL -37.91$ coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       670.64$   -32.9%   -330.84$  110.76$  572/453     1
+actuelle      9216.51$  +821.7%  +8190.91$12593256.72$  518/832     3
+agressive     1023.47$    +2.3%    -22.44$17481593.47$  249/680     5
+hasard        5855.72$  +485.6%  +4774.37$12427885.22$  596/1000     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
