@@ -9635,3 +9635,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 07:06:09,hasard,VENTE,CLARUS,0.0001517,124.38,durée max 12h PnL +0.85$ coût 2.0%
 2026-12-24 07:10:09,actuelle,VENTE,Ladder,0.0001003,126.90,stop-loss (-30%) PnL -59.23$ coût 2.2%
 2026-12-24 07:11:08,hasard,VENTE,Ladder,9.991e-05,80.84,stop-loss (-30%) PnL -37.04$ coût 1.8%
+2026-12-24 07:15:09,actuelle,VENTE,QSOLC,0.0006495,96.20,palier +50% PnL +35.44$ coût 1.4%
+2026-12-24 07:15:09,hasard,VENTE,QSOLC,0.0006495,61.77,palier +50% PnL +22.93$ coût 1.2%
