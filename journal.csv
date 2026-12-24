@@ -9741,3 +9741,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 20:16:58,prudente,VENTE,ZECT,0.0003009,4.95,stop-loss (-25%) PnL -1.75$ coût 1.0%
 2026-12-24 20:16:58,agressive,VENTE,ZECT,0.0003009,22.59,trailing-stop PnL +13.03$ coût 1.1%
 2026-12-24 20:16:58,agressive,ACHAT,Ultron,0.0002084650959,30.33,score 62 coût 1.2%
+2026-12-24 20:59:58,actuelle,VENTE,Ultron,0.0001414,106.98,stop-loss (-41%) PnL -77.14$ coût 1.9%
+2026-12-24 20:59:58,hasard,VENTE,Ultron,0.0001414,68.26,stop-loss (-41%) PnL -48.39$ coût 1.5%
+2026-12-24 20:59:58,hasard,ACHAT,Grinch,0.0001935133588,116.35,score 42 coût 1.6%
