@@ -4333,3 +4333,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-24 06:17,2026-12-24 06:21,prudente,KolMas,profil,trailing-stop,0.07,34.95,70,49177,9.83,4.9,8.547,0.633,-5.67,37.73,1855,0
 2026-12-24 06:06,2026-12-24 06:34,prudente,QSOLC,profil,stop-loss (-24%),0.47,-24.34,76,40832,9.72,2.0,10.752,0.702,2.54,46.65,386,0
 2026-12-24 06:23,2026-12-24 06:34,prudente,KolMas,profil,trailing-stop,0.18,60.4,70,49033,10.02,5.0,9.303,0.632,-28.25,51.09,1889,0
+2026-12-24 00:06,2026-12-24 06:41,agressive,Monkey,tendance,stop-loss (-40%),6.57,-40.83,56,30484,5.82,32.6,1.114,0.484,-7.16,18.65,5.14,0
