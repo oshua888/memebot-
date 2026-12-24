@@ -9752,3 +9752,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 23:03:21,agressive,VENTE,Ladder,0.0001261,15.77,stop-loss (-45%) PnL -13.39$ coût 1.1%
 2026-12-24 23:03:21,agressive,ACHAT,QSOLC,0.0002904892971,30.09,score 78 coût 1.1%
 2026-12-24 23:33:19,actuelle,VENTE,QSOLC,0.0001811,121.40,stop-loss (-31%) PnL -58.99$ coût 1.8%
+2026-12-24 23:39:20,prudente,ACHAT,Ultron,0.0001363196573,6.70,score 70 coût 1.1%
+2026-12-24 23:40:20,agressive,VENTE,SOLC,0.00252,26.62,durée max 24h PnL -2.22$ coût 1.0%
+2026-12-24 23:40:20,agressive,ACHAT,KEKIUS,0.0002030082243,30.15,score 57 coût 1.2%
