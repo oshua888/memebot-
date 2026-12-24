@@ -9613,3 +9613,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 05:04:09,hasard,ACHAT,JUNE,0.00121080638,117.79,score 71 coût 1.3%
 2026-12-24 05:22:09,prudente,VENTE,JUNE,0.001593,4.31,palier +30% PnL +1.01$ coût 1.0%
 2026-12-24 05:24:08,actuelle,ACHAT,KolMas,0.000314233342,187.57,score 68 coût 2.0%
+2026-12-24 05:32:09,actuelle,VENTE,KolMas,0.0002002,117.37,stop-loss (-36%) PnL -70.19$ coût 1.8%
+2026-12-24 05:32:09,hasard,VENTE,KolMas,0.0002002,78.97,stop-loss (-32%) PnL -39.11$ coût 1.5%
