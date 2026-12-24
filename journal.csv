@@ -9662,3 +9662,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 09:27:57,actuelle,VENTE,Grinch,0.0001733,140.55,trailing-stop PnL +17.22$ coût 1.8%
 2026-12-24 09:44:59,hasard,ACHAT,SPC,0.0001330195079,121.10,score 46 coût 1.8%
 2026-12-24 09:46:59,actuelle,ACHAT,SPC,0.0001382704645,191.05,score 62 coût 2.2%
+2026-12-24 09:56:59,actuelle,VENTE,QSOLC,0.001043,138.59,trailing-stop PnL +76.54$ coût 1.3%
+2026-12-24 09:56:59,hasard,VENTE,QSOLC,0.001043,87.74,trailing-stop PnL +48.28$ coût 1.2%
