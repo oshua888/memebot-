@@ -9706,3 +9706,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-24 17:00:59,actuelle,VENTE,Grinch,0.0002148,142.89,trailing-stop PnL +18.95$ coût 1.7%
 2026-12-24 17:05:59,actuelle,VENTE,JUNE,0.0006534,125.02,stop-loss (-32%) PnL -61.65$ coût 1.4%
 2026-12-24 17:05:59,hasard,VENTE,JUNE,0.0006534,79.34,stop-loss (-32%) PnL -38.69$ coût 1.3%
+2026-12-24 17:09:58,prudente,ACHAT,ZECT,0.0002110560466,6.70,score 70 coût 1.0%
+2026-12-24 17:10:59,agressive,VENTE,Pilly,0.001008,19.30,palier +100% PnL +9.78$ coût 1.0%
