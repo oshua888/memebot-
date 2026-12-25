@@ -6139,3 +6139,80 @@ agressive      868.08$   -13.2%   -120.17$17481604.15$  256/696     4
 hasard        5310.30$  +431.0%  +4282.14$12427963.74$  609/1020     1
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 236 — 2026-12-25 20:20:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  41 tokens trouvés, analyse en cours…
+  1 retenus / 39 ; rejets : liquidité faible ×29, volume faible ×16, trop récent ×14, trop ancien ×9
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       657.29$   -34.3%   -342.71$  112.46$  580/463     0
+actuelle      8174.06$  +717.4%  +7131.91$12593382.19$  528/851     1
+agressive      867.44$   -13.3%   -120.17$17481604.15$  256/696     4
+hasard        5309.46$  +430.9%  +4282.14$12427963.74$  609/1020     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 237 — 2026-12-25 20:21:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  59 tokens trouvés, analyse en cours…
+  5 retenus / 57 ; rejets : liquidité faible ×35, volume faible ×17, trop ancien ×16, trop récent ×15, FDV/liquidité trop élevé ×2, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 73% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       657.29$   -34.3%   -342.71$  112.46$  580/463     0
+actuelle      8179.57$  +718.0%  +7131.91$12593382.19$  528/851     1
+agressive      868.25$   -13.2%   -120.17$17481604.15$  256/696     4
+hasard        5313.02$  +431.3%  +4282.14$12427963.74$  609/1020     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 238 — 2026-12-25 20:22:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  59 tokens trouvés, analyse en cours…
+  5 retenus / 57 ; rejets : liquidité faible ×35, volume faible ×17, trop ancien ×16, trop récent ×15, FDV/liquidité trop élevé ×2, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 73% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       657.29$   -34.3%   -342.71$  112.46$  580/463     0
+actuelle      8175.83$  +717.6%  +7131.91$12593382.19$  528/851     1
+agressive      867.58$   -13.2%   -120.17$17481604.15$  256/696     4
+hasard        5310.60$  +431.1%  +4282.14$12427963.74$  609/1020     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 239 — 2026-12-25 20:23:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  75 tokens trouvés, analyse en cours…
+  7 retenus / 73 ; rejets : liquidité faible ×49, volume faible ×32, trop récent ×30, trop ancien ×16, FDV/liquidité trop élevé ×3, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 73% ×1
+  [actuelle] ACHAT GOAT @ 0.00027193559$ — 163.40$ score 64 coût 1.9%
+  [agressive] ACHAT GOAT @ 0.00026994511$ — 25.97$ score 64 coût 1.1%
+  [hasard] ACHAT GOAT @ 0.00027110622$ — 106.14$ score 64 coût 1.6%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       657.29$   -34.3%   -342.71$  112.46$  580/463     0
+actuelle      8163.90$  +716.4%  +7131.91$12593385.22$  528/851     2
+agressive      865.01$   -13.5%   -120.17$17481604.45$  256/696     5
+hasard        5303.51$  +430.4%  +4282.14$12427965.38$  609/1020     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 240 — 2026-12-25 20:24:51 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  6 retenus / 77 ; rejets : liquidité faible ×55, volume faible ×37, trop récent ×34, trop ancien ×16, FDV/liquidité trop élevé ×3, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 73% ×1
+  [actuelle] VENTE TAPP @ 0.0009907$ — 92.72$ trailing-stop PnL +37.44$ coût 1.3%
+  [actuelle] ACHAT TAPP @ 0.0010049744$ — 163.13$ score 63 coût 1.4%
+  [hasard] VENTE TAPP @ 0.0009907$ — 59.85$ trailing-stop PnL +24.28$ coût 1.2%
+  [hasard] ACHAT TAPP @ 0.0010034441$ — 105.98$ score 63 coût 1.3%
+  [apprentissage] 2278 observations — règle sl15_tp25 — top 25 % : -4.4% vs moyenne -6.2% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       657.29$   -34.3%   -342.71$  112.46$  580/463     0
+actuelle      8152.07$  +715.2%  +7169.36$12593388.71$  529/851     2
+agressive      863.31$   -13.7%   -120.17$17481604.45$  256/696     5
+hasard        5296.11$  +429.6%  +4306.42$12427967.43$  610/1020     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
