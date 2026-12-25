@@ -9812,3 +9812,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 10:24:33,agressive,ACHAT,RACCT,0.0001349336507,28.76,score 57 coût 1.2%
 2026-12-25 10:27:33,prudente,ACHAT,RACCT,0.0001362175303,6.64,score 71 coût 1.1%
 2026-12-25 10:27:33,actuelle,ACHAT,RACCT,0.0001379378856,170.91,score 71 coût 2.3%
+2026-12-25 10:54:33,actuelle,VENTE,SANT,0.0005436,84.57,palier +50% PnL +28.23$ coût 1.3%
+2026-12-25 10:54:33,hasard,VENTE,SANT,0.0005436,55.95,palier +50% PnL +18.83$ coût 1.2%
