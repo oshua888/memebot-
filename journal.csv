@@ -9861,3 +9861,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 17:09:00,actuelle,VENTE,REPL,0.0001127,109.10,stop-loss (-35%) PnL -62.66$ coût 2.0%
 2026-12-25 17:09:00,hasard,VENTE,REPL,0.0001127,72.38,stop-loss (-33%) PnL -36.69$ coût 1.7%
 2026-12-25 17:16:00,prudente,ACHAT,2099,0.0001213625626,6.59,score 74 coût 1.1%
+2026-12-25 17:23:00,hasard,ACHAT,Pumpmas,0.0001755864723,107.91,score 52 coût 1.8%
+2026-12-25 17:23:59,prudente,VENTE,2099,9.35e-05,5.02,stop-loss (-23%) PnL -1.57$ coût 1.0%
