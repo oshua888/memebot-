@@ -9908,3 +9908,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 20:40:00,prudente,ACHAT,wobbles,0.0002727009284,6.58,score 76 coût 1.0%
 2026-12-25 20:50:59,actuelle,VENTE,TAPP,0.0006613,105.89,stop-loss (-34%) PnL -57.24$ coût 1.4%
 2026-12-25 20:50:59,hasard,VENTE,TAPP,0.0006613,68.98,stop-loss (-34%) PnL -36.99$ coût 1.2%
+2026-12-25 20:58:58,hasard,VENTE,GOAT,0.000407,51.94,palier +50% PnL +16.91$ coût 1.2%
