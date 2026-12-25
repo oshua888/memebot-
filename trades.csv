@@ -4452,3 +4452,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-25 20:10,2026-12-25 20:14,hasard,wobbles,boost+profil,stop-loss (-44%),0.07,-44.52,60,28506,6.59,2.0,6.126,0.774,3.78,-38.29,170,1
 2026-12-25 18:39,2026-12-25 20:24,actuelle,TAPP,profil,trailing-stop,1.75,74.12,64,54307,10.55,2.0,17.054,0.571,10.56,22.78,2080,0
 2026-12-25 18:39,2026-12-25 20:24,hasard,TAPP,profil,trailing-stop,1.75,74.65,64,54307,10.55,2.0,17.054,0.571,10.56,22.78,2080,0
+2026-12-25 20:32,2026-12-25 20:39,prudente,wobbles,boost+profil,stop-loss (-36%),0.1,8.42,76,41218,9.22,2.4,3.421,0.803,10.96,9.93,447,1
