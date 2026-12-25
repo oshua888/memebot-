@@ -9856,3 +9856,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 16:29:59,hasard,VENTE,CATMAS,0.0002195,64.96,stop-loss (-40%) PnL -44.68$ coût 1.4%
 2026-12-25 16:29:59,hasard,ACHAT,REPL,0.0001669881486,109.07,score 54 coût 1.8%
 2026-12-25 16:33:59,prudente,ACHAT,CATMAS,0.0002288581858,6.62,score 80 coût 1.0%
+2026-12-25 16:39:00,prudente,VENTE,JESUS,0.0003393,5.15,stop-loss (-21%) PnL -1.47$ coût 1.0%
+2026-12-25 16:40:00,prudente,VENTE,CATMAS,0.0001523,4.36,stop-loss (-33%) PnL -2.26$ coût 1.0%
