@@ -9913,3 +9913,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 21:11:59,prudente,VENTE,wobbles,0.0003596,4.29,palier +30% PnL +1.00$ coût 1.0%
 2026-12-25 21:20:00,actuelle,VENTE,GOAT,0.0002791,110.58,trailing-stop PnL +1.10$ coût 1.6%
 2026-12-25 21:20:00,hasard,VENTE,GOAT,0.0002791,72.20,trailing-stop PnL +1.09$ coût 1.4%
+2026-12-25 21:21:01,prudente,VENTE,wobbles,0.0002982,3.56,trailing-stop PnL +0.27$ coût 1.0%
