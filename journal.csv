@@ -9833,3 +9833,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 12:22:31,hasard,VENTE,Ladder,9.012e-05,74.59,stop-loss (-33%) PnL -37.82$ coût 1.7%
 2026-12-25 12:27:31,agressive,VENTE,Grinch,0.0001168,16.48,stop-loss (-41%) PnL -12.00$ coût 1.1%
 2026-12-25 12:54:30,agressive,ACHAT,FKFS,0.000164983708,28.77,score 50 coût 1.2%
+2026-12-25 12:57:31,actuelle,ACHAT,FKFS,0.0001934512545,171.26,score 67 coût 2.2%
+2026-12-25 12:57:31,hasard,ACHAT,FKFS,0.0001926496671,110.47,score 67 coût 1.8%
+2026-12-25 12:59:30,actuelle,VENTE,FKFS,0.0001347,116.87,stop-loss (-30%) PnL -54.38$ coût 2.0%
+2026-12-25 12:59:30,hasard,VENTE,FKFS,0.0001347,75.97,stop-loss (-30%) PnL -34.50$ coût 1.6%
