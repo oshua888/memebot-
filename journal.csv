@@ -9839,3 +9839,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 12:59:30,hasard,VENTE,FKFS,0.0001347,75.97,stop-loss (-30%) PnL -34.50$ coût 1.6%
 2026-12-25 13:11:31,hasard,VENTE,ZECT,0.0003745,72.71,stop-loss (-34%) PnL -38.50$ coût 1.2%
 2026-12-25 13:17:31,prudente,ACHAT,FKFS,0.0001485476569,6.64,score 81 coût 1.1%
+2026-12-25 13:31:30,prudente,VENTE,FKFS,0.0001138,5.04,stop-loss (-23%) PnL -1.61$ coût 1.0%
+2026-12-25 13:33:30,agressive,VENTE,FKFS,8.508e-05,14.66,stop-loss (-48%) PnL -14.10$ coût 1.2%
