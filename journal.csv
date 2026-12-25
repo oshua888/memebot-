@@ -9876,3 +9876,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 18:48:59,actuelle,VENTE,Pumpmas,0.0001297,106.50,stop-loss (-35%) PnL -59.67$ coût 1.9%
 2026-12-25 18:56:59,agressive,VENTE,CATMAS,0.0001972,15.61,stop-loss (-43%) PnL -11.99$ coût 1.1%
 2026-12-25 18:56:59,agressive,ACHAT,JESUS,0.0003970436659,27.01,score 73 coût 1.1%
+2026-12-25 19:03:59,actuelle,VENTE,TAPP,0.0008785,81.00,palier +50% PnL +26.55$ coût 1.2%
+2026-12-25 19:03:59,hasard,VENTE,TAPP,0.0008785,52.29,palier +50% PnL +17.24$ coût 1.2%
