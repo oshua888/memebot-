@@ -9804,3 +9804,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 07:35:45,hasard,ACHAT,SANT,0.0003562304558,112.48,score 61 coût 1.6%
 2026-12-25 07:48:44,prudente,ACHAT,SANT,0.0004253405967,6.65,score 76 coût 1.0%
 2026-12-25 08:52:33,agressive,VENTE,Pilly,0.001486,28.88,palier +200% PnL +19.22$ coût 1.0%
+2026-12-25 09:00:33,hasard,VENTE,Grinch,0.000171,101.19,durée max 12h PnL -15.16$ coût 1.6%
+2026-12-25 09:00:33,hasard,ACHAT,Ladder,0.0001335209838,112.42,score 52 coût 1.8%
