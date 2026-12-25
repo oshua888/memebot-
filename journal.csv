@@ -9920,3 +9920,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 22:27:26,agressive,VENTE,2099,6.864e-05,15.29,stop-loss (-42%) PnL -11.21$ coût 1.2%
 2026-12-25 22:40:28,prudente,ACHAT,TAPP,0.0007612864465,6.59,score 78 coût 1.0%
 2026-12-25 22:59:28,prudente,VENTE,TAPP,0.001016,4.35,palier +30% PnL +1.06$ coût 1.0%
+2026-12-25 23:04:28,prudente,VENTE,TAPP,0.0008506,3.64,trailing-stop PnL +0.35$ coût 1.0%
+2026-12-25 23:05:26,prudente,ACHAT,TAPP,0.0009008812612,6.61,score 75 coût 1.0%
