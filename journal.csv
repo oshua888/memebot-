@@ -9760,3 +9760,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 00:12:23,hasard,VENTE,PLAY,0.000334,98.28,trailing-stop PnL +18.55$ coût 1.5%
 2026-12-25 00:12:23,hasard,ACHAT,SKYNET,0.006448666701,116.72,score 41 coût 1.1%
 2026-12-25 01:24:19,agressive,ACHAT,STACK,8.519225033e-05,30.10,score 59 coût 1.2%
+2026-12-25 02:29:43,actuelle,VENTE,GIRK,0.0003682,249.18,durée max 12h PnL +65.13$ coût 2.3%
+2026-12-25 02:29:43,hasard,VENTE,GIRK,0.0003682,159.36,durée max 12h PnL +42.67$ coût 1.8%
