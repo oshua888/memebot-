@@ -9822,3 +9822,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 11:23:31,hasard,ACHAT,RACCT,0.000182233304,112.35,score 72 coût 1.7%
 2026-12-25 11:53:31,agressive,VENTE,ZECT,0.000651,30.71,palier +200% PnL +20.70$ coût 1.1%
 2026-12-25 11:55:31,agressive,ACHAT,Qavvi,0.0004093280663,29.58,score 50 coût 1.1%
+2026-12-25 12:03:31,prudente,VENTE,RACCT,0.0001344,5.07,stop-loss (-23%) PnL -1.58$ coût 1.0%
+2026-12-25 12:03:31,actuelle,VENTE,SANT,0.0005158,162.37,trailing-stop PnL +47.98$ coût 1.7%
+2026-12-25 12:03:31,hasard,VENTE,SANT,0.0005158,107.54,trailing-stop PnL +32.18$ coût 1.4%
+2026-12-25 12:03:31,hasard,ACHAT,Qavvi,0.000383423798,111.18,score 31 coût 1.5%
