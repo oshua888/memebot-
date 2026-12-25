@@ -9808,3 +9808,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 09:00:33,hasard,ACHAT,Ladder,0.0001335209838,112.42,score 52 coût 1.8%
 2026-12-25 09:16:32,agressive,VENTE,ZECT,0.0004396,20.43,palier +100% PnL +10.57$ coût 1.1%
 2026-12-25 10:07:33,prudente,VENTE,SANT,0.0003401,5.27,stop-loss (-20%) PnL -1.39$ coût 1.0%
+2026-12-25 10:24:33,agressive,VENTE,KEKIUS,0.0001216,17.85,stop-loss (-40%) PnL -12.30$ coût 1.2%
+2026-12-25 10:24:33,agressive,ACHAT,RACCT,0.0001349336507,28.76,score 57 coût 1.2%
