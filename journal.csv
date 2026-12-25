@@ -9878,3 +9878,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-25 18:56:59,agressive,ACHAT,JESUS,0.0003970436659,27.01,score 73 coût 1.1%
 2026-12-25 19:03:59,actuelle,VENTE,TAPP,0.0008785,81.00,palier +50% PnL +26.55$ coût 1.2%
 2026-12-25 19:03:59,hasard,VENTE,TAPP,0.0008785,52.29,palier +50% PnL +17.24$ coût 1.2%
+2026-12-25 19:05:59,hasard,VENTE,Qavvi,0.0002679,76.61,stop-loss (-30%) PnL -34.58$ coût 1.4%
+2026-12-25 19:09:59,agressive,VENTE,ZECT,0.000264,17.15,stop-loss (-40%) PnL -11.85$ coût 1.1%
+2026-12-25 19:09:59,agressive,ACHAT,TAPP,0.0008501906273,27.02,score 65 coût 1.1%
