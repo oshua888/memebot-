@@ -4483,3 +4483,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-26 04:13,2026-12-26 04:38,hasard,JellyStocks,boost+profil,stop-loss (-32%),0.41,-32.76,71,65503,12.16,2.9,4.249,0.63,3.45,20.59,1429,1
 2026-12-26 03:22,2026-12-26 05:04,agressive,JellyStocks,boost+profil,stop-loss (-89%),1.7,-88.95,53,54159,10.23,2.0,5.192,0.605,-15.87,-15.66,964,1
 2026-12-26 04:46,2026-12-26 05:04,agressive,PEPE++,profil,stop-loss (-41%),0.3,-41.67,54,27770,3.44,4.6,1.536,0.545,-7.97,9.84,110,0
+2026-12-26 08:41,2026-12-26 08:47,prudente,ARRAKEEN,profil,trailing-stop,0.1,37.37,76,40587,9.57,4.6,11.64,0.749,16.9,38.73,404,0
