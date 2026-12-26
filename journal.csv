@@ -9993,3 +9993,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 11:02:22,actuelle,VENTE,Freenet,0.0003877,116.76,palier +100% PnL +62.23$ coût 1.5%
 2026-12-26 11:02:22,agressive,VENTE,Freenet,0.0003877,17.85,palier +100% PnL +9.63$ coût 1.1%
 2026-12-26 11:02:22,hasard,VENTE,Freenet,0.0003877,76.60,palier +100% PnL +41.03$ coût 1.3%
+2026-12-26 11:10:22,actuelle,VENTE,Freenet,0.0002238,67.49,trailing-stop PnL +12.96$ coût 1.4%
+2026-12-26 11:10:22,agressive,VENTE,Freenet,0.0002238,20.91,trailing-stop PnL +4.22$ coût 1.1%
+2026-12-26 11:10:22,hasard,VENTE,Freenet,0.0002238,44.26,trailing-stop PnL +8.68$ coût 1.3%
+2026-12-26 11:10:22,hasard,ACHAT,Freenet,0.0002274523918,107.48,score 45 coût 1.6%
