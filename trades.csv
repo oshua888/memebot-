@@ -4463,3 +4463,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-25 22:40,2026-12-25 23:04,prudente,TAPP,tendance,trailing-stop,0.4,21.36,78,66031,11.39,6.0,2.008,0.578,10.2,9.37,2411,0
 2026-12-25 23:05,2026-12-26 00:18,prudente,TAPP,tendance,trailing-stop,1.22,25.26,75,72161,12.34,6.4,2.353,0.55,-9.11,12.83,627,0
 2026-12-26 01:00,2026-12-26 01:03,hasard,STUPIDINU,profil,stop-loss (-99%),0.05,-98.98,25,876898,1.92,2.8,0.008,0.622,11591,7103,6515,0
+2026-12-25 20:23,2026-12-26 01:07,agressive,GOAT,profil,stop-loss (-46%),4.72,-46.58,64,36856,7.23,2.0,10.774,0.58,-2.87,17.42,950,0
