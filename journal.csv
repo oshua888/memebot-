@@ -10026,3 +10026,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 15:41:48,agressive,ACHAT,Pyon,0.0001383283348,24.76,score 60 coût 1.2%
 2026-12-26 15:47:48,prudente,ACHAT,Pyon,0.0001515721036,6.55,score 75 coût 1.0%
 2026-12-26 16:14:46,hasard,VENTE,ZECT,6.187e-05,69.76,stop-loss (-34%) PnL -37.12$ coût 1.6%
+2026-12-26 16:30:46,prudente,VENTE,ARRAKEEN,0.002264,4.30,palier +30% PnL +1.02$ coût 1.0%
+2026-12-26 16:31:46,prudente,VENTE,ARRAKEEN,0.002803,2.66,palier +60% PnL +1.02$ coût 1.0%
+2026-12-26 16:31:46,actuelle,VENTE,ARRAKEEN,0.002803,86.90,palier +50% PnL +33.71$ coût 1.2%
+2026-12-26 16:31:46,hasard,VENTE,ARRAKEEN,0.002803,56.51,palier +50% PnL +21.98$ coût 1.1%
