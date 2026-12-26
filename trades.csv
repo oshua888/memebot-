@@ -4488,3 +4488,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-26 08:40,2026-12-26 08:57,hasard,ARRAKEEN,profil,trailing-stop,0.28,85.67,61,40639,9.67,4.6,9.816,0.751,39.86,40.29,409,0
 2026-12-26 08:41,2026-12-26 09:34,actuelle,GOAT,tendance,trailing-stop,0.88,26.87,62,30418,5.43,14.3,1.054,0.566,1.23,20.27,2.28,0
 2026-12-26 08:21,2026-12-26 09:56,hasard,FlyTrader,profil,trailing-stop,1.57,80.52,30,26723,5.63,2.9,3.035,0.547,33.28,132,498,0
+2026-12-26 09:56,2026-12-26 10:20,hasard,FlyTrader,profil,stop-loss (-34%),0.4,-35.02,47,38592,7.65,4.5,7.476,0.566,-12.52,121,1072,0
