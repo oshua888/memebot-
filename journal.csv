@@ -9958,3 +9958,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 05:04:56,agressive,VENTE,PEPE++,5.696e-05,14.55,stop-loss (-41%) PnL -10.40$ coût 1.1%
 2026-12-26 06:50:56,agressive,ACHAT,SOLC,0.001381275793,23.73,score 53 coût 1.0%
 2026-12-26 08:21:57,hasard,ACHAT,FlyTrader,0.0001531678796,103.24,score 30 coût 1.8%
+2026-12-26 08:40:22,actuelle,ACHAT,ARRAKEEN,0.0003999350173,160.63,score 61 coût 1.8%
+2026-12-26 08:40:22,agressive,ACHAT,ARRAKEEN,0.0003972914216,23.91,score 61 coût 1.1%
+2026-12-26 08:40:22,hasard,ACHAT,ARRAKEEN,0.0003988138423,102.65,score 61 coût 1.5%
+2026-12-26 08:41:22,prudente,ACHAT,ARRAKEEN,0.0003925111718,6.59,score 76 coût 1.0%
+2026-12-26 08:41:22,actuelle,ACHAT,GOAT,0.0001689013731,160.48,score 62 coût 2.1%
