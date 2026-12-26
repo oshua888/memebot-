@@ -9949,3 +9949,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 04:26:01,agressive,VENTE,Qavvi,0.0002446,17.48,stop-loss (-40%) PnL -12.10$ coût 1.1%
 2026-12-26 04:30:03,agressive,VENTE,CLANKER,0.000143,24.76,durée max 24h PnL -4.68$ coût 1.2%
 2026-12-26 04:32:07,agressive,VENTE,Scanny,8.183e-05,14.57,stop-loss (-41%) PnL -10.51$ coût 1.2%
+2026-12-26 04:37:04,prudente,VENTE,JellyStocks,0.000614,4.99,stop-loss (-24%) PnL -1.62$ coût 1.0%
+2026-12-26 04:38:04,actuelle,VENTE,JellyStocks,0.0005496,108.64,stop-loss (-32%) PnL -53.44$ coût 1.4%
+2026-12-26 04:38:04,hasard,VENTE,JellyStocks,0.0005496,70.37,stop-loss (-32%) PnL -34.28$ coût 1.3%
