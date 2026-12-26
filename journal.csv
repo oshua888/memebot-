@@ -10009,3 +10009,12 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 13:47:24,actuelle,ACHAT,WLCCC,0.0002392153782,163.22,score 70 coût 2.1%
 2026-12-26 13:47:24,agressive,ACHAT,WLCCC,0.0002371313112,25.58,score 70 coût 1.2%
 2026-12-26 13:47:24,hasard,ACHAT,WLCCC,0.0002383527907,106.25,score 70 coût 1.7%
+2026-12-26 15:13:48,prudente,VENTE,FlyTrader,0.0001336,4.31,stop-loss (-34%) PnL -2.30$ coût 1.0%
+2026-12-26 15:13:48,prudente,VENTE,WLCCC,9.074e-05,2.51,stop-loss (-62%) PnL -4.10$ coût 1.0%
+2026-12-26 15:13:48,actuelle,VENTE,WLCCC,9.074e-05,60.89,stop-loss (-62%) PnL -102.33$ coût 1.6%
+2026-12-26 15:13:48,actuelle,ACHAT,ARRAKEEN,0.001695846636,161.17,score 66 coût 1.4%
+2026-12-26 15:13:48,agressive,VENTE,WLCCC,9.074e-05,9.68,stop-loss (-62%) PnL -15.90$ coût 1.1%
+2026-12-26 15:13:48,hasard,VENTE,GOAT,0.0001316,77.03,durée max 12h PnL -27.82$ coût 1.6%
+2026-12-26 15:13:48,hasard,VENTE,WLCCC,9.074e-05,39.87,stop-loss (-62%) PnL -66.38$ coût 1.4%
+2026-12-26 15:13:48,hasard,ACHAT,ARRAKEEN,0.001693700344,104.62,score 66 coût 1.2%
+2026-12-26 15:15:47,prudente,ACHAT,ARRAKEEN,0.001708159721,6.55,score 72 coût 1.0%
