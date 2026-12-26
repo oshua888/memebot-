@@ -10037,3 +10037,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 16:36:46,actuelle,ACHAT,ARRAKEEN,0.002387845453,162.45,score 81 coût 1.3%
 2026-12-26 16:36:46,hasard,VENTE,ARRAKEEN,0.002357,96.39,trailing-stop PnL +26.29$ coût 1.2%
 2026-12-26 16:36:46,hasard,ACHAT,ARRAKEEN,0.002385280624,105.18,score 81 coût 1.2%
+2026-12-26 16:44:47,agressive,VENTE,ARRAKEEN,0.002031,21.41,trailing-stop PnL +4.83$ coût 1.0%
+2026-12-26 16:44:47,agressive,ACHAT,ARRAKEEN,0.002052347922,24.97,score 87 coût 1.1%
+2026-12-26 16:47:46,prudente,VENTE,Pyon,0.0001186,5.07,stop-loss (-22%) PnL -1.48$ coût 1.0%

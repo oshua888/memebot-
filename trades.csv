@@ -4509,3 +4509,5 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-26 15:15,2026-12-26 16:36,prudente,ARRAKEEN,tendance,trailing-stop,1.35,40.36,72,88725,19.06,11.2,1.051,0.802,-1.65,3.04,44.07,0
 2026-12-26 15:13,2026-12-26 16:36,actuelle,ARRAKEEN,tendance,trailing-stop,1.38,45.84,66,88165,18.98,11.2,1.133,0.801,0.56,-11.9,47.96,0
 2026-12-26 15:13,2026-12-26 16:36,hasard,ARRAKEEN,tendance,trailing-stop,1.38,46.15,66,88165,18.98,11.2,1.133,0.801,0.56,-11.9,47.96,0
+2026-12-26 15:29,2026-12-26 16:44,agressive,ARRAKEEN,tendance,trailing-stop,1.25,52.61,62,84648,18.19,11.4,0.857,0.766,-2.73,-5.63,10.19,0
+2026-12-26 15:47,2026-12-26 16:47,prudente,Pyon,boost,stop-loss (-22%),1.0,-22.57,75,27241,5.5,14.5,2.228,0.583,8.77,10.22,185,1
