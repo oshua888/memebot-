@@ -10005,3 +10005,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-26 13:12:23,hasard,ACHAT,ZECT,9.328204359e-05,106.88,score 40 coût 1.7%
 2026-12-26 13:31:23,prudente,ACHAT,FlyTrader,0.0002027888661,6.62,score 70 coût 1.0%
 2026-12-26 13:35:23,actuelle,VENTE,GOAT,0.0001497,112.62,stop-loss (-30%) PnL -51.60$ coût 1.8%
+2026-12-26 13:47:24,prudente,ACHAT,WLCCC,0.0002368440446,6.61,score 70 coût 1.0%
+2026-12-26 13:47:24,actuelle,ACHAT,WLCCC,0.0002392153782,163.22,score 70 coût 2.1%
+2026-12-26 13:47:24,agressive,ACHAT,WLCCC,0.0002371313112,25.58,score 70 coût 1.2%
+2026-12-26 13:47:24,hasard,ACHAT,WLCCC,0.0002383527907,106.25,score 70 coût 1.7%
