@@ -6937,3 +6937,76 @@ agressive      747.08$   -25.3%   -260.62$17481618.02$  266/720     5
 hasard        5020.19$  +402.0%  +3972.56$12428065.23$  636/1043     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 301 — 2026-12-27 22:59:27 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  7 retenus / 75 ; rejets : liquidité faible ×54, volume faible ×33, trop récent ×23, trop ancien ×16, FDV/liquidité trop élevé ×2
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       652.65$   -34.7%   -347.35$  115.10$  601/475     0
+actuelle      7982.71$  +698.3%  +6836.97$12593517.97$  548/868     4
+agressive      751.09$   -24.9%   -260.62$17481618.02$  266/720     5
+hasard        5039.74$  +404.0%  +3972.56$12428065.23$  636/1043     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 302 — 2026-12-27 23:00:27 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  80 tokens trouvés, analyse en cours…
+  7 retenus / 78 ; rejets : liquidité faible ×56, volume faible ×34, trop récent ×24, trop ancien ×16, FDV/liquidité trop élevé ×4
+  [actuelle] VENTE RUSHPAD @ 0.0008671$ — 107.03$ palier +100% PnL +54.75$ coût 1.3%
+  [actuelle] VENTE MEOWZILLA @ 0.001112$ — 78.66$ palier +50% PnL +27.07$ coût 1.2%
+  [agressive] VENTE RUSHPAD @ 0.0008671$ — 14.93$ palier +100% PnL +7.69$ coût 1.0%
+  [hasard] VENTE RUSHPAD @ 0.0008671$ — 67.45$ palier +100% PnL +34.61$ coût 1.2%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       652.65$   -34.7%   -347.35$  115.10$  601/475     0
+actuelle      8014.02$  +701.4%  +6918.79$12593520.33$  550/868     4
+agressive      754.93$   -24.5%   -252.93$17481618.17$  267/720     5
+hasard        5056.14$  +405.6%  +4007.18$12428066.03$  637/1043     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 303 — 2026-12-27 23:01:27 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 76 ; rejets : liquidité faible ×55, volume faible ×33, trop récent ×23, trop ancien ×16, FDV/liquidité trop élevé ×3
+  [actuelle] VENTE MEOWZILLA @ 0.0008253$ — 118.32$ trailing-stop PnL +13.59$ coût 1.4%
+  [actuelle] ACHAT MEOWZILLA @ 0.00083786172$ — 159.53$ score 63 coût 1.5%
+  [hasard] VENTE MEOWZILLA @ 0.0008253$ — 81.12$ trailing-stop PnL +15.42$ coût 1.3%
+  [hasard] ACHAT MEOWZILLA @ 0.00083627053$ — 100.62$ score 63 coût 1.3%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       652.65$   -34.7%   -347.35$  115.10$  601/475     0
+actuelle      7971.71$  +697.2%  +6932.38$12593524.39$  551/868     4
+agressive      755.77$   -24.4%   -252.93$17481618.17$  267/720     5
+hasard        5028.18$  +402.8%  +4022.60$12428068.40$  638/1043     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 304 — 2026-12-27 23:02:27 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  79 tokens trouvés, analyse en cours…
+  7 retenus / 72 ; rejets : liquidité faible ×50, volume faible ×28, trop récent ×19, trop ancien ×16, FDV/liquidité trop élevé ×4
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       652.65$   -34.7%   -347.35$  115.10$  601/475     0
+actuelle      7966.21$  +696.6%  +6932.38$12593524.39$  551/868     4
+agressive      750.52$   -24.9%   -252.93$17481618.17$  267/720     5
+hasard        5024.51$  +402.5%  +4022.60$12428068.40$  638/1043     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 305 — 2026-12-27 23:03:27 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  81 tokens trouvés, analyse en cours…
+  7 retenus / 76 ; rejets : liquidité faible ×53, volume faible ×32, trop récent ×23, trop ancien ×16, FDV/liquidité trop élevé ×4
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       652.65$   -34.7%   -347.35$  115.10$  601/475     0
+actuelle      7965.52$  +696.6%  +6932.38$12593524.39$  551/868     4
+agressive      751.84$   -24.8%   -252.93$17481618.17$  267/720     5
+hasard        5025.20$  +402.5%  +4022.60$12428068.40$  638/1043     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
