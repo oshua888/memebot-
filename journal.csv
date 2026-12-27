@@ -10146,3 +10146,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 19:19:34,agressive,ACHAT,clark,0.0001778435854,22.69,score 51 coût 1.2%
 2026-12-27 19:19:34,hasard,ACHAT,PERC,0.0001117097367,99.70,score 47 coût 1.6%
 2026-12-27 19:20:34,hasard,ACHAT,clark,0.0001716109823,99.52,score 52 coût 1.7%
+2026-12-27 19:28:33,agressive,VENTE,PERC,7.196e-05,12.54,stop-loss (-44%) PnL -10.23$ coût 1.1%
+2026-12-27 19:28:33,hasard,VENTE,PERC,7.196e-05,63.32,stop-loss (-36%) PnL -36.38$ coût 1.4%
