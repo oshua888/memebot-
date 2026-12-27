@@ -10094,3 +10094,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 06:51:08,agressive,VENTE,SOLC,0.001185,20.14,durée max 24h PnL -3.58$ coût 1.0%
 2026-12-27 06:52:08,prudente,ACHAT,BUNKER,0.0002878565165,6.48,score 76 coût 1.0%
 2026-12-27 06:53:09,hasard,ACHAT,SKYNET,0.004011075685,99.93,score 19 coût 1.1%
+2026-12-27 07:05:08,prudente,VENTE,BUNKER,0.0003827,4.27,palier +30% PnL +1.02$ coût 1.0%
