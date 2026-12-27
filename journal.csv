@@ -10066,3 +10066,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 01:56:08,hasard,ACHAT,$1PILLY,0.001165761802,102.00,score 57 coût 1.3%
 2026-12-27 01:59:08,prudente,ACHAT,$1PILLY,0.001071810133,6.54,score 72 coût 1.0%
 2026-12-27 01:59:08,actuelle,ACHAT,$1PILLY,0.00107650517,159.90,score 72 coût 1.5%
+2026-12-27 02:17:08,prudente,VENTE,$1PILLY,0.0007581,4.58,stop-loss (-29%) PnL -1.96$ coût 1.0%
+2026-12-27 02:17:08,hasard,VENTE,$1PILLY,0.0007581,65.51,stop-loss (-35%) PnL -36.48$ coût 1.2%
+2026-12-27 02:18:08,actuelle,VENTE,$1PILLY,0.0006055,88.73,stop-loss (-44%) PnL -71.17$ coût 1.3%
+2026-12-27 02:18:08,agressive,VENTE,$1PILLY,0.0006055,12.09,stop-loss (-48%) PnL -11.46$ coût 1.0%
