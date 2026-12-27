@@ -10143,3 +10143,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 18:41:32,hasard,VENTE,minecat,0.0001326,68.04,stop-loss (-31%) PnL -32.41$ coût 1.5%
 2026-12-27 18:53:31,agressive,VENTE,minecat,9.734e-05,11.54,stop-loss (-49%) PnL -11.48$ coût 1.1%
 2026-12-27 19:16:33,agressive,ACHAT,PERC,0.0001292322418,22.77,score 55 coût 1.1%
+2026-12-27 19:19:34,agressive,ACHAT,clark,0.0001778435854,22.69,score 51 coût 1.2%
+2026-12-27 19:19:34,hasard,ACHAT,PERC,0.0001117097367,99.70,score 47 coût 1.6%
+2026-12-27 19:20:34,hasard,ACHAT,clark,0.0001716109823,99.52,score 52 coût 1.7%
