@@ -4543,3 +4543,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-27 10:25,2026-12-27 11:23,prudente,Hedwig,tendance,trailing-stop,0.97,42.25,71,35958,7.56,6.4,1.719,0.565,17.36,37.14,156,0
 2026-12-27 07:31,2026-12-27 12:41,actuelle,Hedwig,profil,trailing-stop,5.16,79.0,60,28599,6.28,3.5,4.926,0.551,-3.53,10.48,645,0
 2026-12-27 07:16,2026-12-27 12:41,hasard,Hedwig,profil,trailing-stop,5.41,72.7,59,29697,6.52,3.2,4.798,0.54,-2.1,8.21,704,0
+2026-12-27 11:23,2026-12-27 14:44,prudente,Hedwig,tendance,trailing-stop,3.35,46.44,73,44198,9.03,7.4,5.303,0.55,-12.88,55.5,164,0
