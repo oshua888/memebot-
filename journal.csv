@@ -10101,3 +10101,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 11:21:35,hasard,VENTE,TESTNET,8.71e-05,57.52,stop-loss (-42%) PnL -42.86$ coût 1.6%
 2026-12-27 11:23:35,prudente,VENTE,Hedwig,0.0003989,2.33,trailing-stop PnL +0.71$ coût 1.0%
 2026-12-27 11:23:35,prudente,ACHAT,Hedwig,0.0004030065522,6.51,score 73 coût 1.0%
+2026-12-27 12:41:18,actuelle,VENTE,Hedwig,0.0003406,95.66,trailing-stop PnL +43.39$ coût 1.5%
+2026-12-27 12:41:18,hasard,VENTE,Hedwig,0.0003406,57.44,trailing-stop PnL +23.80$ coût 1.3%
