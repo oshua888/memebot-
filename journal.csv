@@ -10089,3 +10089,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 07:25:36,hasard,VENTE,BUNKER,0.0002423,60.64,stop-loss (-39%) PnL -39.77$ coût 1.4%
 2026-12-27 07:31:36,actuelle,ACHAT,Hedwig,0.0001833556127,156.02,score 60 coût 2.1%
 2026-12-27 07:33:36,agressive,VENTE,BUNKER,0.0001984,11.42,stop-loss (-50%) PnL -11.51$ coût 1.1%
+2026-12-27 10:25:35,prudente,ACHAT,Hedwig,0.0002746160378,6.49,score 71 coût 1.0%
+2026-12-27 10:26:36,actuelle,VENTE,Hedwig,0.0002772,76.73,palier +50% PnL +25.24$ coût 1.4%
+2026-12-27 10:26:36,hasard,ACHAT,TESTNET,0.0001495450494,100.38,score 43 coût 1.8%
+2026-12-27 10:27:35,hasard,VENTE,Hedwig,0.0002971,49.37,palier +50% PnL +16.22$ coût 1.3%
