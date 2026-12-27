@@ -10085,3 +10085,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-27 06:02:08,hasard,ACHAT,Hedwig,0.0001824745355,100.31,score 62 coût 1.7%
 2026-12-27 06:08:08,prudente,VENTE,Rogalik,0.0002193,4.53,stop-loss (-30%) PnL -1.97$ coût 1.0%
 2026-12-27 06:08:08,actuelle,VENTE,Rogalik,0.0002193,107.90,stop-loss (-30%) PnL -49.22$ coût 1.7%
+2026-12-27 06:16:08,agressive,VENTE,Rogalik,0.0001919,13.28,stop-loss (-41%) PnL -9.63$ coût 1.1%
+2026-12-27 06:16:08,hasard,VENTE,Rogalik,0.0001919,60.68,stop-loss (-39%) PnL -39.73$ coût 1.4%
