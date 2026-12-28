@@ -10193,3 +10193,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 07:14:37,hasard,VENTE,TAPP,0.0001054,65.75,stop-loss (-33%) PnL -34.03$ coût 1.5%
 2026-12-28 07:14:37,hasard,ACHAT,2027,0.0008036997845,99.50,score 53 coût 1.3%
 2026-12-28 07:22:36,prudente,ACHAT,RUSHMINE,0.0005900916537,6.53,score 73 coût 1.0%
+2026-12-28 07:43:37,actuelle,VENTE,2027,0.0005551,101.33,trailing-stop PnL +48.42$ coût 1.4%
+2026-12-28 07:43:37,hasard,VENTE,2027,0.0005551,67.86,stop-loss (-31%) PnL -31.65$ coût 1.3%
+2026-12-28 07:44:36,actuelle,ACHAT,2027,0.0006505224091,160.80,score 67 coût 1.6%
