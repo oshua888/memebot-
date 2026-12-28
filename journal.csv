@@ -10208,8 +10208,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 08:52:37,hasard,VENTE,BONNIE,0.00085,67.85,stop-loss (-31%) PnL -31.99$ coût 1.2%
 2026-12-28 10:00:36,prudente,ACHAT,2027,0.0003060299298,6.50,score 73 coût 1.0%
 2026-12-28 10:08:37,prudente,VENTE,RUSHMINE,0.000498,4.90,stop-loss (-24%) PnL -1.64$ coût 1.0%
-2026-12-28 10:15:36,prudente,VENTE,2027,0.0004215,4.43,palier +30% PnL +1.18$ coût 1.0%
-2026-12-28 10:18:36,actuelle,VENTE,RUSHMINE,0.0003466,96.14,stop-loss (-38%) PnL -61.56$ coût 1.5%
-2026-12-28 10:18:36,hasard,VENTE,RUSHMINE,0.0003466,58.15,stop-loss (-41%) PnL -41.38$ coût 1.3%
-2026-12-28 10:24:36,agressive,VENTE,RUSHMINE,0.0003372,13.10,stop-loss (-41%) PnL -9.17$ coût 1.1%
-2026-12-28 10:24:36,agressive,ACHAT,BONNIE,0.0009845865618,21.95,score 66 coût 1.1%
+2026-12-28 10:34:08,actuelle,VENTE,RUSHMINE,0.0003486,96.69,stop-loss (-38%) PnL -61.01$ coût 1.5%
+2026-12-28 10:34:08,hasard,VENTE,RUSHMINE,0.0003486,58.48,stop-loss (-40%) PnL -41.05$ coût 1.3%
