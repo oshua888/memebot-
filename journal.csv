@@ -10196,3 +10196,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 04:39:05,hasard,ACHAT,PCT,0.0002800690156,98.29,score 48 coût 1.5%
 2026-12-28 04:50:06,actuelle,VENTE,PCT,0.0002259,115.61,trailing-stop PnL +10.94$ coût 1.7%
 2026-12-28 04:50:06,actuelle,ACHAT,PCT,0.0002302065453,157.08,score 61 coût 1.9%
+2026-12-28 04:56:06,hasard,VENTE,Pilly,0.001025,112.53,durée max 12h PnL +11.37$ coût 1.2%
+2026-12-28 04:57:05,hasard,ACHAT,SOLC,0.000737608777,98.29,score 19 coût 1.3%

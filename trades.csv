@@ -4575,3 +4575,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-28 03:02,2026-12-28 04:32,prudente,CLAVICULAR,boost+profil,stop-loss (-21%),1.5,-21.45,74,69982,15.68,2.0,5.904,0.655,24.7,24.09,1508,1
 2026-12-27 16:38,2026-12-28 04:39,hasard,BABYZOGE,boost,durée max 12h,12.01,6.2,41,25872,3.76,15.7,0.173,0.62,26.1,52.78,34.44,1
 2026-12-28 04:18,2026-12-28 04:50,actuelle,PCT,profil+tendance,trailing-stop,0.53,23.13,64,32117,6.14,3.2,3.062,0.584,-0.39,5.76,694,0
+2026-12-27 16:55,2026-12-28 04:56,hasard,Pilly,tendance,durée max 12h,12.01,11.24,18,124524,7.22,137.0,0.075,0.481,0.82,-1.3,-4.59,0
