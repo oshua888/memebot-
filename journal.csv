@@ -10268,3 +10268,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 23:35:15,agressive,ACHAT,warcoin,0.001701666949,21.67,score 62 coût 1.0%
 2026-12-28 23:35:15,hasard,ACHAT,warcoin,0.001704608317,98.73,score 62 coût 1.2%
 2026-12-28 23:37:15,prudente,ACHAT,warcoin,0.001433417082,6.48,score 76 coût 1.0%
+2026-12-28 23:38:15,prudente,VENTE,warcoin,0.001108,4.96,stop-loss (-23%) PnL -1.52$ coût 1.0%
+2026-12-28 23:38:15,actuelle,VENTE,warcoin,0.001108,100.58,stop-loss (-35%) PnL -56.38$ coût 1.3%
+2026-12-28 23:38:15,hasard,VENTE,warcoin,0.001108,63.42,stop-loss (-35%) PnL -35.31$ coût 1.2%
