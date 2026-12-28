@@ -10164,3 +10164,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 00:23:05,prudente,VENTE,MEOWZILLA,0.001211,4.37,palier +30% PnL +1.11$ coût 1.0%
 2026-12-28 00:28:05,prudente,ACHAT,PERC,0.0001596432956,6.55,score 75 coût 1.0%
 2026-12-28 00:39:04,prudente,VENTE,MEOWZILLA,0.001078,3.89,trailing-stop PnL +0.63$ coût 1.0%
+2026-12-28 00:48:04,hasard,VENTE,E,0.0008485,74.48,durée max 12h PnL -25.80$ coût 1.2%
+2026-12-28 00:50:05,actuelle,VENTE,MEOWZILLA,0.00136,76.88,palier +50% PnL +25.50$ coût 1.2%
+2026-12-28 00:50:05,hasard,VENTE,MEOWZILLA,0.00136,48.65,palier +50% PnL +16.22$ coût 1.1%
