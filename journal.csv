@@ -10190,3 +10190,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 04:00:04,prudente,VENTE,BONNIE,0.001229,4.25,trailing-stop PnL +2.62$ coût 1.0%
 2026-12-28 04:00:04,prudente,ACHAT,BONNIE,0.00124150815,6.57,score 71 coût 1.0%
 2026-12-28 04:18:05,actuelle,ACHAT,PCT,0.0002010904982,156.23,score 64 coût 2.0%
+2026-12-28 04:32:05,prudente,VENTE,CLAVICULAR,0.0008794,5.12,stop-loss (-21%) PnL -1.40$ coût 1.0%
+2026-12-28 04:32:05,actuelle,VENTE,PCT,0.0003036,76.76,palier +50% PnL +25.20$ coût 1.4%
