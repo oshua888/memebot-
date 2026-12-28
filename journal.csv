@@ -10252,3 +10252,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 21:41:14,agressive,VENTE,2027,0.0009286,14.43,palier +100% PnL +7.28$ coût 1.0%
 2026-12-28 21:52:14,hasard,VENTE,Hedwig,7.459e-05,64.07,stop-loss (-35%) PnL -35.59$ coût 1.6%
 2026-12-28 22:01:15,prudente,ACHAT,Max,0.0003991610657,6.50,score 78 coût 1.0%
+2026-12-28 22:16:15,agressive,VENTE,2027,0.0006269,19.77,trailing-stop PnL +5.26$ coût 1.1%
+2026-12-28 22:16:15,agressive,ACHAT,2027,0.0006336174556,21.61,score 56 coût 1.1%
