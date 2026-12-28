@@ -10214,3 +10214,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 10:50:08,prudente,VENTE,2027,0.0005006,2.63,palier +60% PnL +1.01$ coût 1.0%
 2026-12-28 10:51:08,agressive,VENTE,RUSHMINE,0.0003378,13.12,stop-loss (-40%) PnL -9.15$ coût 1.1%
 2026-12-28 10:51:08,agressive,ACHAT,BONNIE,0.0009299327252,22.11,score 67 coût 1.1%
+2026-12-28 11:05:08,prudente,VENTE,2027,0.0004592,2.41,trailing-stop PnL +0.79$ coût 1.0%
+2026-12-28 11:05:08,prudente,ACHAT,2027,0.0004639148917,6.52,score 72 coût 1.0%
+2026-12-28 11:07:08,hasard,VENTE,PCT,0.0001918,50.57,palier +50% PnL +17.74$ coût 1.3%
