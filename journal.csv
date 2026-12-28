@@ -10179,3 +10179,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-28 05:13:38,hasard,VENTE,MEOWZILLA,0.001289,46.81,trailing-stop PnL +13.88$ coût 1.1%
 2026-12-28 05:13:38,hasard,ACHAT,SOLC,0.0007494686846,99.87,score 30 coût 1.3%
 2026-12-28 05:14:37,hasard,ACHAT,TAPP,0.000157532146,99.78,score 27 coût 1.6%
+2026-12-28 05:18:37,agressive,VENTE,MEOWZILLA,0.0009398,15.33,trailing-stop PnL +0.59$ coût 1.0%
+2026-12-28 05:18:37,agressive,ACHAT,RUSHMINE,0.0005672148413,22.27,score 59 coût 1.1%
