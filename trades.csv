@@ -4610,3 +4610,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-28 23:37,2026-12-28 23:38,prudente,warcoin,boost,stop-loss (-23%),0.02,-23.49,76,80955,17.44,2.0,4.374,0.666,-2.19,7.36,1992,1
 2026-12-28 23:35,2026-12-28 23:38,actuelle,warcoin,boost+profil,stop-loss (-35%),0.05,-35.92,62,88244,18.98,2.0,4.111,0.672,25.98,31.12,2382,1
 2026-12-28 23:35,2026-12-28 23:38,hasard,warcoin,boost+profil,stop-loss (-35%),0.05,-35.77,62,88244,18.98,2.0,4.111,0.672,25.98,31.12,2382,1
+2026-12-28 23:35,2026-12-28 23:48,agressive,warcoin,boost+profil,stop-loss (-42%),0.22,-42.68,62,88244,18.98,2.0,4.111,0.672,25.98,31.12,2382,1
