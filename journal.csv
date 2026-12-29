@@ -10299,3 +10299,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 04:43:43,agressive,VENTE,2027,0.001973,22.30,palier +200% PnL +15.07$ coût 1.0%
 2026-12-29 04:50:43,actuelle,ACHAT,TERREVA,0.0002586383494,152.22,score 66 coût 1.9%
 2026-12-29 04:58:43,prudente,VENTE,WOJAK27,0.0001857,5.09,stop-loss (-20%) PnL -1.37$ coût 1.0%
+2026-12-29 05:01:42,actuelle,VENTE,WOJAK27,0.0001471,93.70,stop-loss (-37%) PnL -58.92$ coût 1.8%
+2026-12-29 05:01:42,hasard,VENTE,WOJAK27,0.0001471,59.31,stop-loss (-37%) PnL -36.68$ coût 1.5%
