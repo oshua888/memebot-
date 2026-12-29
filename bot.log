@@ -5456,3 +5456,72 @@ agressive      720.66$   -27.9%   -277.13$17481624.65$  276/729     5
 hasard        4820.24$  +382.0%  +3863.67$12428132.46$  655/1060     4
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 186 — 2026-12-29 07:01:35 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  75 tokens trouvés, analyse en cours…
+  10 retenus / 72 ; rejets : liquidité faible ×44, volume faible ×31, trop récent ×19, trop ancien ×15, FDV/liquidité trop élevé ×4, RugCheck: Large Amount of LP Unlocked ×1, RugCheck: Single holder ownership ×1, RugCheck: Low Liquidity ×1, RugCheck: liquidité non verrouillée ×1, RugCheck: top 10 détient 66% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       644.99$   -35.5%   -355.01$  116.88$  610/486     0
+actuelle      7523.54$  +652.4%  +6566.94$12593596.73$  559/882     2
+agressive      719.56$   -28.0%   -277.13$17481624.65$  276/729     5
+hasard        4812.90$  +381.3%  +3863.67$12428132.46$  655/1060     4
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 187 — 2026-12-29 07:02:35 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  9 retenus / 69 ; rejets : liquidité faible ×44, volume faible ×30, trop récent ×18, trop ancien ×15, RugCheck: Large Amount of LP Unlocked ×1, RugCheck: Single holder ownership ×1, RugCheck: Low Liquidity ×1, RugCheck: liquidité non verrouillée ×1, RugCheck: top 10 détient 66% ×1, FDV/liquidité trop élevé ×1
+  [actuelle] VENTE MEOWZILLA @ 0.002742$ — 88.73$ stop-loss (-41%) PnL -62.84$ coût 1.2%
+  [hasard] VENTE MEOWZILLA @ 0.002742$ — 56.89$ stop-loss (-41%) PnL -40.17$ coût 1.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       644.99$   -35.5%   -355.01$  116.88$  610/486     0
+actuelle      7507.33$  +650.7%  +6504.10$12593597.76$  559/883     1
+agressive      713.65$   -28.6%   -277.13$17481624.65$  276/729     5
+hasard        4798.92$  +379.9%  +3823.50$12428133.09$  655/1061     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 188 — 2026-12-29 07:03:35 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  75 tokens trouvés, analyse en cours…
+  10 retenus / 62 ; rejets : liquidité faible ×36, volume faible ×23, trop ancien ×15, trop récent ×11, RugCheck: Large Amount of LP Unlocked ×1, RugCheck: Single holder ownership ×1, RugCheck: Low Liquidity ×1, RugCheck: liquidité non verrouillée ×1, RugCheck: top 10 détient 66% ×1, FDV/liquidité trop élevé ×1
+  [agressive] VENTE MEOWZILLA @ 0.002156$ — 12.42$ stop-loss (-42%) PnL -9.21$ coût 1.0%
+  [agressive] ACHAT SI @ 0.00032114242$ — 21.36$ score 61 coût 1.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       644.99$   -35.5%   -355.01$  116.88$  610/486     0
+actuelle      7505.72$  +650.6%  +6504.10$12593597.76$  559/883     1
+agressive      711.40$   -28.9%   -286.34$17481625.02$  276/730     5
+hasard        4798.99$  +379.9%  +3823.50$12428133.09$  655/1061     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 189 — 2026-12-29 07:04:35 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  8 retenus / 62 ; rejets : liquidité faible ×37, volume faible ×22, trop ancien ×15, trop récent ×10, FDV/liquidité trop élevé ×2, RugCheck: Large Amount of LP Unlocked ×1, RugCheck: Single holder ownership ×1, RugCheck: Low Liquidity ×1, RugCheck: liquidité non verrouillée ×1, RugCheck: top 10 détient 66% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       644.99$   -35.5%   -355.01$  116.88$  610/486     0
+actuelle      7505.39$  +650.5%  +6504.10$12593597.76$  559/883     1
+agressive      710.22$   -29.0%   -286.34$17481625.02$  276/730     5
+hasard        4803.85$  +380.4%  +3823.50$12428133.09$  655/1061     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 190 — 2026-12-29 07:05:35 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  77 tokens trouvés, analyse en cours…
+  8 retenus / 64 ; rejets : liquidité faible ×39, volume faible ×24, trop ancien ×15, trop récent ×12, FDV/liquidité trop élevé ×2, RugCheck: Large Amount of LP Unlocked ×1, RugCheck: Single holder ownership ×1, RugCheck: Low Liquidity ×1, RugCheck: liquidité non verrouillée ×1, RugCheck: top 10 détient 66% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       644.99$   -35.5%   -355.01$  116.88$  610/486     0
+actuelle      7515.71$  +651.6%  +6504.10$12593597.76$  559/883     1
+agressive      712.95$   -28.7%   -286.34$17481625.02$  276/730     5
+hasard        4810.09$  +381.0%  +3823.50$12428133.09$  655/1061     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
