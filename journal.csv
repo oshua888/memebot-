@@ -10374,3 +10374,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 15:08:51,hasard,VENTE,2027,0.002119,47.10,palier +50% PnL +15.72$ coût 1.1%
 2026-12-29 15:16:51,actuelle,VENTE,QUANT,0.0002902,83.05,stop-loss (-44%) PnL -67.31$ coût 1.4%
 2026-12-29 15:24:51,prudente,ACHAT,2027,0.002551509982,6.43,score 70 coût 1.0%
+2026-12-29 15:31:51,actuelle,VENTE,2027,0.002872,75.64,palier +50% PnL +25.82$ coût 1.1%
+2026-12-29 15:31:51,hasard,VENTE,2027,0.002872,64.80,palier +100% PnL +32.94$ coût 1.1%
