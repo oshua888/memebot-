@@ -10278,3 +10278,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 00:56:16,hasard,ACHAT,CI,0.0001562253522,97.95,score 53 coût 1.8%
 2026-12-29 01:02:15,hasard,VENTE,CI,0.0001067,65.80,stop-loss (-32%) PnL -32.15$ coût 1.6%
 2026-12-29 01:03:15,agressive,VENTE,CI,8.518e-05,11.62,stop-loss (-45%) PnL -9.80$ coût 1.1%
+2026-12-29 01:17:17,agressive,ACHAT,SQUEEZE,0.0001071352278,21.14,score 52 coût 1.2%
+2026-12-29 01:17:17,hasard,ACHAT,SQUEEZE,0.0001077708772,97.40,score 52 coût 1.8%
