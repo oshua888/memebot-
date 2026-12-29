@@ -4649,3 +4649,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-29 07:27,2026-12-29 13:36,agressive,CLANK,tendance,stop-loss (-41%),6.15,-42.1,55,25003,5.27,6.3,0.951,0.513,23.84,59.54,248,0
 2026-12-29 08:27,2026-12-29 13:44,actuelle,QUANT,boost+profil,trailing-stop,5.28,39.89,64,39694,8.22,2.0,5.628,0.579,6.76,13.47,1116,1
 2026-12-29 07:03,2026-12-29 13:47,agressive,SI,boost+profil,stop-loss (-40%),6.73,-40.77,61,37022,8.55,3.3,3.618,0.702,7.62,-23.16,310,1
+2026-12-29 13:59,2026-12-29 14:13,actuelle,SI,boost+tendance,stop-loss (-99%),0.23,-99.3,60,32777,7.13,10.3,5.979,0.673,-2.44,-26.54,-25.25,1
