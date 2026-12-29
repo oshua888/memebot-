@@ -3460,3 +3460,77 @@ agressive      676.34$   -32.4%   -316.68$17481628.45$  281/736     4
 hasard        4747.95$  +374.8%  +3770.34$12428156.24$  661/1067     2
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 36 — 2026-12-29 20:57:46 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  45 tokens trouvés, analyse en cours…
+  2 retenus / 43 ; rejets : liquidité faible ×35, trop récent ×18, volume faible ×18, trop ancien ×5
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       643.73$   -35.6%   -356.27$  117.39$  613/489     0
+actuelle      7287.66$  +628.8%  +6356.99$12593629.06$  564/887     3
+agressive      676.42$   -32.4%   -316.68$17481628.45$  281/736     4
+hasard        4749.17$  +374.9%  +3770.34$12428156.24$  661/1067     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 37 — 2026-12-29 20:58:46 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  45 tokens trouvés, analyse en cours…
+  2 retenus / 43 ; rejets : liquidité faible ×35, trop récent ×18, volume faible ×18, trop ancien ×5
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       643.73$   -35.6%   -356.27$  117.39$  613/489     0
+actuelle      7277.68$  +627.8%  +6356.99$12593629.06$  564/887     3
+agressive      675.02$   -32.5%   -316.68$17481628.45$  281/736     4
+hasard        4749.25$  +374.9%  +3770.34$12428156.24$  661/1067     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 38 — 2026-12-29 20:59:46 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  45 tokens trouvés, analyse en cours…
+  2 retenus / 43 ; rejets : liquidité faible ×35, trop récent ×18, volume faible ×17, trop ancien ×5
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       643.73$   -35.6%   -356.27$  117.39$  613/489     0
+actuelle      7274.55$  +627.5%  +6356.99$12593629.06$  564/887     3
+agressive      674.18$   -32.6%   -316.68$17481628.45$  281/736     4
+hasard        4746.50$  +374.6%  +3770.34$12428156.24$  661/1067     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 39 — 2026-12-29 21:00:46 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal trending_pools : HTTP Error 429: Too Many Requests
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  44 tokens trouvés, analyse en cours…
+  2 retenus / 43 ; rejets : liquidité faible ×35, trop récent ×19, volume faible ×18, trop ancien ×5, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       643.73$   -35.6%   -356.27$  117.39$  613/489     0
+actuelle      7290.32$  +629.0%  +6356.99$12593629.06$  564/887     3
+agressive      676.74$   -32.3%   -316.68$17481628.45$  281/736     4
+hasard        4749.13$  +374.9%  +3770.34$12428156.24$  661/1067     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 40 — 2026-12-29 21:01:46 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  [!] geckoterminal new_pools : HTTP Error 429: Too Many Requests
+  62 tokens trouvés, analyse en cours…
+  7 retenus / 61 ; rejets : liquidité faible ×39, trop récent ×19, volume faible ×18, trop ancien ×14, FDV/liquidité trop élevé ×4
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       643.73$   -35.6%   -356.27$  117.39$  613/489     0
+actuelle      7314.73$  +631.5%  +6356.99$12593629.06$  564/887     3
+agressive      680.56$   -31.9%   -316.68$17481628.45$  281/736     4
+hasard        4757.44$  +375.7%  +3770.34$12428156.24$  661/1067     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
