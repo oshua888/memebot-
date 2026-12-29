@@ -10398,3 +10398,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 16:55:51,agressive,ACHAT,WOFL,0.000222091207,20.89,score 61 coût 1.1%
 2026-12-29 16:58:51,actuelle,ACHAT,MOLLOP,0.0001540480275,147.64,score 69 coût 2.1%
 2026-12-29 17:09:51,hasard,VENTE,MOLLOP,0.0001261,61.52,stop-loss (-35%) PnL -34.92$ coût 1.5%
+2026-12-29 17:32:51,agressive,VENTE,SQUEEZE,5.18e-05,10.11,stop-loss (-52%) PnL -11.03$ coût 1.1%
+2026-12-29 17:32:51,agressive,ACHAT,MOLLOP,0.0001309057224,20.69,score 52 coût 1.2%
