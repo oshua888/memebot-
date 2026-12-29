@@ -10391,3 +10391,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 16:32:51,hasard,ACHAT,WOFL,0.0002200289648,97.09,score 49 coût 1.6%
 2026-12-29 16:35:51,hasard,VENTE,MOLLOP,0.0001916,83.89,trailing-stop PnL +19.68$ coût 1.6%
 2026-12-29 16:35:51,hasard,ACHAT,MOLLOP,0.0001947093703,96.43,score 54 coût 1.6%
+2026-12-29 16:37:51,prudente,VENTE,2027,0.0029,3.73,trailing-stop PnL +0.51$ coût 1.0%
+2026-12-29 16:39:51,actuelle,ACHAT,WOFL,0.0002263138842,147.66,score 60 coût 1.9%
