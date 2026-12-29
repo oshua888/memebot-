@@ -10352,3 +10352,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 08:47:44,prudente,ACHAT,CLANK,0.0001391475802,6.45,score 70 coût 1.1%
 2026-12-29 12:17:50,prudente,VENTE,CLANK,0.000103,4.72,stop-loss (-26%) PnL -1.73$ coût 1.0%
 2026-12-29 12:17:50,actuelle,VENTE,CLANK,0.000103,94.90,stop-loss (-36%) PnL -55.19$ coût 1.9%
+2026-12-29 12:25:49,actuelle,VENTE,QUANT,0.0005144,75.17,palier +50% PnL +25.41$ coût 1.3%
