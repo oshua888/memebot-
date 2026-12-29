@@ -10316,3 +10316,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 06:31:45,hasard,ACHAT,FIDEL,0.000291485035,96.33,score 63 coût 1.5%
 2026-12-29 06:35:43,hasard,VENTE,SI,0.0003232,73.26,trailing-stop PnL +9.13$ coût 1.4%
 2026-12-29 06:35:43,hasard,ACHAT,SI,0.0003280897021,95.72,score 68 coût 1.5%
+2026-12-29 06:38:44,actuelle,VENTE,FIDEL,0.0002029,102.45,stop-loss (-31%) PnL -47.57$ coût 1.6%
+2026-12-29 06:38:44,hasard,VENTE,FIDEL,0.0002029,66.11,stop-loss (-30%) PnL -30.22$ coût 1.4%
