@@ -10320,3 +10320,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 06:38:44,hasard,VENTE,FIDEL,0.0002029,66.11,stop-loss (-30%) PnL -30.22$ coût 1.4%
 2026-12-29 06:45:44,prudente,VENTE,MEOWZILLA,0.003816,4.57,palier +30% PnL +1.33$ coût 1.0%
 2026-12-29 06:45:44,hasard,VENTE,MEOWZILLA,0.003816,50.86,palier +50% PnL +18.94$ coût 1.1%
+2026-12-29 06:50:44,prudente,VENTE,MEOWZILLA,0.004378,2.62,palier +60% PnL +1.00$ coût 1.0%
+2026-12-29 06:50:44,actuelle,VENTE,MEOWZILLA,0.004378,82.16,palier +50% PnL +29.50$ coût 1.1%
+2026-12-29 06:50:44,agressive,VENTE,MEOWZILLA,0.004378,14.19,palier +100% PnL +7.11$ coût 1.0%
