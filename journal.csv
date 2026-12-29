@@ -10413,3 +10413,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-29 21:48:55,hasard,ACHAT,INFR,0.0001104588717,94.99,score 57 coût 1.5%
 2026-12-29 21:51:54,hasard,VENTE,2028,0.0001644,65.28,stop-loss (-30%) PnL -29.87$ coût 1.4%
 2026-12-29 21:52:54,agressive,VENTE,2028,0.0001259,9.76,stop-loss (-51%) PnL -10.56$ coût 1.1%
+2026-12-29 22:18:54,prudente,ACHAT,Max,0.001605089439,6.44,score 73 coût 1.0%
+2026-12-29 22:18:54,actuelle,VENTE,MOLLOP,8.626e-05,81.19,stop-loss (-44%) PnL -66.45$ coût 1.8%
+2026-12-29 22:20:54,agressive,VENTE,MOLLOP,7.215e-05,11.27,stop-loss (-45%) PnL -9.41$ coût 1.1%
