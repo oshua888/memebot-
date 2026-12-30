@@ -10486,3 +10486,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 11:15:35,actuelle,VENTE,AINN,0.001032,98.15,palier +100% PnL +50.83$ coût 1.3%
 2026-12-30 11:38:35,hasard,VENTE,AINN,0.001087,64.77,palier +100% PnL +33.25$ coût 1.2%
 2026-12-30 11:39:35,prudente,VENTE,AINN,0.001164,2.55,palier +60% PnL +0.94$ coût 1.0%
+2026-12-30 11:55:36,prudente,VENTE,AINN,0.001087,2.38,trailing-stop PnL +0.77$ coût 1.0%
+2026-12-30 11:55:36,prudente,ACHAT,AINN,0.001098051152,6.45,score 71 coût 1.0%
