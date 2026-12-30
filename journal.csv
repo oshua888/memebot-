@@ -10444,3 +10444,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 00:42:58,actuelle,ACHAT,QZEC,0.001103358865,144.07,score 68 coût 1.4%
 2026-12-30 00:45:58,prudente,ACHAT,QZEC,0.001114231117,6.41,score 70 coût 1.0%
 2026-12-30 02:17:38,prudente,VENTE,QZEC,0.0008878,5.06,stop-loss (-20%) PnL -1.36$ coût 1.0%
+2026-12-30 02:51:31,actuelle,VENTE,2027,0.001713,100.27,stop-loss (-31%) PnL -46.87$ coût 1.2%
+2026-12-30 02:51:31,hasard,VENTE,2027,0.001713,65.19,stop-loss (-31%) PnL -30.34$ coût 1.1%
+2026-12-30 02:51:31,hasard,ACHAT,Max,0.00152046677,94.85,score 58 coût 1.2%
+2026-12-30 02:52:30,prudente,VENTE,Max,0.002121,4.21,palier +30% PnL +0.99$ coût 1.0%
