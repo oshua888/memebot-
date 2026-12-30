@@ -10476,3 +10476,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 09:04:39,hasard,VENTE,SOLC,0.001123,86.19,durée max 12h PnL -8.89$ coût 1.2%
 2026-12-30 09:47:35,actuelle,ACHAT,FIDEL,0.0001340469521,141.62,score 65 coût 2.0%
 2026-12-30 09:47:35,hasard,ACHAT,AINN,0.0005228363702,94.09,score 58 coût 1.4%
+2026-12-30 09:49:35,hasard,VENTE,INFR,0.0001301,110.12,durée max 12h PnL +15.13$ coût 1.6%
+2026-12-30 09:49:35,hasard,ACHAT,FIDEL,0.00013319438,94.08,score 65 coût 1.7%
