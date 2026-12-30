@@ -10552,3 +10552,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 23:40:17,agressive,VENTE,SOCK,9.295e-05,8.05,stop-loss (-58%) PnL -11.52$ coût 1.1%
 2026-12-30 23:40:17,agressive,ACHAT,Max,0.0003314122849,19.42,score 76 coût 1.1%
 2026-12-30 23:42:17,agressive,VENTE,RAT,0.0002182,19.23,trailing-stop PnL +6.26$ coût 1.1%
+2026-12-30 23:45:17,prudente,VENTE,Max,0.0002381,4.81,stop-loss (-24%) PnL -1.61$ coût 1.0%
