@@ -10467,3 +10467,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 05:16:29,agressive,VENTE,Max,0.0004703,7.87,stop-loss (-59%) PnL -11.58$ coût 1.0%
 2026-12-30 05:16:29,agressive,ACHAT,GLORP,0.0001206500402,19.10,score 52 coût 1.1%
 2026-12-30 05:26:31,agressive,VENTE,2027,0.001342,12.04,stop-loss (-41%) PnL -8.48$ coût 1.0%
+2026-12-30 05:46:32,actuelle,VENTE,Max,0.002556,72.75,trailing-stop PnL +24.57$ coût 1.1%
+2026-12-30 05:46:32,actuelle,ACHAT,Max,0.00258694792,141.97,score 63 coût 1.2%
+2026-12-30 05:46:32,hasard,VENTE,Max,0.002556,55.85,trailing-stop PnL +24.11$ coût 1.1%
+2026-12-30 05:46:32,hasard,ACHAT,Max,0.002585134986,94.20,score 63 coût 1.1%
