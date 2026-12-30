@@ -10462,3 +10462,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 04:39:29,prudente,ACHAT,Max,0.00292825338,6.44,score 78 coût 1.0%
 2026-12-30 04:40:35,actuelle,VENTE,WOFL,0.0001651,105.79,durée max 12h PnL -41.87$ coût 1.8%
 2026-12-30 05:11:35,actuelle,VENTE,QZEC,1.924e-06,0.25,stop-loss (-100%) PnL -143.82$ coût 1.0%
+2026-12-30 05:14:27,hasard,VENTE,Max,0.0008918,54.98,stop-loss (-41%) PnL -39.87$ coût 1.2%
+2026-12-30 05:14:27,hasard,ACHAT,QUINNIE,0.0002091667201,94.96,score 46 coût 1.6%
+2026-12-30 05:16:29,agressive,VENTE,Max,0.0004703,7.87,stop-loss (-59%) PnL -11.58$ coût 1.0%
+2026-12-30 05:16:29,agressive,ACHAT,GLORP,0.0001206500402,19.10,score 52 coût 1.1%
