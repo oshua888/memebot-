@@ -10509,3 +10509,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 17:26:49,hasard,ACHAT,LWT,0.0001902593955,96.43,score 28 coût 1.7%
 2026-12-30 18:11:51,hasard,VENTE,WHOSRIGHT,0.0001503,80.26,trailing-stop PnL +16.15$ coût 1.5%
 2026-12-30 18:11:51,hasard,ACHAT,WHOSRIGHT,0.0001527623985,95.83,score 26 coût 1.6%
+2026-12-30 19:07:48,agressive,VENTE,AINN,0.0004977,10.84,stop-loss (-43%) PnL -8.40$ coût 1.0%
