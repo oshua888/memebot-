@@ -10491,3 +10491,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 11:59:34,actuelle,VENTE,FIDEL,9.146e-05,94.85,stop-loss (-32%) PnL -46.76$ coût 1.8%
 2026-12-30 11:59:34,hasard,VENTE,FIDEL,9.146e-05,63.60,stop-loss (-31%) PnL -30.49$ coût 1.6%
 2026-12-30 11:59:34,hasard,ACHAT,PCT,0.0001904891774,95.55,score 46 coût 1.5%
+2026-12-30 12:24:35,actuelle,VENTE,AINN,0.0009594,91.26,trailing-stop PnL +43.94$ coût 1.3%
+2026-12-30 12:24:35,actuelle,ACHAT,AINN,0.0009727746647,143.44,score 62 coût 1.4%
+2026-12-30 12:24:35,hasard,VENTE,AINN,0.0009594,57.17,trailing-stop PnL +25.65$ coût 1.2%
+2026-12-30 12:24:35,hasard,ACHAT,AINN,0.0009715112524,95.51,score 62 coût 1.3%

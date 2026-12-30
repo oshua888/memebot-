@@ -4699,3 +4699,5 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-30 10:56,2026-12-30 11:55,prudente,AINN,tendance,trailing-stop,0.98,42.15,70,61758,11.26,6.2,2.009,0.509,8.2,35.13,628,0
 2026-12-30 09:47,2026-12-30 11:59,actuelle,FIDEL,boost+tendance,stop-loss (-32%),2.2,-33.02,65,27920,4.48,29.7,1.267,0.568,-8.83,45.46,146,1
 2026-12-30 09:49,2026-12-30 11:59,hasard,FIDEL,boost+tendance,stop-loss (-31%),2.17,-32.4,65,27872,4.47,29.8,1.214,0.573,-3.87,26.32,139,1
+2026-12-30 10:07,2026-12-30 12:24,actuelle,AINN,tendance,trailing-stop,2.28,83.06,60,50042,9.34,5.4,1.885,0.544,-2.32,11.91,1579,0
+2026-12-30 09:47,2026-12-30 12:24,hasard,AINN,tendance,trailing-stop,2.62,79.36,58,51676,9.65,5.0,1.774,0.541,-0.03,12.6,1690,0
