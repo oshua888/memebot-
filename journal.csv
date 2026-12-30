@@ -10536,3 +10536,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 22:52:21,hasard,ACHAT,SOCK,0.0002274906605,92.76,score 42 coût 1.5%
 2026-12-30 23:03:19,agressive,ACHAT,mimbo,0.0001891011902,19.43,score 54 coût 1.1%
 2026-12-30 23:05:22,agressive,ACHAT,RAT,0.0001455613342,19.36,score 55 coût 1.2%
+2026-12-30 23:15:21,hasard,VENTE,MM,0.000223,63.34,stop-loss (-31%) PnL -29.70$ coût 1.4%
+2026-12-30 23:15:21,hasard,ACHAT,RAT,0.0001836824709,91.97,score 25 coût 1.7%
+2026-12-30 23:16:23,agressive,ACHAT,SOCK,0.0002235515677,19.56,score 56 coût 1.1%
