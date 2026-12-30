@@ -10543,3 +10543,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 23:24:21,hasard,VENTE,RAT,0.0003527,57.52,palier +50% PnL +27.17$ coût 1.3%
 2026-12-30 23:26:25,hasard,VENTE,SOCK,0.0001472,59.18,stop-loss (-35%) PnL -33.58$ coût 1.4%
 2026-12-30 23:28:18,hasard,VENTE,RAT,0.0003731,61.76,palier +100% PnL +30.96$ coût 1.3%
+2026-12-30 23:33:18,hasard,VENTE,RAT,0.0002584,42.80,trailing-stop PnL +11.99$ coût 1.3%
+2026-12-30 23:33:18,hasard,ACHAT,RAT,0.000262376147,92.52,score 41 coût 1.5%
