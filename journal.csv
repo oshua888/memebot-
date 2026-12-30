@@ -10456,3 +10456,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 04:03:33,prudente,VENTE,Max,0.002942,4.15,palier +30% PnL +0.94$ coût 1.0%
 2026-12-30 04:03:33,hasard,VENTE,Max,0.002942,64.28,palier +100% PnL +32.54$ coût 1.1%
 2026-12-30 04:18:41,actuelle,VENTE,Max,0.003492,99.37,palier +100% PnL +51.19$ coût 1.1%
+2026-12-30 04:33:39,hasard,VENTE,WOFL,0.0001781,77.36,durée max 12h PnL -19.72$ coût 1.6%
+2026-12-30 04:33:39,hasard,ACHAT,WHOSRIGHT,0.0001182118604,95.69,score 15 coût 1.7%
