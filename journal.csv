@@ -10461,3 +10461,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-30 04:39:29,prudente,VENTE,Max,0.002899,4.09,trailing-stop PnL +0.88$ coût 1.0%
 2026-12-30 04:39:29,prudente,ACHAT,Max,0.00292825338,6.44,score 78 coût 1.0%
 2026-12-30 04:40:35,actuelle,VENTE,WOFL,0.0001651,105.79,durée max 12h PnL -41.87$ coût 1.8%
+2026-12-30 05:11:35,actuelle,VENTE,QZEC,1.924e-06,0.25,stop-loss (-100%) PnL -143.82$ coût 1.0%
