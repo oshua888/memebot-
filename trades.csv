@@ -4776,3 +4776,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2026-12-31 17:22,2026-12-31 21:43,hasard,$LEANBOY,profil,trailing-stop,4.36,258.16,40,27224,5.62,2.0,12.592,0.466,7.24,-30.37,490,0
 2026-12-31 21:21,2026-12-31 22:03,prudente,$LEANBOY,tendance,stop-loss (-23%),0.7,-23.68,70,69221,11.92,6.0,6.759,0.488,3.95,49.97,4574,0
 2026-12-31 21:21,2026-12-31 22:06,actuelle,$LEANBOY,tendance,stop-loss (-33%),0.75,-33.66,70,69221,11.92,6.0,6.759,0.488,3.95,49.97,4574,0
+2026-12-31 20:10,2026-12-31 22:16,actuelle,SAM,tendance,trailing-stop,2.1,68.61,70,29322,5.73,8.9,4.378,0.53,-5.06,8.66,0.97,0
