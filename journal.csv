@@ -10568,3 +10568,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 00:12:18,hasard,ACHAT,CNN,0.0001645534224,91.03,score 22 coût 1.7%
 2026-12-31 00:17:18,hasard,VENTE,CNN,8.455e-05,46.07,stop-loss (-49%) PnL -44.96$ coût 1.5%
 2026-12-31 00:19:17,agressive,VENTE,Max,0.0003188,11.71,stop-loss (-40%) PnL -8.11$ coût 1.1%
+2026-12-31 00:25:17,actuelle,ACHAT,POPEMAX,0.0005041676088,141.08,score 68 coût 1.6%
+2026-12-31 00:25:17,agressive,ACHAT,POPEMAX,0.0005015762401,19.44,score 68 coût 1.1%
+2026-12-31 00:25:17,hasard,ACHAT,POPEMAX,0.0005030821862,90.13,score 68 coût 1.4%
+2026-12-31 00:26:20,prudente,ACHAT,POPEMAX,0.0004849342885,6.41,score 76 coût 1.0%
