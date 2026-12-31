@@ -10658,3 +10658,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 20:53:54,prudente,VENTE,faucet,0.0002494,5.00,stop-loss (-21%) PnL -1.37$ coût 1.0%
 2026-12-31 21:21:55,prudente,ACHAT,$LEANBOY,0.0008341085432,6.35,score 70 coût 1.0%
 2026-12-31 21:21:55,actuelle,ACHAT,$LEANBOY,0.0008371806868,135.13,score 70 coût 1.4%
+2026-12-31 21:43:55,hasard,VENTE,$LEANBOY,0.0006926,124.75,trailing-stop PnL +96.31$ coût 1.4%
+2026-12-31 21:43:55,hasard,ACHAT,AINN,0.001362995303,89.50,score 44 coût 1.2%
+2026-12-31 21:45:55,actuelle,VENTE,SAM,0.0002595,66.57,palier +50% PnL +21.98$ coût 1.4%
