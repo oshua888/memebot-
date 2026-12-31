@@ -10580,3 +10580,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 01:51:17,agressive,VENTE,POPEMAX,0.0002626,10.07,stop-loss (-48%) PnL -9.37$ coût 1.1%
 2026-12-31 02:04:16,actuelle,VENTE,RAT,0.0001379,91.62,stop-loss (-33%) PnL -48.43$ coût 1.7%
 2026-12-31 02:08:15,agressive,VENTE,RAT,9.852e-05,9.17,stop-loss (-52%) PnL -10.30$ coût 1.1%
+2026-12-31 02:12:16,actuelle,ACHAT,SOCKS,0.0001557927594,139.29,score 60 coût 2.1%
+2026-12-31 02:12:16,agressive,ACHAT,SOCKS,0.0001543513191,18.83,score 60 coût 1.1%
+2026-12-31 02:12:16,hasard,ACHAT,SOCKS,0.0001551983746,89.62,score 60 coût 1.7%
