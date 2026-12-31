@@ -4512,3 +4512,74 @@ agressive      609.84$   -39.0%   -422.25$17481638.39$  292/757     5
 hasard        4460.52$  +346.1%  +3465.92$12428259.60$  684/1098     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 116 — 2026-12-31 22:02:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  9 retenus / 66 ; rejets : liquidité faible ×48, volume faible ×18, trop récent ×13, trop ancien ×11, RugCheck: top 10 détient 45% ×1, FDV/liquidité trop élevé ×1
+  [actuelle] VENTE SAM @ 0.0003566$ — 92.80$ palier +100% PnL +47.54$ coût 1.4%
+  [agressive] VENTE SAM @ 0.0003566$ — 12.11$ palier +100% PnL +6.26$ coût 1.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       634.16$   -36.6%   -364.78$  119.46$  623/501     1
+actuelle      6849.15$  +584.9%  +5824.88$12593730.35$  582/906     2
+agressive      612.83$   -38.7%   -416.00$17481638.52$  293/757     5
+hasard        4454.83$  +345.5%  +3465.92$12428259.60$  684/1098     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 117 — 2026-12-31 22:03:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 73 ; rejets : liquidité faible ×53, volume faible ×24, trop récent ×20, trop ancien ×11, RugCheck: top 10 détient 45% ×1
+  [prudente] VENTE $LEANBOY @ 0.0006431$ — 4.85$ stop-loss (-23%) PnL -1.50$ coût 1.0%
+  [actuelle] ACHAT Optimi @ 0.00010318104$ — 136.71$ score 62 coût 2.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       633.71$   -36.6%   -366.29$  119.51$  623/502     0
+actuelle      6830.51$  +583.1%  +5824.88$12593732.98$  582/906     3
+agressive      612.32$   -38.8%   -416.00$17481638.52$  293/757     5
+hasard        4458.73$  +345.9%  +3465.92$12428259.60$  684/1098     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 118 — 2026-12-31 22:04:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  84 tokens trouvés, analyse en cours…
+  9 retenus / 67 ; rejets : liquidité faible ×48, volume faible ×18, trop ancien ×12, trop récent ×12, RugCheck: top 10 détient 45% ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       633.71$   -36.6%   -366.29$  119.51$  623/502     0
+actuelle      6827.44$  +582.7%  +5824.88$12593732.98$  582/906     3
+agressive      613.52$   -38.6%   -416.00$17481638.52$  293/757     5
+hasard        4457.70$  +345.8%  +3465.92$12428259.60$  684/1098     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 119 — 2026-12-31 22:05:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  9 retenus / 85 ; rejets : liquidité faible ×65, volume faible ×35, trop récent ×32, trop ancien ×12, RugCheck: top 10 détient 45% ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       633.71$   -36.6%   -366.29$  119.51$  623/502     0
+actuelle      6821.70$  +582.2%  +5824.88$12593732.98$  582/906     3
+agressive      613.41$   -38.7%   -416.00$17481638.52$  293/757     5
+hasard        4458.71$  +345.9%  +3465.92$12428259.60$  684/1098     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 120 — 2026-12-31 22:06:47 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  83 tokens trouvés, analyse en cours…
+  9 retenus / 83 ; rejets : liquidité faible ×64, volume faible ×33, trop récent ×30, trop ancien ×12, RugCheck: top 10 détient 45% ×1, FDV/liquidité trop élevé ×1
+  [actuelle] VENTE $LEANBOY @ 0.0005628$ — 89.64$ stop-loss (-33%) PnL -45.48$ coût 1.3%
+  [apprentissage] 2372 observations — règle sl15_tp15 — top 25 % : -3.5% vs moyenne -4.1% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       633.71$   -36.6%   -366.29$  119.51$  623/502     0
+actuelle      6809.01$  +580.9%  +5779.40$12593734.17$  582/907     2
+agressive      611.33$   -38.9%   -416.00$17481638.52$  293/757     5
+hasard        4452.00$  +345.2%  +3465.92$12428259.60$  684/1098     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
