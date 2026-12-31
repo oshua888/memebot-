@@ -10584,3 +10584,14 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 02:12:16,agressive,ACHAT,SOCKS,0.0001543513191,18.83,score 60 coût 1.1%
 2026-12-31 02:12:16,hasard,ACHAT,SOCKS,0.0001551983746,89.62,score 60 coût 1.7%
 2026-12-31 02:16:17,prudente,ACHAT,SOCKS,0.0001568290124,6.39,score 75 coût 1.0%
+2026-12-31 02:20:18,prudente,VENTE,SOCKS,0.0002342,4.72,palier +30% PnL +1.53$ coût 1.0%
+2026-12-31 02:20:18,actuelle,VENTE,SOCKS,0.0002342,68.11,palier +50% PnL +22.14$ coût 1.4%
+2026-12-31 02:20:18,hasard,VENTE,SOCKS,0.0002342,44.06,palier +50% PnL +14.48$ coût 1.3%
+2026-12-31 02:20:18,hasard,ACHAT,LUDLOW,0.0002348556818,90.53,score 26 coût 1.5%
+2026-12-31 02:21:18,prudente,VENTE,SOCKS,0.0001888,3.81,trailing-stop PnL +0.61$ coût 1.0%
+2026-12-31 02:21:18,prudente,ACHAT,SOCKS,0.000190772821,6.41,score 75 coût 1.0%
+2026-12-31 02:22:17,actuelle,VENTE,SOCKS,0.0001677,98.70,trailing-stop PnL +5.38$ coût 1.7%
+2026-12-31 02:22:17,actuelle,ACHAT,SOCKS,0.0001711240743,139.85,score 67 coût 2.0%
+2026-12-31 02:22:17,hasard,VENTE,SOCKS,0.0001677,63.92,trailing-stop PnL +3.87$ coût 1.5%
+2026-12-31 02:22:17,hasard,ACHAT,SOCKS,0.0001705002386,89.91,score 67 coût 1.7%
+2026-12-31 02:23:17,prudente,VENTE,SOCKS,0.000148,4.92,stop-loss (-22%) PnL -1.49$ coût 1.0%
