@@ -4138,3 +4138,73 @@ agressive      676.40$   -32.4%   -361.55$17481634.75$  290/748     5
 hasard        4571.53$  +357.2%  +3599.68$12428214.87$  675/1084     2
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 86 — 2026-12-31 00:09:09 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  82 tokens trouvés, analyse en cours…
+  8 retenus / 67 ; rejets : liquidité faible ×41, volume faible ×17, trop récent ×15, trop ancien ×14, FDV/liquidité trop élevé ×5, RugCheck: Creator history of rugged tokens ×2, RugCheck: top 10 détient 44% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       640.68$   -35.9%   -359.32$  118.66$  621/496     0
+actuelle      7060.62$  +606.1%  +6076.10$12593690.53$  578/898     1
+agressive      673.69$   -32.6%   -361.55$17481634.75$  290/748     5
+hasard        4569.45$  +356.9%  +3599.68$12428214.87$  675/1084     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 87 — 2026-12-31 00:10:09 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  8 retenus / 70 ; rejets : liquidité faible ×45, volume faible ×21, trop récent ×18, trop ancien ×14, FDV/liquidité trop élevé ×4, RugCheck: Creator history of rugged tokens ×2, RugCheck: top 10 détient 44% ×1
+  [agressive] VENTE Max @ 0.0005282$ — 21.42$ trailing-stop PnL +8.37$ coût 1.1%
+  [agressive] ACHAT Max @ 0.00053390572$ — 19.82$ score 62 coût 1.1%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       640.68$   -35.9%   -359.32$  118.66$  621/496     0
+actuelle      7056.13$  +605.6%  +6076.10$12593690.53$  578/898     1
+agressive      660.12$   -34.0%   -353.18$17481635.20$  291/748     5
+hasard        4558.77$  +355.9%  +3599.68$12428214.87$  675/1084     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 88 — 2026-12-31 00:11:09 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  8 retenus / 83 ; rejets : liquidité faible ×57, volume faible ×34, trop récent ×31, trop ancien ×14, FDV/liquidité trop élevé ×4, RugCheck: Creator history of rugged tokens ×3, RugCheck: top 10 détient 44% ×1
+  [hasard] VENTE RAT @ 0.0001695$ — 58.92$ stop-loss (-35%) PnL -33.60$ coût 1.4%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       640.68$   -35.9%   -359.32$  118.66$  621/496     0
+actuelle      7057.35$  +605.7%  +6076.10$12593690.53$  578/898     1
+agressive      656.28$   -34.4%   -353.18$17481635.20$  291/748     5
+hasard        4553.75$  +355.4%  +3566.08$12428215.72$  675/1085     1
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 89 — 2026-12-31 00:12:09 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  85 tokens trouvés, analyse en cours…
+  9 retenus / 82 ; rejets : liquidité faible ×55, volume faible ×33, trop récent ×30, trop ancien ×14, FDV/liquidité trop élevé ×4, RugCheck: Creator history of rugged tokens ×2, RugCheck: top 10 détient 44% ×1
+  [agressive] VENTE Max @ 0.002888$ — 20.75$ trailing-stop PnL +7.51$ coût 1.0%
+  [hasard] ACHAT CNN @ 0.00016455342$ — 91.03$ score 22 coût 1.7%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       640.68$   -35.9%   -359.32$  118.66$  621/496     0
+actuelle      7054.11$  +605.4%  +6076.10$12593690.53$  578/898     1
+agressive      659.20$   -34.1%   -345.66$17481635.41$  292/748     4
+hasard        4548.57$  +354.9%  +3566.08$12428217.24$  675/1085     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 90 — 2026-12-31 00:13:09 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  83 tokens trouvés, analyse en cours…
+  9 retenus / 81 ; rejets : liquidité faible ×53, trop récent ×31, volume faible ×31, trop ancien ×14, FDV/liquidité trop élevé ×4, RugCheck: Creator history of rugged tokens ×2, RugCheck: top 10 détient 44% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       640.68$   -35.9%   -359.32$  118.66$  621/496     0
+actuelle      7052.35$  +605.2%  +6076.10$12593690.53$  578/898     1
+agressive      655.50$   -34.5%   -345.66$17481635.41$  292/748     4
+hasard        4554.01$  +355.4%  +3566.08$12428217.24$  675/1085     2
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
