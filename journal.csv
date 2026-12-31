@@ -10595,3 +10595,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 02:22:17,hasard,VENTE,SOCKS,0.0001677,63.92,trailing-stop PnL +3.87$ coût 1.5%
 2026-12-31 02:22:17,hasard,ACHAT,SOCKS,0.0001705002386,89.91,score 67 coût 1.7%
 2026-12-31 02:23:17,prudente,VENTE,SOCKS,0.000148,4.92,stop-loss (-22%) PnL -1.49$ coût 1.0%
+2026-12-31 02:32:17,actuelle,VENTE,SOCKS,0.0001158,92.88,stop-loss (-32%) PnL -46.97$ coût 1.9%
+2026-12-31 02:32:17,hasard,VENTE,SOCKS,0.0001158,60.12,stop-loss (-32%) PnL -29.79$ coût 1.6%
