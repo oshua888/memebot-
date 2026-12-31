@@ -10623,3 +10623,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 12:06:30,prudente,VENTE,SATP,0.0001058,4.70,stop-loss (-26%) PnL -1.70$ coût 1.0%
 2026-12-31 12:27:31,actuelle,ACHAT,SIR,0.0004784869834,137.41,score 60 coût 1.6%
 2026-12-31 12:27:31,hasard,ACHAT,Katniss,0.0002517399539,86.31,score 56 coût 1.5%
+2026-12-31 12:36:31,actuelle,ACHAT,faucet,0.0006685600535,137.09,score 64 coût 1.5%
+2026-12-31 12:36:31,hasard,ACHAT,SOLC,0.001599040198,86.11,score 28 coût 1.1%
+2026-12-31 12:37:31,hasard,ACHAT,SIR,0.0004237127527,86.14,score 51 coût 1.4%
