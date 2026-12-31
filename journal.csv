@@ -10617,3 +10617,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 08:35:48,hasard,ACHAT,faucet,0.0005719812504,87.13,score 42 coût 1.3%
 2026-12-31 08:42:47,hasard,VENTE,faucet,0.0003835,57.68,stop-loss (-33%) PnL -29.45$ coût 1.3%
 2026-12-31 08:53:47,agressive,ACHAT,faucet,0.0004082549133,17.77,score 56 coût 1.1%
+2026-12-31 09:20:48,prudente,ACHAT,SATP,0.0001424648597,6.40,score 79 coût 1.0%
+2026-12-31 09:20:48,actuelle,ACHAT,SATP,0.0001435918373,137.80,score 79 coût 1.8%
+2026-12-31 09:20:48,hasard,ACHAT,SATP,0.0001431522296,86.54,score 79 coût 1.5%
