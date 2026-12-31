@@ -10673,3 +10673,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 22:36:56,actuelle,ACHAT,Optimi,8.842475083e-05,137.18,score 65 coût 2.0%
 2026-12-31 22:51:55,agressive,VENTE,SAM,0.0002265,15.61,trailing-stop PnL +3.73$ coût 1.1%
 2026-12-31 22:51:55,agressive,ACHAT,AINN,0.001736771824,18.38,score 58 coût 1.0%
+2026-12-31 22:53:56,hasard,VENTE,2027,0.0001455,56.53,stop-loss (-35%) PnL -31.89$ coût 1.4%
+2026-12-31 22:54:56,hasard,ACHAT,Optimi,0.0001009722642,88.72,score 67 coût 1.6%
