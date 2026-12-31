@@ -10626,3 +10626,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 12:36:31,actuelle,ACHAT,faucet,0.0006685600535,137.09,score 64 coût 1.5%
 2026-12-31 12:36:31,hasard,ACHAT,SOLC,0.001599040198,86.11,score 28 coût 1.1%
 2026-12-31 12:37:31,hasard,ACHAT,SIR,0.0004237127527,86.14,score 51 coût 1.4%
+2026-12-31 12:48:31,actuelle,VENTE,faucet,0.0004658,94.20,stop-loss (-30%) PnL -42.89$ coût 1.4%
+2026-12-31 12:49:31,actuelle,VENTE,SIR,0.0003194,90.37,stop-loss (-33%) PnL -47.04$ coût 1.5%
