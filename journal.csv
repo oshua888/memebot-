@@ -10668,3 +10668,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2026-12-31 22:06:55,actuelle,VENTE,$LEANBOY,0.0005628,89.64,stop-loss (-33%) PnL -45.48$ coût 1.3%
 2026-12-31 22:16:56,actuelle,VENTE,SAM,0.0002628,68.43,trailing-stop PnL +23.17$ coût 1.4%
 2026-12-31 22:16:56,actuelle,ACHAT,SAM,0.0002673415129,137.16,score 64 coût 1.7%
+2026-12-31 22:17:56,actuelle,VENTE,Optimi,0.0001686,72.69,palier +50% PnL +27.58$ coût 1.4%
