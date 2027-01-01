@@ -6403,3 +6403,69 @@ agressive      585.56$   -41.4%   -438.54$17481642.12$  299/763     5
 hasard        4219.31$  +321.9%  +3203.55$12428282.08$  685/1108     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 261 — 2027-01-01 13:56:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  11 retenus / 85 ; rejets : liquidité faible ×64, volume faible ×46, trop récent ×28, trop ancien ×11
+  [prudente] VENTE SIR @ 0.001588$ — 3.94$ trailing-stop PnL +0.78$ coût 1.0%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6727.89$  +572.8%  +5713.38$12593753.60$  585/910     2
+agressive      584.37$   -41.6%   -438.54$17481642.12$  299/763     5
+hasard        4217.97$  +321.8%  +3203.55$12428282.08$  685/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 262 — 2027-01-01 13:57:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  11 retenus / 69 ; rejets : liquidité faible ×49, volume faible ×30, trop récent ×12, trop ancien ×11
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6728.36$  +572.8%  +5713.38$12593753.60$  585/910     2
+agressive      584.16$   -41.6%   -438.54$17481642.12$  299/763     5
+hasard        4213.16$  +321.3%  +3203.55$12428282.08$  685/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 263 — 2027-01-01 13:58:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  11 retenus / 85 ; rejets : liquidité faible ×64, volume faible ×45, trop récent ×27, trop ancien ×11, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6726.30$  +572.6%  +5713.38$12593753.60$  585/910     2
+agressive      583.34$   -41.7%   -438.54$17481642.12$  299/763     5
+hasard        4214.05$  +321.4%  +3203.55$12428282.08$  685/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 264 — 2027-01-01 13:59:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  11 retenus / 81 ; rejets : liquidité faible ×60, volume faible ×40, trop récent ×23, trop ancien ×11, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6720.42$  +572.0%  +5713.38$12593753.60$  585/910     2
+agressive      581.92$   -41.8%   -438.54$17481642.12$  299/763     5
+hasard        4209.57$  +321.0%  +3203.55$12428282.08$  685/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 265 — 2027-01-01 14:00:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  11 retenus / 83 ; rejets : liquidité faible ×62, volume faible ×43, trop récent ×25, trop ancien ×11, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6714.96$  +571.5%  +5713.38$12593753.60$  585/910     2
+agressive      581.06$   -41.9%   -438.54$17481642.12$  299/763     5
+hasard        4207.39$  +320.7%  +3203.55$12428282.08$  685/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
