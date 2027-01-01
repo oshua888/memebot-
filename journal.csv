@@ -10682,3 +10682,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 00:02:55,hasard,VENTE,ZMASK,5.794e-05,58.41,stop-loss (-30%) PnL -26.45$ coût 1.6%
 2027-01-01 00:55:55,agressive,VENTE,Max,0.00341,20.09,durée max 24h PnL +0.74$ coût 1.0%
 2027-01-01 00:55:55,agressive,ACHAT,SAM,0.0003531843525,18.26,score 63 coût 1.1%
+2027-01-01 01:02:55,agressive,VENTE,SIR,0.0007755,11.76,palier +100% PnL +5.88$ coût 1.0%
