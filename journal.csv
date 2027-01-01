@@ -10694,3 +10694,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 04:15:47,agressive,VENTE,SIR,0.0004887,15.05,trailing-stop PnL +3.11$ coût 1.1%
 2027-01-01 04:34:47,agressive,VENTE,SOLC,0.002092,20.68,durée max 24h PnL +2.41$ coût 1.0%
 2027-01-01 04:46:47,agressive,ACHAT,SIR,0.0006440759449,17.77,score 53 coût 1.1%
+2027-01-01 05:01:47,agressive,ACHAT,free,0.0003774409691,17.73,score 57 coût 1.1%
