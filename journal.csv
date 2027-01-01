@@ -10690,3 +10690,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 03:51:47,hasard,VENTE,$LEANBOY,0.0005559,58.80,stop-loss (-32%) PnL -29.10$ coût 1.2%
 2027-01-01 03:57:47,agressive,VENTE,AINN,0.001036,10.85,stop-loss (-40%) PnL -7.53$ coût 1.0%
 2027-01-01 04:04:47,actuelle,VENTE,SAM,0.0001811,91.44,stop-loss (-32%) PnL -45.72$ coût 1.6%
+2027-01-01 04:14:47,hasard,VENTE,AINN,0.0008838,57.37,stop-loss (-35%) PnL -32.13$ coût 1.1%
+2027-01-01 04:15:47,agressive,VENTE,SIR,0.0004887,15.05,trailing-stop PnL +3.11$ coût 1.1%
