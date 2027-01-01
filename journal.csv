@@ -10719,3 +10719,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 13:26:31,hasard,ACHAT,FARTYBIRD,0.0002232711047,84.72,score 55 coût 1.5%
 2027-01-01 13:28:31,prudente,VENTE,SIR,0.001674,4.16,palier +30% PnL +0.99$ coût 1.0%
 2027-01-01 13:29:31,hasard,VENTE,FARTYBIRD,0.0001516,56.69,stop-loss (-32%) PnL -28.03$ coût 1.4%
+2027-01-01 13:32:30,agressive,VENTE,FARTYBIRD,0.000126,9.97,stop-loss (-43%) PnL -7.82$ coût 1.1%
+2027-01-01 13:34:31,agressive,ACHAT,MARGARET,0.0001361344399,17.67,score 55 coût 1.1%
+2027-01-01 13:34:31,hasard,ACHAT,MARGARET,0.0001368423146,84.03,score 55 coût 1.7%
