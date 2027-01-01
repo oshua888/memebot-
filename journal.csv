@@ -10703,3 +10703,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 06:04:47,hasard,ACHAT,AGENT4,0.0002459892474,85.59,score 25 coût 1.5%
 2027-01-01 06:10:47,agressive,ACHAT,AGENT4,0.0002383134603,17.65,score 55 coût 1.1%
 2027-01-01 06:28:47,hasard,VENTE,AGENT4,0.0001721,59.03,stop-loss (-30%) PnL -26.57$ coût 1.4%
+2027-01-01 06:39:47,agressive,VENTE,AGENT4,0.0001426,10.45,stop-loss (-40%) PnL -7.20$ coût 1.1%
