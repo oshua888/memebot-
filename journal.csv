@@ -10749,3 +10749,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 19:06:55,hasard,VENTE,FART,0.0001301,57.19,stop-loss (-32%) PnL -27.78$ coût 1.5%
 2027-01-01 19:06:55,hasard,ACHAT,Opium,0.0001827821701,83.86,score 52 coût 1.5%
 2027-01-01 19:07:55,prudente,ACHAT,SIR,0.001688942278,6.35,score 71 coût 1.0%
+2027-01-01 19:13:54,agressive,VENTE,FART,0.0001132,10.32,stop-loss (-40%) PnL -7.16$ coût 1.1%
+2027-01-01 19:16:03,actuelle,VENTE,SIR,0.002068,66.29,palier +50% PnL +21.98$ coût 1.1%
+2027-01-01 19:16:03,agressive,VENTE,Opium,0.0001541,10.28,stop-loss (-40%) PnL -7.17$ coût 1.1%
