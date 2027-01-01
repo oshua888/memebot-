@@ -10780,3 +10780,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 21:37:55,hasard,VENTE,SOLC,0.001637,76.13,durée max 12h PnL -8.59$ coût 1.1%
 2027-01-01 21:47:54,actuelle,ACHAT,Max,0.002806494479,132.08,score 62 coût 1.2%
 2027-01-01 21:51:55,actuelle,ACHAT,LM,0.0003748119788,131.72,score 61 coût 1.6%
+2027-01-01 21:57:55,agressive,VENTE,$LEANBOY,0.0002603,9.19,stop-loss (-48%) PnL -8.57$ coût 1.0%
