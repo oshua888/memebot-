@@ -10760,3 +10760,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 19:51:56,agressive,ACHAT,LM,0.0004090558745,17.26,score 56 coût 1.1%
 2027-01-01 19:55:56,hasard,VENTE,faucet,0.0001133,57.40,stop-loss (-31%) PnL -27.57$ coût 1.4%
 2027-01-01 19:55:56,hasard,ACHAT,LM,0.0003236091474,82.84,score 48 coût 1.4%
+2027-01-01 20:09:57,prudente,VENTE,SIR,0.002148,4.00,trailing-stop PnL +0.82$ coût 1.0%
+2027-01-01 20:09:57,prudente,ACHAT,SIR,0.002169730806,6.37,score 72 coût 1.0%
