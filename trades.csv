@@ -4829,3 +4829,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2027-01-01 19:33,2027-01-01 21:36,agressive,MARGARET,tendance,stop-loss (-41%),2.05,-41.62,51,25309,4.99,13.3,1.499,0.444,4.09,5.05,-6.97,0
 2027-01-01 09:37,2027-01-01 21:37,hasard,SOLC,tendance,durée max 12h,12.01,-10.13,26,129747,13.3,273.2,0.116,0.44,-0.98,0.91,-15.18,0
 2027-01-01 05:04,2027-01-01 21:57,agressive,$LEANBOY,tendance,stop-loss (-48%),16.89,-48.23,51,54413,9.04,13.7,1.295,0.586,3.97,1.44,-23.52,0
+2027-01-01 21:51,2027-01-01 22:47,actuelle,LM,tendance,trailing-stop,0.93,27.07,61,43718,8.42,4.0,3.654,0.543,13.21,15.64,1291,0
