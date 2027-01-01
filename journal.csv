@@ -10684,3 +10684,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 00:55:55,agressive,ACHAT,SAM,0.0003531843525,18.26,score 63 coût 1.1%
 2027-01-01 01:02:55,agressive,VENTE,SIR,0.0007755,11.76,palier +100% PnL +5.88$ coût 1.0%
 2027-01-01 01:13:55,actuelle,VENTE,AINN,0.001099,94.19,stop-loss (-31%) PnL -43.22$ coût 1.2%
+2027-01-01 01:40:47,hasard,VENTE,Cheese,8.348e-05,73.82,durée max 12h PnL -11.74$ coût 1.6%
