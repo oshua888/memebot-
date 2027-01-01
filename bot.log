@@ -6862,3 +6862,69 @@ agressive      595.42$   -40.5%   -438.54$17481642.12$  299/763     5
 hasard        4267.13$  +326.7%  +3234.21$12428283.18$  687/1108     5
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 296 — 2027-01-01 14:31:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  11 retenus / 69 ; rejets : liquidité faible ×49, volume faible ×28, trop récent ×15, trop ancien ×11
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6780.08$  +578.0%  +5735.34$12593754.55$  586/910     2
+agressive      596.57$   -40.3%   -438.54$17481642.12$  299/763     5
+hasard        4269.72$  +327.0%  +3234.21$12428283.18$  687/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 297 — 2027-01-01 14:32:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  11 retenus / 68 ; rejets : liquidité faible ×48, volume faible ×26, trop récent ×14, trop ancien ×11
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6788.51$  +578.9%  +5735.34$12593754.55$  586/910     2
+agressive      598.43$   -40.2%   -438.54$17481642.12$  299/763     5
+hasard        4277.40$  +327.7%  +3234.21$12428283.18$  687/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 298 — 2027-01-01 14:33:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  87 tokens trouvés, analyse en cours…
+  11 retenus / 85 ; rejets : liquidité faible ×65, volume faible ×43, trop récent ×31, trop ancien ×11
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6780.29$  +578.0%  +5735.34$12593754.55$  586/910     2
+agressive      596.26$   -40.4%   -438.54$17481642.12$  299/763     5
+hasard        4273.20$  +327.3%  +3234.21$12428283.18$  687/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 299 — 2027-01-01 14:34:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  89 tokens trouvés, analyse en cours…
+  11 retenus / 85 ; rejets : liquidité faible ×64, volume faible ×43, trop récent ×31, trop ancien ×11
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6775.16$  +577.5%  +5735.34$12593754.55$  586/910     2
+agressive      595.08$   -40.5%   -438.54$17481642.12$  299/763     5
+hasard        4265.42$  +326.5%  +3234.21$12428283.18$  687/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 300 — 2027-01-01 14:35:23 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  86 tokens trouvés, analyse en cours…
+  11 retenus / 84 ; rejets : liquidité faible ×64, volume faible ×42, trop récent ×30, trop ancien ×12
+  [apprentissage] 2388 observations — règle sl15_tp15 — top 25 % : -2.8% vs moyenne -3.5% → en pause : rien de rentable sur les données récentes
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.48$   -36.5%   -364.52$  119.66$  625/502     0
+actuelle      6775.06$  +577.5%  +5735.34$12593754.55$  586/910     2
+agressive      595.25$   -40.5%   -438.54$17481642.12$  299/763     5
+hasard        4265.95$  +326.6%  +3234.21$12428283.18$  687/1108     5
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
