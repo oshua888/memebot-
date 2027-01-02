@@ -10865,3 +10865,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 16:11:43,prudente,VENTE,LM,0.000217,4.22,trailing-stop PnL +1.04$ coût 1.0%
 2027-01-02 16:11:43,prudente,ACHAT,LM,0.0002192485222,6.36,score 70 coût 1.0%
 2027-01-02 16:14:44,agressive,VENTE,Willow,0.0001549,7.21,stop-loss (-52%) PnL -8.10$ coût 1.1%
+2027-01-02 16:28:44,prudente,VENTE,LM,0.0002902,4.17,palier +30% PnL +0.99$ coût 1.0%
