@@ -10818,3 +10818,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 04:56:24,actuelle,VENTE,$LEANBOY,0.0001679,67.65,palier +50% PnL +24.40$ coût 1.4%
 2027-01-02 04:57:24,agressive,VENTE,WI,0.0001034,8.59,stop-loss (-44%) PnL -6.93$ coût 1.1%
 2027-01-02 05:02:24,hasard,VENTE,$LEANBOY,0.0001699,39.76,palier +50% PnL +13.17$ coût 1.2%
+2027-01-02 05:14:24,actuelle,VENTE,$LEANBOY,0.000239,97.66,palier +100% PnL +53.76$ coût 1.5%
+2027-01-02 05:14:24,hasard,VENTE,$LEANBOY,0.000239,56.75,palier +100% PnL +29.76$ coût 1.3%
