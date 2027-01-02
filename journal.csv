@@ -10872,3 +10872,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 17:17:44,agressive,ACHAT,GROKBOY,0.000334956932,15.05,score 53 coût 1.1%
 2027-01-02 17:17:44,hasard,ACHAT,GROKBOY,0.0003360325063,81.68,score 53 coût 1.4%
 2027-01-02 17:26:44,prudente,VENTE,LM,0.0001932,5.03,stop-loss (-20%) PnL -1.35$ coût 1.0%
+2027-01-02 17:41:44,actuelle,VENTE,$LEANBOY,0.0001687,91.16,stop-loss (-30%) PnL -41.59$ coût 1.6%
+2027-01-02 17:41:44,actuelle,ACHAT,GROKBOY,0.0002212585326,128.49,score 67 coût 1.8%
+2027-01-02 17:41:44,hasard,VENTE,GROKBOY,0.0002174,52.15,stop-loss (-35%) PnL -29.53$ coût 1.3%
