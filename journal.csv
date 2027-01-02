@@ -10801,3 +10801,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 03:52:22,hasard,VENTE,LiveWar,0.0005776,45.76,trailing-stop PnL +18.91$ coût 1.2%
 2027-01-02 03:52:22,hasard,ACHAT,LiveWar,0.0005851889757,81.55,score 42 coût 1.3%
 2027-01-02 03:58:24,agressive,ACHAT,AINN,0.00127504022,15.69,score 59 coût 1.0%
+2027-01-02 04:00:24,agressive,ACHAT,DIABLO,0.000323285747,15.69,score 50 coût 1.1%
+2027-01-02 04:03:24,agressive,ACHAT,LiveWar,0.000559173739,15.64,score 57 coût 1.1%
+2027-01-02 04:04:25,agressive,ACHAT,WI,0.0001848335547,15.52,score 53 coût 1.1%
