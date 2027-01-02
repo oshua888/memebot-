@@ -10879,3 +10879,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 17:59:45,actuelle,ACHAT,League,0.0001701202043,128.44,score 70 coût 2.0%
 2027-01-02 17:59:45,agressive,ACHAT,League,0.0001686594745,14.89,score 70 coût 1.1%
 2027-01-02 17:59:45,hasard,ACHAT,League,0.0001695165746,81.52,score 70 coût 1.6%
+2027-01-02 18:02:44,prudente,VENTE,League,0.0001312,4.90,stop-loss (-22%) PnL -1.46$ coût 1.0%
+2027-01-02 18:03:44,actuelle,VENTE,League,0.0001114,82.60,stop-loss (-35%) PnL -45.85$ coût 1.8%
+2027-01-02 18:03:44,hasard,VENTE,League,0.0001114,52.76,stop-loss (-34%) PnL -28.75$ coût 1.5%
+2027-01-02 18:05:44,agressive,VENTE,League,0.000101,8.82,stop-loss (-40%) PnL -6.07$ coût 1.1%
