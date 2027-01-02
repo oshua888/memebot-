@@ -10862,3 +10862,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 15:40:45,hasard,VENTE,XGames,0.000119,56.02,stop-loss (-31%) PnL -26.69$ coût 1.4%
 2027-01-02 15:55:45,prudente,VENTE,LM,0.000213,4.14,palier +30% PnL +0.97$ coût 1.0%
 2027-01-02 16:10:44,hasard,VENTE,Willow,0.0002028,56.29,stop-loss (-31%) PnL -26.59$ coût 1.4%
+2027-01-02 16:11:43,prudente,VENTE,LM,0.000217,4.22,trailing-stop PnL +1.04$ coût 1.0%
+2027-01-02 16:11:43,prudente,ACHAT,LM,0.0002192485222,6.36,score 70 coût 1.0%
+2027-01-02 16:14:44,agressive,VENTE,Willow,0.0001549,7.21,stop-loss (-52%) PnL -8.10$ coût 1.1%
