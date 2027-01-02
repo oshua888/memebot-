@@ -10843,3 +10843,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 09:44:16,hasard,VENTE,AINN,0.001805,42.30,trailing-stop PnL +15.45$ coût 1.1%
 2027-01-02 10:23:16,actuelle,VENTE,SAM,0.0002675,90.09,stop-loss (-31%) PnL -42.70$ coût 1.5%
 2027-01-02 10:53:16,agressive,VENTE,SIR,0.0009548,9.16,stop-loss (-46%) PnL -8.08$ coût 1.0%
+2027-01-02 13:26:44,actuelle,VENTE,LM,9.003e-05,72.94,stop-loss (-43%) PnL -57.28$ coût 1.7%
+2027-01-02 13:30:43,prudente,ACHAT,DIABLO,0.0005534757527,6.36,score 71 coût 1.0%
+2027-01-02 13:30:43,actuelle,ACHAT,DIABLO,0.0005553775948,131.33,score 71 coût 1.4%
+2027-01-02 13:30:43,hasard,ACHAT,AINN,0.001867132187,83.64,score 38 coût 1.1%
