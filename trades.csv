@@ -4865,3 +4865,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2027-01-02 15:30,2027-01-02 16:11,prudente,LM,tendance,trailing-stop,0.68,31.71,70,29801,5.36,21.7,2.003,0.531,-5.62,37.06,25.6,0
 2027-01-02 07:05,2027-01-02 16:14,agressive,Willow,profil,stop-loss (-52%),9.16,-52.89,56,38544,8.34,3.3,6.958,0.475,-6.37,20.24,1271,0
 2027-01-02 16:11,2027-01-02 16:44,prudente,LM,tendance,trailing-stop,0.55,21.46,70,35173,6.16,22.3,2.005,0.522,-14.86,11.64,48,0
+2027-01-02 13:30,2027-01-02 17:16,actuelle,DIABLO,tendance,stop-loss (-31%),3.77,-31.76,71,72005,7.59,25.0,3.504,0.508,0.62,53.61,128,0
