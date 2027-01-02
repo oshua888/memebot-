@@ -10825,3 +10825,6 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 06:06:18,actuelle,VENTE,AINN,0.001808,64.48,palier +50% PnL +21.23$ coût 1.1%
 2027-01-02 06:07:18,hasard,VENTE,Willow,0.0003469,50.79,palier +50% PnL +23.89$ coût 1.3%
 2027-01-02 06:10:18,hasard,VENTE,Willow,0.0003687,54.79,palier +100% PnL +27.49$ coût 1.3%
+2027-01-02 06:19:18,actuelle,VENTE,$LEANBOY,0.0001666,68.14,trailing-stop PnL +24.23$ coût 1.4%
+2027-01-02 06:19:18,hasard,VENTE,$LEANBOY,0.0001666,39.58,trailing-stop PnL +12.59$ coût 1.2%
+2027-01-02 06:19:18,hasard,ACHAT,$LEANBOY,0.0001691274308,83.37,score 29 coût 1.5%

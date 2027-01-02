@@ -3265,3 +3265,71 @@ agressive      509.20$   -49.1%   -491.97$17481645.58$  303/773     2
 hasard        4159.83$  +316.0%  +3087.88$12428320.77$  700/1122     3
 apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
 (argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 21 — 2027-01-02 06:15:07 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  10 retenus / 69 ; rejets : liquidité faible ×53, volume faible ×23, trop récent ×15, trop ancien ×8, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 72% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.76$   -36.4%   -364.24$  119.92$  627/503     0
+actuelle      6651.54$  +565.2%  +5606.56$12593798.46$  593/918     3
+agressive      509.54$   -49.0%   -491.97$17481645.58$  303/773     2
+hasard        4158.14$  +315.8%  +3087.88$12428320.77$  700/1122     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 22 — 2027-01-02 06:16:07 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  10 retenus / 69 ; rejets : liquidité faible ×53, volume faible ×23, trop récent ×15, trop ancien ×8, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 72% ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.76$   -36.4%   -364.24$  119.92$  627/503     0
+actuelle      6653.89$  +565.4%  +5606.56$12593798.46$  593/918     3
+agressive      509.58$   -49.0%   -491.97$17481645.58$  303/773     2
+hasard        4161.36$  +316.1%  +3087.88$12428320.77$  700/1122     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 23 — 2027-01-02 06:17:07 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  10 retenus / 72 ; rejets : liquidité faible ×55, volume faible ×25, trop récent ×18, trop ancien ×8, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 72% ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.76$   -36.4%   -364.24$  119.92$  627/503     0
+actuelle      6652.08$  +565.2%  +5606.56$12593798.46$  593/918     3
+agressive      509.68$   -49.0%   -491.97$17481645.58$  303/773     2
+hasard        4159.04$  +315.9%  +3087.88$12428320.77$  700/1122     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 24 — 2027-01-02 06:18:07 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  10 retenus / 71 ; rejets : liquidité faible ×54, volume faible ×22, trop récent ×15, trop ancien ×8, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 72% ×1, FDV/liquidité trop élevé ×1
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.76$   -36.4%   -364.24$  119.92$  627/503     0
+actuelle      6659.46$  +565.9%  +5606.56$12593798.46$  593/918     3
+agressive      510.48$   -49.0%   -491.97$17481645.58$  303/773     2
+hasard        4169.32$  +316.9%  +3087.88$12428320.77$  700/1122     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
+
+--- cycle 25 — 2027-01-02 06:19:07 ---
+Récupération des candidats (DexScreener + GeckoTerminal)…
+  88 tokens trouvés, analyse en cours…
+  10 retenus / 70 ; rejets : liquidité faible ×54, volume faible ×22, trop récent ×15, trop ancien ×8, RugCheck: Top 10 holders high ownership ×1, RugCheck: Single holder ownership ×1, RugCheck: top 10 détient 72% ×1
+  [actuelle] VENTE $LEANBOY @ 0.0001666$ — 68.14$ trailing-stop PnL +24.23$ coût 1.4%
+  [hasard] VENTE $LEANBOY @ 0.0001666$ — 39.58$ trailing-stop PnL +12.59$ coût 1.2%
+  [hasard] ACHAT $LEANBOY @ 0.00016912743$ — 83.37$ score 29 coût 1.5%
+
+STRATÉGIE      CAPITAL    P&L %    RÉALISÉ    FRAIS      W/L  POS.
+prudente       635.76$   -36.4%   -364.24$  119.92$  627/503     0
+actuelle      6654.72$  +565.5%  +5630.79$12593799.45$  594/918     2
+agressive      513.30$   -48.7%   -491.97$17481645.58$  303/773     2
+hasard        4165.84$  +316.6%  +3100.47$12428322.51$  701/1122     3
+apprentie      789.34$   -21.1%   -210.66$  174.71$  220/250     0
+(argent fictif — valeur nette si tout était revendu maintenant)
