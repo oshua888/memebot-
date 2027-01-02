@@ -10875,3 +10875,7 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 17:41:44,actuelle,VENTE,$LEANBOY,0.0001687,91.16,stop-loss (-30%) PnL -41.59$ coût 1.6%
 2027-01-02 17:41:44,actuelle,ACHAT,GROKBOY,0.0002212585326,128.49,score 67 coût 1.8%
 2027-01-02 17:41:44,hasard,VENTE,GROKBOY,0.0002174,52.15,stop-loss (-35%) PnL -29.53$ coût 1.3%
+2027-01-02 17:59:45,prudente,ACHAT,League,0.0001685498632,6.36,score 70 coût 1.0%
+2027-01-02 17:59:45,actuelle,ACHAT,League,0.0001701202043,128.44,score 70 coût 2.0%
+2027-01-02 17:59:45,agressive,ACHAT,League,0.0001686594745,14.89,score 70 coût 1.1%
+2027-01-02 17:59:45,hasard,ACHAT,League,0.0001695165746,81.52,score 70 coût 1.6%
