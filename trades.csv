@@ -4852,3 +4852,4 @@ ouverture,fermeture,strategie,symbole,sources,sortie,duree_h,pnl_pct,score,liq,f
 2027-01-02 06:19,2027-01-02 07:58,hasard,$LEANBOY,tendance,trailing-stop,1.65,29.23,29,32246,5.16,39.0,0.893,0.429,-17.72,-30.67,-29.3,0
 2027-01-02 03:10,2027-01-02 09:44,actuelle,AINN,tendance,trailing-stop,6.56,65.59,60,91077,12.56,70.4,1.018,0.425,14.85,38.63,67.66,0
 2027-01-02 04:21,2027-01-02 09:44,hasard,AINN,tendance,trailing-stop,5.38,69.43,39,88665,12.21,71.6,0.588,0.473,-3.86,-5.92,40.27,0
+2027-01-02 07:37,2027-01-02 10:23,actuelle,SAM,tendance,stop-loss (-31%),2.77,-32.15,60,48054,7.95,44.3,0.469,0.602,-1.73,39.45,18.98,0
