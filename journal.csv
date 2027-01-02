@@ -10798,3 +10798,5 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 03:32:23,actuelle,ACHAT,$LEANBOY,0.0001058193225,131.06,score 60 coût 2.0%
 2027-01-02 03:35:23,hasard,ACHAT,DIABLO,0.0003027256087,81.38,score 43 coût 1.3%
 2027-01-02 03:38:24,hasard,VENTE,LiveWar,0.0006881,54.51,palier +100% PnL +27.65$ coût 1.2%
+2027-01-02 03:52:22,hasard,VENTE,LiveWar,0.0005776,45.76,trailing-stop PnL +18.91$ coût 1.2%
+2027-01-02 03:52:22,hasard,ACHAT,LiveWar,0.0005851889757,81.55,score 42 coût 1.3%
