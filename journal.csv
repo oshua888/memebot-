@@ -10804,3 +10804,8 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-02 04:00:24,agressive,ACHAT,DIABLO,0.000323285747,15.69,score 50 coût 1.1%
 2027-01-02 04:03:24,agressive,ACHAT,LiveWar,0.000559173739,15.64,score 57 coût 1.1%
 2027-01-02 04:04:25,agressive,ACHAT,WI,0.0001848335547,15.52,score 53 coût 1.1%
+2027-01-02 04:07:25,actuelle,ACHAT,WI,0.0001706344988,131.14,score 68 coût 2.0%
+2027-01-02 04:07:25,hasard,ACHAT,WI,0.0001699991847,81.00,score 68 coût 1.6%
+2027-01-02 04:08:25,agressive,VENTE,LiveWar,0.0003324,9.20,stop-loss (-41%) PnL -6.44$ coût 1.0%
+2027-01-02 04:08:25,hasard,VENTE,LiveWar,0.0003324,45.75,stop-loss (-43%) PnL -35.80$ coût 1.2%
+2027-01-02 04:08:25,hasard,ACHAT,$LEANBOY,0.0001121889146,80.57,score 43 coût 1.6%
