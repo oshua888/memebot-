@@ -10784,3 +10784,4 @@ date,strategie,action,symbole,prix,montant_usd,note
 2027-01-01 21:59:55,actuelle,VENTE,LM,0.0005768,66.06,palier +50% PnL +22.59$ coût 1.2%
 2027-01-01 22:47:55,actuelle,VENTE,LM,0.0004365,101.31,trailing-stop PnL +13.06$ coût 1.4%
 2027-01-01 23:08:55,agressive,VENTE,GLORP,0.0001569,16.45,trailing-stop PnL +3.66$ coût 1.1%
+2027-01-02 00:00:24,prudente,VENTE,SIR,0.001603,4.66,stop-loss (-26%) PnL -1.71$ coût 1.0%
